@@ -263,62 +263,9 @@
               </div>
             </div>
 
-            <!-- Balanced Study Desk & Cap SVG Illustration -->
-            <div class="hero-banner-graphic" title="Safe study desk at home in Jaipur">
-              <svg class="hero-svg-illustration" viewBox="0 0 180 150" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Home learning illustration">
-                <defs>
-                  <linearGradient id="heroDeskGrad" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#FFFFFF" />
-                    <stop offset="100%" stop-color="#F7E7E5" />
-                  </linearGradient>
-                  <linearGradient id="heroScreenGrad" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#DF5558" />
-                    <stop offset="100%" stop-color="#452C2B" />
-                  </linearGradient>
-                  <linearGradient id="heroCapGrad" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#F3C5C3" />
-                    <stop offset="100%" stop-color="#C77D3A" />
-                  </linearGradient>
-                </defs>
-
-                <circle cx="90" cy="80" r="54" fill="rgba(223, 85, 88, 0.10)" />
-                <circle cx="90" cy="80" r="44" fill="#FFFFFF" fill-opacity="0.95" />
-
-                <g class="floating-star-svg" style="transform-origin: 35px 35px;">
-                  <polygon points="35,26 37,32 43,33 38,37 40,43 35,39 30,43 32,37 27,33 33,32" fill="#C77D3A" />
-                </g>
-                <g class="floating-star-svg" style="animation-delay: 1.2s; transform-origin: 148px 45px;">
-                  <polygon points="148,38 150,43 155,44 151,47 152,52 148,49 144,52 145,47 141,44 146,43"
-                    fill="#DF5558" />
-                </g>
-
-                <rect x="52" y="84" width="76" height="42" rx="6" fill="url(#heroDeskGrad)" stroke="#E7C9C6"
-                  stroke-width="1.6" />
-                <rect x="58" y="88" width="64" height="34" rx="4" fill="url(#heroScreenGrad)" />
-                <rect x="64" y="94" width="28" height="3" rx="1.5" fill="#FFF0EF" />
-                <rect x="64" y="100" width="46" height="2.5" rx="1.2" fill="#8CE0DC" />
-                <rect x="64" y="106" width="36" height="2.5" rx="1.2" fill="#F0DEDC" />
-                <rect x="64" y="112" width="22" height="2" rx="1" fill="#FFFFFF" opacity="0.55" />
-
-                <polygon points="40,130 140,130 134,122 46,122" fill="#FFF0EF" stroke="#E7C9C6" stroke-width="1.4" />
-                <rect x="78" y="124" width="24" height="3.5" rx="1.5" fill="#B83F43" opacity="0.45" />
-
-                <g class="floating-cap-svg" style="transform-origin: 90px 48px;">
-                  <polygon points="90,28 134,44 90,60 46,44" fill="url(#heroCapGrad)" stroke="#A86428"
-                    stroke-width="1.6" />
-                  <path d="M64 52V64C64 71 90 75 90 75C90 75 116 71 116 64V52" fill="#DF5558" stroke="#9B2C30"
-                    stroke-width="1.5" />
-                  <path d="M134 44V68" stroke="#DF5558" stroke-width="2.2" stroke-linecap="round" />
-                  <circle cx="134" cy="70" r="3" fill="#C77D3A" />
-                  <circle cx="90" cy="44" r="3.5" fill="#452C2B" />
-                </g>
-
-                <g transform="translate(108, 100)">
-                  <rect x="0" y="0" width="68" height="22" rx="11" fill="#2F6F73" />
-                  <text x="34" y="15" text-anchor="middle" fill="#FFFFFF" font-size="9" font-weight="800"
-                    font-family="'Plus Jakarta Sans', sans-serif">Verified ID</text>
-                </g>
-              </svg>
+            <!-- HomeGuru Mentorship & Family Support Illustration -->
+            <div class="hero-banner-graphic">
+              <img src="hero-illustration.png?v=20261129" alt="Verified home tutor guiding a smiling student with supportive parents at home" class="hero-illustration-img">
             </div>
           </section>
 
@@ -517,58 +464,88 @@
           <!-- Donut Breakdown Card (Wellbeing Index) -->
           <section class="donut-card" aria-label="Wellbeing Index">
             <div class="card-header-row">
-              <h3 class="card-header-title">Wellbeing Index</h3>
-              <button type="button" onclick="openCheckinModal()" class="checkin-pill-btn">+ Check-in</button>
+              <div>
+                <h3 class="card-header-title">Wellbeing Index</h3>
+              </div>
+              <button type="button" onclick="openCheckinModal()" class="checkin-pill-btn">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"></line>
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                </svg>
+                <span>Check-in</span>
+              </button>
             </div>
 
             <div class="donut-graphic-wrap">
-              <svg class="donut-circle-svg" viewBox="0 0 100 100" role="img" aria-label="Wellbeing index circular gauge">
-                <circle cx="50" cy="50" r="38" stroke="#F5E6E4" stroke-width="9" fill="none"></circle>
-                <circle id="donutGaugeGreen" class="donut-circle-animated" cx="50" cy="50" r="38"
-                  stroke="var(--primary)" stroke-width="9" stroke-dasharray="238" stroke-dashoffset="36"
-                  stroke-linecap="round" fill="none" transform="rotate(-90 50 50)"
-                  style="transition: stroke-dashoffset 500ms ease;"></circle>
-                <circle id="donutGaugeGold" class="donut-circle-animated" cx="50" cy="50" r="38" stroke="var(--accent-amber)"
-                  stroke-width="9" stroke-dasharray="238" stroke-dashoffset="200" stroke-linecap="round" fill="none"
-                  transform="rotate(60 50 50)"></circle>
-                <text id="donutVal" x="50" y="51" text-anchor="middle" class="donut-percentage-text">85%</text>
-                <text id="donutSub" x="50" y="65" text-anchor="middle"
-                  style="font-size:0.68rem; fill:#776766; font-weight:700;">Overall Calm</text>
-              </svg>
+              <div class="donut-ring-box">
+                <svg class="donut-circle-svg" viewBox="0 0 140 140" role="img" aria-label="Wellbeing index circular gauge">
+                  <circle cx="70" cy="70" r="56" stroke="#F6E8E6" stroke-width="10" fill="none"></circle>
+                  <circle cx="70" cy="70" r="46" stroke="#FAF1F0" stroke-width="1" fill="none"></circle>
+                  <circle id="donutGaugeGreen" class="donut-circle-animated" cx="70" cy="70" r="56"
+                    stroke="var(--primary)" stroke-width="10" stroke-dasharray="352" stroke-dashoffset="53"
+                    stroke-linecap="round" fill="none" transform="rotate(-90 70 70)"></circle>
+                </svg>
+                <div class="donut-center-overlay">
+                  <span id="donutVal" class="donut-center-value">85%</span>
+                  <span id="donutSub" class="donut-center-label">Overall Calm</span>
+                  <span id="donutBadge" class="donut-status-chip">Balanced</span>
+                </div>
+              </div>
             </div>
 
             <div class="breakdown-list">
               <div class="breakdown-row" tabindex="0"
-                onmouseenter="highlightDonut('98%', 'Peace of Mind', 15)"
+                onmouseenter="highlightDonut('98%', 'Peace of Mind', 7, 'var(--primary)', 'Strong Support')"
+                onfocus="highlightDonut('98%', 'Peace of Mind', 7, 'var(--primary)', 'Strong Support')"
                 onmouseleave="resetDonut()"
-                onclick="highlightDonut('98%', 'Peace of Mind', 15)">
-                <span class="breakdown-label">
-                  <span class="breakdown-dot" style="background:var(--primary);"></span>
-                  Family Peace of Mind
-                </span>
-                <span class="breakdown-val">98%</span>
+                onblur="resetDonut()"
+                onclick="highlightDonut('98%', 'Peace of Mind', 7, 'var(--primary)', 'Strong Support')">
+                <div class="breakdown-row-top">
+                  <span class="breakdown-label">
+                    <span class="breakdown-dot" style="background:var(--primary);"></span>
+                    Family Peace of Mind
+                  </span>
+                  <span class="breakdown-val breakdown-val-coral">98%</span>
+                </div>
+                <div class="breakdown-bar-track" aria-hidden="true">
+                  <div class="breakdown-bar-fill" style="width:98%; background:var(--primary);"></div>
+                </div>
               </div>
 
               <div class="breakdown-row" tabindex="0"
-                onmouseenter="highlightDonut('88%', 'Stress-Free', 36)"
+                onmouseenter="highlightDonut('88%', 'Stress-Free', 42, 'var(--accent-amber)', 'Calm Zone')"
+                onfocus="highlightDonut('88%', 'Stress-Free', 42, 'var(--accent-amber)', 'Calm Zone')"
                 onmouseleave="resetDonut()"
-                onclick="highlightDonut('88%', 'Stress-Free', 36)">
-                <span class="breakdown-label">
-                  <span class="breakdown-dot" style="background:var(--accent-amber);"></span>
-                  Stress-Free Atmosphere
-                </span>
-                <span class="breakdown-val">88%</span>
+                onblur="resetDonut()"
+                onclick="highlightDonut('88%', 'Stress-Free', 42, 'var(--accent-amber)', 'Calm Zone')">
+                <div class="breakdown-row-top">
+                  <span class="breakdown-label">
+                    <span class="breakdown-dot" style="background:var(--accent-amber);"></span>
+                    Stress-Free Atmosphere
+                  </span>
+                  <span class="breakdown-val breakdown-val-amber">88%</span>
+                </div>
+                <div class="breakdown-bar-track" aria-hidden="true">
+                  <div class="breakdown-bar-fill" style="width:88%; background:var(--accent-amber);"></div>
+                </div>
               </div>
 
               <div class="breakdown-row" tabindex="0"
-                onmouseenter="highlightDonut('+24%', 'Score Growth', 55)"
+                onmouseenter="highlightDonut('+24%', 'Score Growth', 268, 'var(--accent-teal)', 'Improving')"
+                onfocus="highlightDonut('+24%', 'Score Growth', 268, 'var(--accent-teal)', 'Improving')"
                 onmouseleave="resetDonut()"
-                onclick="highlightDonut('+24%', 'Score Growth', 55)">
-                <span class="breakdown-label">
-                  <span class="breakdown-dot" style="background:var(--accent-teal);"></span>
-                  Board / JEE Score Gains
-                </span>
-                <span class="breakdown-val">+24%</span>
+                onblur="resetDonut()"
+                onclick="highlightDonut('+24%', 'Score Growth', 268, 'var(--accent-teal)', 'Improving')">
+                <div class="breakdown-row-top">
+                  <span class="breakdown-label">
+                    <span class="breakdown-dot" style="background:var(--accent-teal);"></span>
+                    Board / JEE Score Gains
+                  </span>
+                  <span class="breakdown-val breakdown-val-teal">+24%</span>
+                </div>
+                <div class="breakdown-bar-track" aria-hidden="true">
+                  <div class="breakdown-bar-fill" style="width:24%; background:var(--accent-teal);"></div>
+                </div>
               </div>
             </div>
           </section>
@@ -759,16 +736,32 @@
     }
 
     // Donut Gauge Hover & Tap Inspections
-    function highlightDonut(val, sub, offset) {
+    function highlightDonut(val, sub, offset, color, statusText) {
+      const gauge = document.getElementById('donutGaugeGreen');
+      const badge = document.getElementById('donutBadge');
       document.getElementById('donutVal').innerText = val;
       document.getElementById('donutSub').innerText = sub;
-      document.getElementById('donutGaugeGreen').style.strokeDashoffset = offset;
+      if (gauge) {
+        gauge.style.strokeDashoffset = offset;
+        gauge.style.stroke = color || 'var(--primary)';
+      }
+      if (badge && statusText) {
+        badge.innerText = statusText;
+      }
     }
 
     function resetDonut() {
+      const gauge = document.getElementById('donutGaugeGreen');
+      const badge = document.getElementById('donutBadge');
       document.getElementById('donutVal').innerText = '85%';
       document.getElementById('donutSub').innerText = 'Overall Calm';
-      document.getElementById('donutGaugeGreen').style.strokeDashoffset = '36';
+      if (gauge) {
+        gauge.style.strokeDashoffset = '53';
+        gauge.style.stroke = 'var(--primary)';
+      }
+      if (badge) {
+        badge.innerText = 'Balanced';
+      }
     }
 
     // Quick Mood Check-In Modal
@@ -781,9 +774,17 @@
     }
 
     function recordMood(score, label) {
+      const gauge = document.getElementById('donutGaugeGreen');
+      const badge = document.getElementById('donutBadge');
       document.getElementById('donutVal').innerText = score + '%';
       document.getElementById('donutSub').innerText = 'Logged Today';
-      document.getElementById('donutGaugeGreen').style.strokeDashoffset = (238 - (score / 100) * 238);
+      if (gauge) {
+        gauge.style.strokeDashoffset = Math.round(352 - (score / 100) * 352);
+        gauge.style.stroke = score >= 85 ? 'var(--accent-teal)' : score >= 70 ? 'var(--accent-amber)' : 'var(--primary)';
+      }
+      if (badge) {
+        badge.innerText = score >= 85 ? 'Healthy Focus' : score >= 70 ? 'Take a Break' : 'Support Alert';
+      }
 
       closeCheckinModal();
       if (window.showHomeGuruToast) {

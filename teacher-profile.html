@@ -287,7 +287,7 @@
 
     .student-meta-line {
       font-size: 0.85rem;
-      color: #64748B;
+      color: #776766;
       margin-top: 4px;
       font-weight: 500;
     }
@@ -338,11 +338,11 @@
       justify-content: space-between;
       font-size: 0.82rem;
       font-weight: 700;
-      color: #475569;
+      color: #776766;
       padding: 8px 12px;
       background: #FFFFFF;
       border-radius: 10px;
-      border: 1px solid #E2E8F0;
+      border: 1px solid #F0DEDC;
       margin-bottom: 18px;
     }
 
@@ -405,7 +405,7 @@
 
     /* + Add Student Card */
     .add-student-card-box {
-      border: 2px dashed #CBD5E1;
+      border: 2px dashed #F0DEDC;
       border-radius: 24px;
       background: #FFFBF8;
       display: flex;
@@ -480,6 +480,8 @@
       </a>
 
       <nav class="sidebar-nav">
+        <span class="nav-section-label">Learning</span>
+
         <a href="index.html" class="nav-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
             <rect x="3" y="3" width="7" height="7" rx="2"></rect>
@@ -505,7 +507,34 @@
           <span>City Rankings</span>
         </a>
 
-        <!-- Student Profile -->
+        <a href="wellbeing.html" class="nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span>Wellbeing Shield</span>
+        </a>
+
+        <div class="nav-divider"></div>
+        <span class="nav-section-label">Portals</span>
+
+        <a href="teacher-portal.html" class="nav-item active">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+          </svg>
+          <span>Teacher Portal</span>
+        </a>
+
+        <a href="parent-portal.html" class="nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span>Family Portal</span>
+        </a>
+
         <a href="profile.html" class="nav-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
             <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
@@ -514,12 +543,16 @@
           <span>Student Profile</span>
         </a>
 
-        <a href="wellbeing.html" class="nav-item">
+        <a href="admin-panel.html" class="nav-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <line x1="12" y1="1" x2="12" y2="23"></line>
+            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
           </svg>
-          <span>Wellbeing Shield</span>
+          <span>Admin Panel</span>
         </a>
+
+        <div class="nav-divider"></div>
+        <span class="nav-section-label">Account</span>
 
         <a href="login.html" class="nav-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -528,6 +561,14 @@
             <line x1="15" y1="12" x2="3" y2="12"></line>
           </svg>
           <span>Student Sign In</span>
+        </a>
+
+        <a href="#settings" onclick="event.preventDefault(); if(window.showHomeGuruToast){showHomeGuruToast('Account and notification settings are synced cleanly.');}" class="nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+          <span>Settings</span>
         </a>
       </nav>
 
@@ -665,7 +706,7 @@
           <h2>My Enrolled Students &amp; Home Learning Slots</h2>
           <p>Check each student’s academic profile, review upcoming lesson topics, and inspect wellbeing ratings.</p>
         </div>
-        <span style="font-size:0.85rem; font-weight:800; color:var(--green-primary); background:#FFFFFF; padding:6px 14px; border-radius:9999px; border:1px solid #E2E8F0;">
+        <span style="font-size:0.85rem; font-weight:800; color:var(--green-primary); background:#FFFFFF; padding:6px 14px; border-radius:9999px; border:1px solid #F0DEDC;">
           Showing 3 Enrolled Students in Jaipur
         </span>
       </div>
@@ -694,7 +735,7 @@
               <p class="session-topic-text">
                 <strong>Topic:</strong> Wave Optics Numerical &amp; Young's Double Slit Interference
               </p>
-              <p style="font-size:0.75rem; color:#64748B; margin-top:4px;">
+              <p style="font-size:0.75rem; color:#776766; margin-top:4px;">
                 Parent Contact: Suman Joshi (+91 98765 43210)
               </p>
             </div>
@@ -711,7 +752,7 @@
             <a href="profile.html" class="btn-check-student-profile" title="Inspect Aryan Sharma's Student Profile Sanctuary">
               <span>Inspect Student Profile →</span>
             </a>
-            <button type="button" class="btn-log-notes" onclick="alert('Session Notes logged for Aryan Sharma. Topic: Wave Optics.')">
+            <button type="button" class="btn-log-notes" onclick="if(window.showHomeGuruToast){showHomeGuruToast('Session notes logged for Aryan Sharma (Wave Optics).');}">
               Log Lesson Notes &amp; Scores
             </button>
           </div>
@@ -738,7 +779,7 @@
               <p class="session-topic-text">
                 <strong>Topic:</strong> Ray Optics, Lens Maker's Formula &amp; NCERT Numericals
               </p>
-              <p style="font-size:0.75rem; color:#64748B; margin-top:4px;">
+              <p style="font-size:0.75rem; color:#776766; margin-top:4px;">
                 Parent Contact: Rakesh Joshi (+91 98290 11223)
               </p>
             </div>
@@ -755,7 +796,7 @@
             <a href="profile.html" class="btn-check-student-profile">
               <span>Inspect Student Profile →</span>
             </a>
-            <button type="button" class="btn-log-notes" onclick="alert('Lesson notes logged for Priya Joshi.')">
+            <button type="button" class="btn-log-notes" onclick="if(window.showHomeGuruToast){showHomeGuruToast('Lesson notes logged for Priya Joshi.');}">
               Log Lesson Notes &amp; Scores
             </button>
           </div>
@@ -782,7 +823,7 @@
               <p class="session-topic-text">
                 <strong>Topic:</strong> Rotational Dynamics &amp; Moment of Inertia Calculations
               </p>
-              <p style="font-size:0.75rem; color:#64748B; margin-top:4px;">
+              <p style="font-size:0.75rem; color:#776766; margin-top:4px;">
                 Parent Contact: Sunita Agarwal (+91 94140 77889)
               </p>
             </div>
@@ -799,7 +840,7 @@
             <a href="profile.html" class="btn-check-student-profile">
               <span>Inspect Student Profile →</span>
             </a>
-            <button type="button" class="btn-log-notes" onclick="alert('Lesson notes logged for Rohan Agarwal.')">
+            <button type="button" class="btn-log-notes" onclick="if(window.showHomeGuruToast){showHomeGuruToast('Lesson notes logged for Rohan Agarwal.');}">
               Log Lesson Notes &amp; Scores
             </button>
           </div>

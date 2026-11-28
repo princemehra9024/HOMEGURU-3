@@ -18,6 +18,8 @@
       </a>
 
       <nav class="sidebar-nav">
+        <span class="nav-section-label">Learning</span>
+
         <a href="index.html" class="nav-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
             <rect x="3" y="3" width="7" height="7" rx="2"></rect>
@@ -35,6 +37,23 @@
           </svg>
           <span>Find Tutors</span>
         </a>
+
+        <a href="rankings.html" class="nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+          </svg>
+          <span>City Rankings</span>
+        </a>
+
+        <a href="wellbeing.html" class="nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span>Wellbeing Shield</span>
+        </a>
+
+        <div class="nav-divider"></div>
+        <span class="nav-section-label">Portals</span>
 
         <!-- Teacher Portal -->
         <a href="teacher-portal.html" class="nav-item">
@@ -56,13 +75,6 @@
           <span>Family Portal</span>
         </a>
 
-        <a href="rankings.html" class="nav-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-          </svg>
-          <span>City Rankings</span>
-        </a>
-
         <!-- Active Student Profile Pill -->
         <a href="profile.html" class="nav-item active">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -71,6 +83,9 @@
           </svg>
           <span>Student Profile</span>
         </a>
+
+        <div class="nav-divider"></div>
+        <span class="nav-section-label">Account</span>
 
         <!-- Student Sign In / Auth -->
         <a href="login.html" class="nav-item">
@@ -82,14 +97,7 @@
           <span>Student Sign In</span>
         </a>
 
-        <a href="wellbeing.html" class="nav-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-          </svg>
-          <span>Wellbeing Shield</span>
-        </a>
-
-        <a href="#settings" onclick="alert('Student Account Settings')" class="nav-item">
+        <a href="#settings" onclick="event.preventDefault(); if(window.showHomeGuruToast){showHomeGuruToast('Student notification preferences are active for Aryan Sharma.');}" class="nav-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
             <circle cx="12" cy="12" r="3"></circle>
             <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
@@ -149,7 +157,7 @@
             <input type="text" class="search-pill-input" placeholder="Search tutors or subjects..." onkeydown="if(event.key === 'Enter') window.location.href='search.html?q=' + encodeURIComponent(this.value)">
           </div>
 
-          <button class="icon-pill-btn" onclick="alert('Notification: Upcoming Physics session tomorrow at 5:30 PM with Dr. Rajeshwar Sharma.')">
+          <button type="button" class="icon-pill-btn" aria-label="Session reminder" onclick="if(window.showHomeGuruToast){showHomeGuruToast('Upcoming Physics session tomorrow at 5:30 PM with Dr. Rajeshwar Sharma.');}">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
               <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
@@ -183,21 +191,22 @@
         </div>
       </header>
 
-      <!-- Student Banner Card (Forest Green & Gold Theme) -->
+      <!-- Student Banner Card -->
       <section class="student-hero-banner">
         <div class="student-info-flex">
           <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" class="student-large-avatar" alt="Aryan Sharma">
           <div>
-            <div style="display:flex; align-items:center; gap:8px;">
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
               <h2 class="student-name-title">Aryan Sharma</h2>
-              <span style="background:var(--gold); color:var(--green-dark); font-size:0.72rem; font-weight:800; padding:2px 8px; border-radius:6px;">
+              <span class="student-verified-pill">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 Verified Student
               </span>
             </div>
             <p class="student-meta-sub">
               Class 12 (CBSE + JEE Main Aspirant) • Malviya Nagar, Jaipur
             </p>
-            <p style="font-size:0.78rem; color:rgba(247,243,234,0.65); margin-top:2px;">
+            <p class="student-parent-sub">
               Parent Contact: Suman Joshi (+91 98765 43210)
             </p>
 
@@ -218,8 +227,8 @@
           </div>
         </div>
 
-        <div>
-          <a href="wellbeing.html" style="display:inline-flex; align-items:center; gap:6px; padding:10px 18px; border-radius:12px; background:rgba(255,255,255,0.12); color:#FFF; font-size:0.82rem; font-weight:700; text-decoration:none; border:1px solid rgba(217, 88, 90,0.3);">
+        <div class="student-banner-actions">
+          <a href="wellbeing.html" class="student-hero-cta">
             <span>Take Weekly Mood Check</span>
             <span>→</span>
           </a>
@@ -227,92 +236,90 @@
       </section>
 
       <!-- My Hired Home Tutors & Subject Slots Section -->
-      <section style="margin-bottom:32px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+      <section style="margin-bottom:24px;">
+        <div class="profile-section-head">
           <div>
-            <h3 style="font-size:1.2rem; font-weight:800; color:var(--green-primary); letter-spacing:-0.02em;">
-              My Hired Home Tutors &amp; Learning Slots
-            </h3>
-            <p style="font-size:0.82rem; color:var(--text-muted);">
-              Manage your personal educators. Click any unhired slot (+) to search top verified tutors in your city.
-            </p>
+            <h3 class="profile-section-title">My Hired Home Tutors &amp; Learning Slots</h3>
+            <p class="profile-section-sub">Manage your personal educators or pick an empty slot to add a verified city tutor.</p>
           </div>
-          <a href="search.html" style="font-size:0.82rem; font-weight:700; color:var(--gold-hover); text-decoration:none;">
+          <a href="search.html" class="card-header-link">
             Browse All Jaipur Tutors →
           </a>
         </div>
 
-        <!-- 4-Slot Grid: Hired Teachers + Plus Boxes -->
+        <!-- 4-Slot Grid: Hired Teacher + Subject Discovery Slots -->
         <div class="hired-teachers-grid">
           
-          <!-- Slot 1: HIRED TEACHER (Physics) with "Visit Teacher Profile" button -->
-          <div class="hired-teacher-card">
-            <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-              <span class="hired-badge-active">● Hired Teacher</span>
-              <span style="font-size:0.72rem; color:var(--gold-hover); font-weight:800; background:var(--gold-soft); padding:2px 8px; border-radius:4px;">
-                Rank 1 in Jaipur
+          <!-- Slot 1: HIRED TEACHER -->
+          <article class="hired-teacher-card">
+            <div class="hired-card-top-pills">
+              <span class="hired-badge-active">
+                <span class="live-pulse-dot" aria-hidden="true"></span>
+                Hired Teacher
               </span>
+              <span class="hired-rank-chip">Rank #1 Jaipur</span>
             </div>
 
-            <div style="display:flex; gap:12px; align-items:center; margin:10px 0 14px 0;">
-              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=140&q=80" style="width:52px; height:52px; border-radius:14px; object-fit:cover; border:2px solid var(--gold);" alt="Dr. Rajeshwar">
-              <div>
-                <h4 style="font-size:0.95rem; font-weight:800; color:var(--green-primary);">Dr. Rajeshwar Sharma</h4>
-                <p style="font-size:0.75rem; color:var(--text-muted); font-weight:600;">Physics • JEE &amp; Board Focus</p>
-                <div style="display:flex; align-items:center; gap:6px; margin-top:2px;">
-                  <span style="color:var(--gold); display:inline-flex; gap:2px;"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
-                  <span style="font-size:0.72rem; font-weight:800; color:var(--text-dark);">4.95 Rating</span>
+            <div class="hired-tutor-profile">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=140&q=80" class="hired-tutor-avatar" alt="Dr. Rajeshwar Sharma">
+              <div style="min-width:0;">
+                <h4 class="hired-tutor-name">Dr. Rajeshwar Sharma</h4>
+                <p class="hired-tutor-subject">Physics • JEE &amp; Board Focus</p>
+                <div class="hired-tutor-rating">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="#DF5558"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <span>4.95 Rating</span>
                 </div>
               </div>
             </div>
 
-            <!-- Schedule info -->
-            <div style="background:#F6F8F7; border-radius:10px; padding:10px; font-size:0.75rem; color:var(--text-body); margin-bottom:14px;">
-              <div><strong>Next Session:</strong> Tomorrow at 5:30 PM</div>
-              <div style="color:var(--text-muted); margin-top:2px;">Topic: Wave Optics Concept Clearing</div>
+            <div class="hired-schedule-box">
+              <div class="hired-schedule-time">Next Session: Tomorrow, 5:30 PM</div>
+              <div class="hired-schedule-topic">Wave Optics Concept Clearing</div>
             </div>
 
-            <!-- Action Button: Visit Teacher Profile (Dedicated Separate Page) -->
-            <a href="tutor-profile.html?id=tutor-1" class="btn-visit-teacher" style="text-decoration:none;">
-              <span>Visit Your Teacher's Profile</span>
+            <a href="tutor-profile.html?id=tutor-1" class="btn-visit-teacher">
+              <span>Visit Teacher Profile</span>
               <span>→</span>
             </a>
-          </div>
+          </article>
 
-          <!-- Slot 2: NOT HIRED (Mathematics) -> + Box (Clicks to Search Maths Tutors) -->
+          <!-- Slot 2: Mathematics -->
           <a href="search.html?subject=Mathematics&city=jaipur" class="add-teacher-box" title="Click to search Mathematics home tutors in Jaipur">
-            <div class="plus-icon-circle">+</div>
+            <span class="slot-subject-chip">Mathematics</span>
+            <div class="plus-icon-circle" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </div>
             <h4 class="add-teacher-title">Hire Mathematics Tutor</h4>
             <p class="add-teacher-sub">
-              No Maths educator hired yet. Click to view Jaipur's top calculus &amp; algebra mentors.
+              Explore Jaipur's verified calculus and algebra mentors for 1-on-1 home sessions.
             </p>
-            <span style="margin-top:12px; font-size:0.75rem; font-weight:800; color:var(--gold-hover);">
-              Browse Maths Tutors →
-            </span>
+            <span class="slot-cta-pill">Browse Maths Tutors →</span>
           </a>
 
-          <!-- Slot 3: NOT HIRED (Chemistry) -> + Box (Clicks to Search Chemistry Tutors) -->
+          <!-- Slot 3: Chemistry -->
           <a href="search.html?subject=Chemistry&city=jaipur" class="add-teacher-box" title="Click to search Chemistry home tutors in Jaipur">
-            <div class="plus-icon-circle">+</div>
+            <span class="slot-subject-chip">Chemistry</span>
+            <div class="plus-icon-circle" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </div>
             <h4 class="add-teacher-title">Hire Chemistry Tutor</h4>
             <p class="add-teacher-sub">
-              Need organic mechanisms help? Click to find verified Chemistry tutors in Malviya Nagar.
+              Find verified Organic &amp; Physical Chemistry educators near Malviya Nagar.
             </p>
-            <span style="margin-top:12px; font-size:0.75rem; font-weight:800; color:var(--gold-hover);">
-              Browse Chemistry Tutors →
-            </span>
+            <span class="slot-cta-pill">Browse Chemistry Tutors →</span>
           </a>
 
-          <!-- Slot 4: NOT HIRED (Coding / Biology) -> + Box -->
+          <!-- Slot 4: Extra Subject -->
           <a href="search.html?city=jaipur" class="add-teacher-box" title="Click to search any subject tutor">
-            <div class="plus-icon-circle">+</div>
+            <span class="slot-subject-chip">Optional Slot</span>
+            <div class="plus-icon-circle" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            </div>
             <h4 class="add-teacher-title">Add Extra Subject Tutor</h4>
             <p class="add-teacher-sub">
-              Biology, Coding, English, or Mental Counseling. Click to explore all verified profiles.
+              Add Biology, Coding, English, or certified study counselor support at home.
             </p>
-            <span style="margin-top:12px; font-size:0.75rem; font-weight:800; color:var(--gold-hover);">
-              Explore All Tutors →
-            </span>
+            <span class="slot-cta-pill">Explore All Tutors →</span>
           </a>
 
         </div>
@@ -325,13 +332,13 @@
         <div class="dashboard-card">
           <div class="card-header-row">
             <h3 class="card-header-title">Recent Completed Home Lessons</h3>
-            <span style="font-size:0.75rem; font-weight:700; color:#2F6F73;">100% Attendance</span>
+            <span class="profile-status-pill teal">100% Attendance</span>
           </div>
 
           <div class="activity-list">
-            <div class="activity-item">
+            <div class="profile-lesson-row">
               <div class="activity-info">
-                <div style="width:36px; height:36px; border-radius:8px; background:rgba(74, 44, 42,0.06); display:flex; align-items:center; justify-content:center; color:var(--green-primary); flex-shrink:0;">
+                <div class="profile-lesson-icon">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
                 </div>
                 <div>
@@ -339,12 +346,12 @@
                   <p class="activity-meta">Dr. Rajeshwar Sharma • 1 hr 30 min • Home Visit</p>
                 </div>
               </div>
-              <span style="font-size:0.78rem; font-weight:800; color:#2F6F73;">Completed</span>
+              <span class="profile-status-pill teal">Completed</span>
             </div>
 
-            <div class="activity-item">
+            <div class="profile-lesson-row">
               <div class="activity-info">
-                <div style="width:36px; height:36px; border-radius:8px; background:rgba(74, 44, 42,0.06); display:flex; align-items:center; justify-content:center; color:var(--green-primary); flex-shrink:0;">
+                <div class="profile-lesson-icon">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
                 </div>
                 <div>
@@ -352,7 +359,7 @@
                   <p class="activity-meta">Dr. Rajeshwar Sharma • 1 hr • Home Visit</p>
                 </div>
               </div>
-              <span style="font-size:0.78rem; font-weight:800; color:#2F6F73;">Completed</span>
+              <span class="profile-status-pill teal">Completed</span>
             </div>
           </div>
         </div>
@@ -364,19 +371,22 @@
             <a href="rankings.html" class="card-header-link">How Ranking Works →</a>
           </div>
 
-          <p style="font-size:0.8rem; color:var(--text-body); line-height:1.5; margin-bottom:12px;">
-            Your feedback directly powers the <strong>4-Factor City Ranking</strong> for teachers in Jaipur.
+          <p style="font-size:0.84rem; color:var(--text-secondary); line-height:1.5; margin-bottom:14px;">
+            Your verified feedback powers the <strong style="color:var(--text-main);">4-Factor City Ranking</strong> for teachers in Jaipur.
           </p>
 
-          <div style="background:#F6F8F7; border-radius:12px; padding:14px;">
-            <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
-              <strong style="font-size:0.85rem; color:var(--green-primary);">Dr. Rajeshwar Sharma</strong>
-              <span style="color:var(--gold); display:inline-flex; gap:2px;"><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+          <div class="profile-feedback-card">
+            <div class="profile-feedback-top">
+              <strong style="font-size:0.9rem; color:var(--text-main);">Dr. Rajeshwar Sharma</strong>
+              <span class="profile-star-badge">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <span>5.0 / 5</span>
+              </span>
             </div>
-            <p style="font-size:0.78rem; color:var(--text-body); font-style:italic;">
-              "Sir explains with real patience. Never compares me with others. I feel 10x more confident in physics now!"
+            <p class="profile-feedback-quote">
+              “Sir explains with real patience. Never compares me with others. I feel 10x more confident in physics now!”
             </p>
-            <span style="font-size:0.7rem; color:var(--text-muted); display:block; margin-top:4px;">
+            <span class="profile-feedback-meta">
               Submitted by Aryan (Student) • Verified Session
             </span>
           </div>
@@ -406,18 +416,18 @@
       </div>
 
       <!-- Formula Metrics -->
-      <div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:8px; background:#F8FAFD; border-radius:12px; padding:12px; text-align:center; margin-bottom:18px;">
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(120px, 1fr)); gap:10px; background:#FFFDFC; border:1px solid var(--border-light); border-radius:14px; padding:12px; text-align:center; margin-bottom:18px;">
         <div>
           <span style="font-size:0.65rem; color:var(--text-muted); display:block;">Student (35%)</span>
           <span id="modalStudentScore" style="font-size:0.95rem; font-weight:800; color:var(--green-primary);"></span>
         </div>
         <div>
           <span style="font-size:0.65rem; color:var(--text-muted); display:block;">Parent (25%)</span>
-          <span id="modalParentScore" style="font-size:0.95rem; font-weight:800; color:#3B82F6;"></span>
+          <span id="modalParentScore" style="font-size:0.95rem; font-weight:800; color:#2F6F73;"></span>
         </div>
         <div>
           <span style="font-size:0.65rem; color:var(--text-muted); display:block;">Regular (20%)</span>
-          <span id="modalAttendance" style="font-size:0.95rem; font-weight:800; color:#8B5CF6;"></span>
+          <span id="modalAttendance" style="font-size:0.95rem; font-weight:800; color:#C77D3A;"></span>
         </div>
         <div>
           <span style="font-size:0.65rem; color:var(--text-muted); display:block;">Result (20%)</span>
@@ -436,11 +446,11 @@
       <div id="modalDegrees" style="display:flex; flex-direction:column; gap:6px; margin-bottom:20px;"></div>
 
       <div style="display:flex; gap:12px;">
-        <button onclick="alert('WhatsApp connection opened with Dr. Rajeshwar Sharma for doubt clearing.')" style="flex:1; padding:12px; background:var(--green-primary); color:#FFF; font-weight:800; font-size:0.85rem; border-radius:10px; border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px;">
+        <button type="button" onclick="if(window.showHomeGuruToast){showHomeGuruToast('Doubt request sent to Dr. Rajeshwar Sharma.');} closeTeacherModal();" style="flex:1; padding:12px; background:var(--primary); color:#FFF; font-weight:800; font-size:0.85rem; border-radius:10px; border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px;">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
           <span>Send Doubt to Teacher</span>
         </button>
-        <button onclick="closeTeacherModal()" style="padding:12px 20px; background:#F0F3F8; color:var(--text-dark); font-weight:700; font-size:0.85rem; border-radius:10px; border:none; cursor:pointer;">
+        <button onclick="closeTeacherModal()" style="padding:12px 20px; background:#FFF0EF; color:var(--text-dark); font-weight:700; font-size:0.85rem; border-radius:10px; border:none; cursor:pointer;">
           Close
         </button>
       </div>

@@ -18,6 +18,8 @@
       </a>
 
       <nav class="sidebar-nav">
+        <span class="nav-section-label">Learning</span>
+
         <a href="index.html" class="nav-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
             <rect x="3" y="3" width="7" height="7" rx="2"></rect>
@@ -36,6 +38,24 @@
           </svg>
           <span>Find Tutors</span>
         </a>
+
+        <!-- City Rankings -->
+        <a href="rankings.html" class="nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+          </svg>
+          <span>City Rankings</span>
+        </a>
+
+        <a href="wellbeing.html" class="nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span>Wellbeing Shield</span>
+        </a>
+
+        <div class="nav-divider"></div>
+        <span class="nav-section-label">Portals</span>
 
         <!-- Teacher Portal -->
         <a href="teacher-portal.html" class="nav-item">
@@ -57,14 +77,6 @@
           <span>Family Portal</span>
         </a>
 
-        <!-- City Rankings -->
-        <a href="rankings.html" class="nav-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
-          </svg>
-          <span>City Rankings</span>
-        </a>
-
         <!-- Student Profile -->
         <a href="profile.html" class="nav-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
@@ -73,6 +85,9 @@
           </svg>
           <span>Student Profile</span>
         </a>
+
+        <div class="nav-divider"></div>
+        <span class="nav-section-label">Account</span>
 
         <!-- Student Sign In / Auth -->
         <a href="login.html" class="nav-item">
@@ -84,14 +99,7 @@
           <span>Student Sign In</span>
         </a>
 
-        <a href="wellbeing.html" class="nav-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-          </svg>
-          <span>Wellbeing Shield</span>
-        </a>
-
-        <a href="#settings" onclick="alert('Settings')" class="nav-item">
+        <a href="#settings" onclick="event.preventDefault(); if(window.showHomeGuruToast){showHomeGuruToast('Account preferences are synced with your active student profile.');}" class="nav-item">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
             <circle cx="12" cy="12" r="3"></circle>
             <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
@@ -147,10 +155,10 @@
               <circle cx="11" cy="11" r="8"></circle>
               <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
             </svg>
-            <input type="text" id="searchInput" class="search-pill-input" placeholder="Search by name, subject, area..." oninput="renderFilteredTutors()">
+            <input type="text" id="searchInput" class="search-pill-input" placeholder="Search tutor, subject, area..." aria-label="Search tutor, subject, or area" oninput="renderFilteredTutors()">
           </div>
 
-          <button class="icon-pill-btn" onclick="alert('Notification')">
+          <button type="button" class="icon-pill-btn" aria-label="Search updates" onclick="if(window.showHomeGuruToast){showHomeGuruToast('All city tutor scores updated with latest verified results.');}">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
               <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
@@ -187,7 +195,17 @@
       <div class="search-page-layout">
         
         <!-- Left Filter Sidebar -->
-        <aside class="filter-sidebar-card">
+        <aside class="filter-sidebar-card" aria-label="Filter Tutors">
+          <div class="filter-sidebar-header">
+            <span class="filter-sidebar-heading">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+              </svg>
+              <span>Filters</span>
+            </span>
+            <button type="button" onclick="resetFilters()" class="filter-quick-reset">Clear</button>
+          </div>
+
           <div class="filter-group">
             <h4 class="filter-title">City Selection</h4>
             <select id="citySelect" class="filter-select" onchange="renderFilteredTutors()">
@@ -214,19 +232,19 @@
 
           <div class="filter-group">
             <h4 class="filter-title">Max Hourly Fee</h4>
-            <div style="display:flex; justify-content:space-between; font-size:0.92rem; font-weight:800; margin-bottom:8px;">
-              <span style="color:#64748B;">₹400</span>
-              <span id="budgetValue" style="color:#BE3E42; font-weight:900; font-size:1.05rem;">₹1,000/hr</span>
+            <div class="filter-range-head">
+              <span class="filter-range-min">₹400</span>
+              <span id="budgetValue" class="filter-range-val">₹1,000/hr</span>
             </div>
             <input 
               type="range" 
               id="budgetRange" 
+              class="filter-range-slider"
               min="400" 
               max="1200" 
               step="50" 
               value="1000" 
-              style="width:100%; height:8px; accent-color:var(--green-primary); cursor:pointer;"
-              oninput="document.getElementById('budgetValue').innerText = '₹' + this.value + '/hr'; renderFilteredTutors();"
+              oninput="document.getElementById('budgetValue').innerText = '₹' + Number(this.value).toLocaleString('en-IN') + '/hr'; renderFilteredTutors();"
             >
           </div>
 
@@ -234,38 +252,27 @@
             <h4 class="filter-title">Verification Badges</h4>
             <label class="filter-checkbox-label">
               <input type="checkbox" id="verifiedOnlyCheck" onchange="renderFilteredTutors()">
-              <span style="display:flex; align-items:center; gap:6px;">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#2F6F73" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                100% ID &amp; Degree Verified
-              </span>
+              <span>100% ID &amp; Degree Verified</span>
             </label>
             <label class="filter-checkbox-label">
               <input type="checkbox" id="wellbeingCheck" onchange="renderFilteredTutors()">
-              <span style="display:flex; align-items:center; gap:6px;">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#C77D3A" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-                Mental Wellbeing Certified
-              </span>
+              <span>Mental Wellbeing Certified</span>
             </label>
           </div>
 
-          <button 
-            onclick="resetFilters()" 
-            style="width:100%; padding:12px; border-radius:12px; border:1.5px solid rgba(74, 44, 42,0.14); background:#FFFBF8; font-size:0.92rem; font-weight:800; color:#D9585A; cursor:pointer; transition:all 180ms ease;"
-            onmouseover="this.style.background='#EDE6D8'"
-            onmouseout="this.style.background='#FFFBF8'"
-          >
+          <button type="button" onclick="resetFilters()" class="filter-reset-btn">
             Reset All Filters
           </button>
         </aside>
 
         <!-- Right Results Column -->
-        <section>
+        <section style="min-width:0;">
           <!-- Results Header & Counter -->
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:22px;">
-            <div style="font-size:1.05rem; font-weight:700; color:#1E293B;">
-              Showing <span id="resultsCount" style="color:var(--green-primary); font-weight:900; font-size:1.25rem;">6</span> verified educators
+          <div class="search-results-bar">
+            <div class="search-results-count">
+              Showing <span id="resultsCount">6</span> verified educators
             </div>
-            <a href="rankings.html" style="font-size:0.92rem; color:#BE3E42; font-weight:800; text-decoration:none;">
+            <a href="rankings.html" class="card-header-link">
               View City Leaderboard Table →
             </a>
           </div>
@@ -327,8 +334,8 @@
       }
 
       container.innerHTML = filtered.map(tutor => `
-        <div class="tutor-profile-card">
-          <!-- Top Row: Rank Badge & Big Bold Price Tag -->
+        <article class="tutor-profile-card">
+          <!-- Top Row: Rank Badge & Clean Rate Tag -->
           <div class="tutor-card-header-bar">
             <span class="city-rank-pill">${tutor.badgeTitle}</span>
             <div class="tutor-rate-badge">
@@ -338,90 +345,91 @@
             </div>
           </div>
 
-          <!-- Tutor Avatar & Bio -->
+          <!-- Tutor Avatar, Credentials & Subjects -->
           <div class="tutor-card-top">
             <div class="tutor-img-wrap">
               <img src="${tutor.avatar}" class="tutor-avatar-img" alt="${tutor.name}">
               ${tutor.verified ? `<div class="verified-seal" title="100% ID & Degree Verified"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3.5"><polyline points="20 6 9 17 4 12"></polyline></svg></div>` : ''}
             </div>
-            <div style="flex:1;">
+            <div class="tutor-card-identity">
               <h3 class="tutor-card-name">${tutor.name}</h3>
-              <p class="tutor-card-subject"><strong>${tutor.experienceYears} Years Exp</strong> • ${tutor.degrees[0] || 'Senior Educator'}</p>
-              
-              <!-- Subject & Wellbeing Tags -->
-              <div class="tutor-tag-row">
-                ${tutor.subjects.slice(0, 3).map(s => `<span class="tutor-tag-pill">${s}</span>`).join('')}
-                ${tutor.wellbeingTrained ? `<span class="tutor-tag-pill wellbeing"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="display:inline-block; vertical-align:-1px; margin-right:3px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>Anti-Stress Certified</span>` : ''}
-              </div>
+              <p class="tutor-card-subject"><strong>${tutor.experienceYears} Yrs Exp</strong> • ${tutor.degrees[0] || 'Senior Educator'}</p>
             </div>
           </div>
 
-          <!-- Premium 4-Factor City Scoring Breakdown Box -->
+          <!-- Subject & Wellbeing Tags -->
+          <div class="tutor-tag-row">
+            ${tutor.subjects.slice(0, 3).map(s => `<span class="tutor-tag-pill">${s}</span>`).join('')}
+            ${tutor.wellbeingTrained ? `<span class="tutor-tag-pill wellbeing"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg><span>Anti-Stress Certified</span></span>` : ''}
+          </div>
+
+          <!-- Compact 2x2 4-Factor City Scoring Breakdown -->
           <div class="tutor-formula-metrics">
             <div class="formula-metrics-header">
               <div class="formula-title-group">
-                <span class="formula-metrics-icon">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                <span class="formula-metrics-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
                 </span>
-                <span class="formula-metrics-title">Mathematical 4-Factor City Score</span>
+                <span class="formula-metrics-title">4-Factor City Score</span>
               </div>
-              <span class="formula-metrics-score">Composite: <strong>${tutor.ratingBreakdown.compositeScore} / 100</strong></span>
+              <span class="formula-metrics-score">Composite ${tutor.ratingBreakdown.compositeScore}/100</span>
             </div>
             <div class="formula-metrics-grid">
               <div class="formula-metric-item">
-                <span class="metric-factor-name">Student (35%)</span>
-                <span class="metric-factor-val val-green">
-                  <svg width="11" height="11" viewBox="0 0 24 24" fill="#2F6F73" style="display:inline-block; vertical-align:-1px; margin-right:2px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-                  ${tutor.ratingBreakdown.studentScore}
-                </span>
-                <span class="metric-factor-sub">Concept Clarity</span>
+                <div class="metric-factor-top">
+                  <span class="metric-factor-name">Student · 35%</span>
+                  <span class="metric-factor-val val-coral">${tutor.ratingBreakdown.studentScore}</span>
+                </div>
+                <span class="metric-factor-sub">Concept Clarity Rating</span>
               </div>
               <div class="formula-metric-item">
-                <span class="metric-factor-name">Parent (25%)</span>
-                <span class="metric-factor-val val-blue">
-                  <svg width="11" height="11" viewBox="0 0 24 24" fill="#2563EB" style="display:inline-block; vertical-align:-1px; margin-right:2px;"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-                  ${tutor.ratingBreakdown.parentScore}
-                </span>
-                <span class="metric-factor-sub">Home Safety</span>
+                <div class="metric-factor-top">
+                  <span class="metric-factor-name">Parent · 25%</span>
+                  <span class="metric-factor-val val-teal">${tutor.ratingBreakdown.parentScore}</span>
+                </div>
+                <span class="metric-factor-sub">Home Safety Trust</span>
               </div>
               <div class="formula-metric-item">
-                <span class="metric-factor-name">Regular (20%)</span>
-                <span class="metric-factor-val val-purple">${tutor.ratingBreakdown.attendance}%</span>
-                <span class="metric-factor-sub">Punctual Visits</span>
+                <div class="metric-factor-top">
+                  <span class="metric-factor-name">Regular · 20%</span>
+                  <span class="metric-factor-val val-brown">${tutor.ratingBreakdown.attendance}%</span>
+                </div>
+                <span class="metric-factor-sub">Punctual Home Visits</span>
               </div>
               <div class="formula-metric-item">
-                <span class="metric-factor-name">Result (20%)</span>
-                <span class="metric-factor-val val-gold">+${tutor.ratingBreakdown.improvement}%</span>
-                <span class="metric-factor-sub">Score Gains</span>
+                <div class="metric-factor-top">
+                  <span class="metric-factor-name">Result · 20%</span>
+                  <span class="metric-factor-val val-amber">+${tutor.ratingBreakdown.improvement}%</span>
+                </div>
+                <span class="metric-factor-sub">Exam Score Gains</span>
               </div>
             </div>
           </div>
 
           <!-- Philosophy Quote -->
           <div class="tutor-quote-box">
-            <span class="quote-mark">“</span>
             <span class="quote-text">${tutor.tagline}</span>
           </div>
 
-          <!-- Location & Timing -->
+          <!-- Location -->
           <div class="tutor-location-info">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="location-pin-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="location-pin-icon" aria-hidden="true">
               <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
               <circle cx="12" cy="10" r="3"></circle>
             </svg>
-            <span><strong>Home Visits:</strong> ${tutor.areas.slice(0, 3).join(', ')} <span class="city-badge">(${tutor.cityName})</span></span>
+            <span><strong>Visits:</strong> ${tutor.areas.slice(0, 3).join(', ')} <span class="city-badge">(${tutor.cityName})</span></span>
           </div>
 
-          <!-- Actions -->
+          <!-- Anchored Card Actions -->
           <div class="tutor-card-actions">
-            <button onclick="bookTutorDemo('${tutor.id}')" class="btn-book-demo">
+            <button type="button" onclick="bookTutorDemo('${tutor.id}')" class="btn-book-demo">
               Book Free Demo →
             </button>
             <a href="tutor-profile.html?id=${tutor.id}" class="btn-view-profile">
               View Profile →
             </a>
           </div>
-        </div>
+        </article>
       `).join('');
     }
 
@@ -501,22 +509,22 @@
       </div>
 
       <!-- Formula Metrics -->
-      <div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; background:#FFFBF8; border:1.5px solid rgba(74, 44, 42,0.12); border-radius:18px; padding:18px; text-align:center; margin-bottom:24px;">
-        <div style="background:#FFF; padding:12px 8px; border-radius:12px; border:1px solid rgba(74, 44, 42,0.08);">
-          <span style="font-size:0.8rem; font-weight:800; color:#475569; display:block; margin-bottom:4px;">Student (35%)</span>
-          <span id="modalStudentScore" style="font-size:1.35rem; font-weight:900; color:var(--green-primary);"></span>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(120px, 1fr)); gap:10px; background:var(--bg-app); border:1px solid var(--border-light); border-radius:16px; padding:14px; text-align:center; margin-bottom:20px;">
+        <div style="background:#FFFFFF; padding:10px 8px; border-radius:12px; border:1px solid var(--border-card);">
+          <span style="font-size:0.75rem; font-weight:700; color:var(--text-secondary); display:block; margin-bottom:4px;">Student (35%)</span>
+          <span id="modalStudentScore" style="font-size:1.25rem; font-weight:800; color:var(--primary);"></span>
         </div>
-        <div style="background:#FFF; padding:12px 8px; border-radius:12px; border:1px solid rgba(74, 44, 42,0.08);">
-          <span style="font-size:0.8rem; font-weight:800; color:#475569; display:block; margin-bottom:4px;">Parent (25%)</span>
-          <span id="modalParentScore" style="font-size:1.35rem; font-weight:900; color:#2563EB;"></span>
+        <div style="background:#FFFFFF; padding:10px 8px; border-radius:12px; border:1px solid var(--border-card);">
+          <span style="font-size:0.75rem; font-weight:700; color:var(--text-secondary); display:block; margin-bottom:4px;">Parent (25%)</span>
+          <span id="modalParentScore" style="font-size:1.25rem; font-weight:800; color:var(--accent-teal);"></span>
         </div>
-        <div style="background:#FFF; padding:12px 8px; border-radius:12px; border:1px solid rgba(74, 44, 42,0.08);">
-          <span style="font-size:0.8rem; font-weight:800; color:#475569; display:block; margin-bottom:4px;">Regular (20%)</span>
-          <span id="modalAttendance" style="font-size:1.35rem; font-weight:900; color:#7C3AED;"></span>
+        <div style="background:#FFFFFF; padding:10px 8px; border-radius:12px; border:1px solid var(--border-card);">
+          <span style="font-size:0.75rem; font-weight:700; color:var(--text-secondary); display:block; margin-bottom:4px;">Regular (20%)</span>
+          <span id="modalAttendance" style="font-size:1.25rem; font-weight:800; color:var(--text-main);"></span>
         </div>
-        <div style="background:#FFF; padding:12px 8px; border-radius:12px; border:1px solid rgba(74, 44, 42,0.08);">
-          <span style="font-size:0.8rem; font-weight:800; color:#475569; display:block; margin-bottom:4px;">Result (20%)</span>
-          <span id="modalImprovement" style="font-size:1.35rem; font-weight:900; color:#BE3E42;"></span>
+        <div style="background:#FFFFFF; padding:10px 8px; border-radius:12px; border:1px solid var(--border-card);">
+          <span style="font-size:0.75rem; font-weight:700; color:var(--text-secondary); display:block; margin-bottom:4px;">Result (20%)</span>
+          <span id="modalImprovement" style="font-size:1.25rem; font-weight:800; color:var(--accent-amber);"></span>
         </div>
       </div>
 
@@ -534,7 +542,7 @@
         <button onclick="bookTutorDemo(currentSelectedTutorId || 'tutor-1'); closeTutorModal();" style="flex:1; padding:13px; background:var(--green-primary); color:#FFF; font-weight:800; font-size:0.9rem; border-radius:12px; border:none; cursor:pointer;">
           Book Free 1-on-1 Demo →
         </button>
-        <button onclick="closeTutorModal()" style="padding:13px 22px; background:#F0F3F8; color:var(--text-dark); font-weight:700; font-size:0.9rem; border-radius:12px; border:none; cursor:pointer;">
+        <button onclick="closeTutorModal()" style="padding:13px 22px; background:#FFF0EF; color:var(--text-dark); font-weight:700; font-size:0.9rem; border-radius:12px; border:none; cursor:pointer;">
           Close
         </button>
       </div>

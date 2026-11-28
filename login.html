@@ -278,7 +278,7 @@
 
     .auth-greeting-header p {
       font-size: 0.9rem;
-      color: #64748B;
+      color: #776766;
       font-weight: 500;
     }
 
@@ -303,7 +303,7 @@
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      color: #475569;
+      color: #776766;
       margin-bottom: 8px;
     }
 
@@ -317,7 +317,7 @@
       width: 100%;
       padding: 13px 18px;
       border-radius: 14px;
-      border: 1.5px solid #E2E8F0;
+      border: 1.5px solid #F0DEDC;
       background: #FFFFFF;
       font-family: inherit;
       font-size: 0.92rem;
@@ -338,7 +338,7 @@
       right: 14px;
       background: none;
       border: none;
-      color: #94A3B8;
+      color: #9E8B89;
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -363,7 +363,7 @@
       display: flex;
       align-items: center;
       gap: 8px;
-      color: #334155;
+      color: #5C3F3D;
       cursor: pointer;
       font-weight: 600;
     }
@@ -375,7 +375,7 @@
     }
 
     .auth-forgot-link {
-      color: #64748B;
+      color: #776766;
       text-decoration: none;
       font-weight: 600;
     }
@@ -417,7 +417,7 @@
       padding: 13px 20px;
       background: #FFFFFF;
       color: #4A2C2A;
-      border: 1.5px solid #CBD5E1;
+      border: 1.5px solid #F0DEDC;
       border-radius: 14px;
       font-family: inherit;
       font-size: 0.95rem;
@@ -471,7 +471,7 @@
       align-items: center;
       text-align: center;
       margin: 22px 0 18px 0;
-      color: #94A3B8;
+      color: #9E8B89;
       font-size: 0.78rem;
       font-weight: 600;
     }
@@ -480,7 +480,7 @@
     .auth-divider::after {
       content: '';
       flex: 1;
-      border-bottom: 1px solid #E2E8F0;
+      border-bottom: 1px solid #F0DEDC;
     }
 
     .auth-divider span {
@@ -498,7 +498,7 @@
     .social-btn {
       padding: 12px;
       border-radius: 12px;
-      border: 1.5px solid #E2E8F0;
+      border: 1.5px solid #F0DEDC;
       background: #FFFFFF;
       display: flex;
       align-items: center;
@@ -509,7 +509,7 @@
     }
 
     .social-btn:hover {
-      background: #F8FAFC;
+      background: #FFFDFC;
       border-color: #D9585A;
       transform: translateY(-1px);
     }
@@ -517,13 +517,13 @@
     /* Legal / Wellbeing Guarantee */
     .auth-legal-footer {
       font-size: 0.74rem;
-      color: #94A3B8;
+      color: #9E8B89;
       text-align: center;
       line-height: 1.5;
     }
 
     .auth-legal-footer a {
-      color: #475569;
+      color: #776766;
       font-weight: 600;
       text-decoration: underline;
     }
@@ -699,7 +699,7 @@
               <input type="checkbox" id="rememberMe" checked>
               <span>Remember this device</span>
             </label>
-            <a href="#" onclick="alert('Password reset link sent to your registered WhatsApp.'); return false;" class="auth-forgot-link">
+            <a href="#" onclick="if(window.showHomeGuruToast){showHomeGuruToast('Password reset link sent to your registered WhatsApp.');} return false;" class="auth-forgot-link">
               Forgot password?
             </a>
           </div>
@@ -726,7 +726,7 @@
               Demo Login: Student (Aryan Sharma &bull; Class 12)
             </button>
             <div style="display:grid; grid-template-columns: 1fr 1fr; gap:8px;">
-              <button type="button" class="demo-login-pill" style="border-color:#2563EB; color:#1D4ED8; background:rgba(37,99,235,0.06);" onclick="demoLoginTeacher()">
+              <button type="button" class="demo-login-pill" style="border-color:#2F6F73; color:#225659; background:rgba(47, 111, 115,0.06);" onclick="demoLoginTeacher()">
                 Teacher Portal Demo
               </button>
               <button type="button" class="demo-login-pill" style="border-color:#C77D3A; color:#BE3E42; background:rgba(217, 88, 90,0.08);" onclick="demoLoginParent()">
@@ -773,14 +773,14 @@
             <span>Firebase Project: homeguru-5b281</span>
           </div>
           <br>
-          <button type="button" onclick="openFirebaseConfigModal()" style="background:none; border:none; font-size:0.75rem; color:#64748B; text-decoration:underline; cursor:pointer; margin-top:6px;">
+          <button type="button" onclick="openFirebaseConfigModal()" style="background:none; border:none; font-size:0.75rem; color:#776766; text-decoration:underline; cursor:pointer; margin-top:6px;">
             Paste Firebase Web API Key
           </button>
         </div>
 
         <!-- Educator Setup Link -->
         <div style="margin: 18px 0; padding: 12px; background: rgba(74, 44, 42,0.04); border-radius: 12px; text-align: center;">
-          <span style="font-size: 0.8rem; color: #475569;">Are you an educator? </span>
+          <span style="font-size: 0.8rem; color: #776766;">Are you an educator? </span>
           <a href="teacher-setup.html" style="font-size: 0.82rem; font-weight: 800; color: #D9585A; text-decoration: none;">
             Join &amp; Verify Profile as Teacher →
           </a>
@@ -956,14 +956,14 @@
       } catch (err) {
         console.error('Google Auth Error:', err);
         if (err.code === 'auth/operation-not-allowed') {
-          alert('Google Sign-In is not enabled yet in your Firebase Console!\n\nTo enable it:\n1. Open Firebase Console -> Project homeguru-5b281\n2. Click "Authentication" -> "Sign-in method"\n3. Click "Google" and toggle "Enable", then click Save.');
+          if (window.showHomeGuruToast) showHomeGuruToast('Enable Google Sign-In in Firebase Console -> Authentication -> Sign-in method.', 5500);
         } else if (err.code === 'auth/unauthorized-domain') {
-          alert('Localhost is not authorized yet in Firebase Console!\n\nTo add it:\n1. Open Firebase Console -> Authentication -> Settings -> Authorized domains\n2. Add "localhost".');
+          if (window.showHomeGuruToast) showHomeGuruToast('Add "localhost" under Firebase Authentication -> Settings -> Authorized domains.', 5500);
         } else if (err.code === 'auth/popup-closed-by-user') {
           if (label) label.innerText = originalText;
           return;
         } else {
-          alert('Firebase Notice: ' + err.message + '\n\nContinuing in Demo Student mode...');
+          if (window.showHomeGuruToast) showHomeGuruToast('Firebase Notice: ' + err.message + ' — continuing in Demo Student mode.', 4500);
           demoLoginAryan();
           return;
         }
@@ -979,7 +979,7 @@
         return handleGoogleAuth();
       }
 
-      alert('Connecting securely to ' + provider + ' for HomeGuru Student Verification...');
+      if (window.showHomeGuruToast) showHomeGuruToast('Connecting securely to ' + provider + ' for HomeGuru Student Verification...');
       setTimeout(() => {
         demoLoginAryan();
       }, 400);
@@ -1005,7 +1005,7 @@
     function saveFirebaseModalConfig() {
       const apiKey = document.getElementById('modalApiKey').value.trim();
       if (!apiKey) {
-        alert('Please enter your Firebase Web API Key.');
+        if (window.showHomeGuruToast) showHomeGuruToast('Please enter your Firebase Web API Key.');
         return;
       }
       if (window.HomeGuruFirebase) {
@@ -1036,14 +1036,14 @@
 
   <!-- Modal for Instant Firebase Credentials Entry & Realtime Database Seed -->
   <div id="firebaseConfigModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(58, 31, 29,0.6); backdrop-filter:blur(6px); z-index:9999; align-items:center; justify-content:center;">
-    <div style="background:#FFFFFF; border-radius:24px; padding:32px; max-width:540px; width:92%; box-shadow:0 20px 50px rgba(0,0,0,0.3); border:1px solid #CBD5E1; max-height:90vh; overflow-y:auto;">
+    <div style="background:#FFFFFF; border-radius:24px; padding:32px; max-width:540px; width:92%; box-shadow:0 20px 50px rgba(0,0,0,0.3); border:1px solid #F0DEDC; max-height:90vh; overflow-y:auto;">
       <h3 style="font-size:1.3rem; color:#D9585A; margin-bottom:8px;">Firebase Configuration (homeguru-5b281)</h3>
-      <p style="font-size:0.88rem; color:#475569; margin-bottom:16px; line-height:1.5;">
+      <p style="font-size:0.88rem; color:#776766; margin-bottom:16px; line-height:1.5;">
         Paste your Firebase Web App API Key from Firebase Console (<strong>Project settings &gt; General &gt; Your apps</strong>) to activate live Google Authentication.
       </p>
       <div style="margin-bottom:16px;">
         <label style="font-size:0.85rem; font-weight:800; color:#D9585A;">Web API Key (apiKey)</label>
-        <input type="text" id="modalApiKey" style="width:100%; padding:11px 14px; border:1.5px solid #CBD5E1; border-radius:10px; font-family:inherit; margin-top:5px; font-size:0.92rem;" placeholder="AIzaSy...">
+        <input type="text" id="modalApiKey" style="width:100%; padding:11px 14px; border:1.5px solid #F0DEDC; border-radius:10px; font-family:inherit; margin-top:5px; font-size:0.92rem;" placeholder="AIzaSy...">
       </div>
 
       <!-- Realtime Database Quick Setup Guide (Fix for ": null") -->
@@ -1052,10 +1052,10 @@
           <span style="font-size:1.1rem;"></span>
           <strong style="font-size:0.92rem; color:#D9585A;">Populate Realtime Database (Fix ": null")</strong>
         </div>
-        <p style="font-size:0.82rem; color:#475569; line-height:1.45; margin-bottom:8px;">
+        <p style="font-size:0.82rem; color:#776766; line-height:1.45; margin-bottom:8px;">
           Your database file <code>homeguru-initial-data.json</code> is prepared with all verified tutors, Aryan's student account, and rankings:
         </p>
-        <ol style="font-size:0.82rem; color:#1E293B; padding-left:18px; line-height:1.6; font-weight:600;">
+        <ol style="font-size:0.82rem; color:#452C2B; padding-left:18px; line-height:1.6; font-weight:600;">
           <li>In Firebase Console, click the <strong>three dots (⋮)</strong> next to your Realtime Database URL.</li>
           <li>Click <strong>Import JSON</strong>.</li>
           <li>Choose <code>D:\home-T\HOMEGURU\homeguru-initial-data.json</code> and confirm.</li>
@@ -1063,7 +1063,7 @@
       </div>
 
       <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:10px;">
-        <button type="button" onclick="closeFirebaseModal()" style="padding:10px 18px; border-radius:10px; border:1.5px solid #CBD5E1; background:#FFFFFF; font-weight:700; cursor:pointer;">Cancel</button>
+        <button type="button" onclick="closeFirebaseModal()" style="padding:10px 18px; border-radius:10px; border:1.5px solid #F0DEDC; background:#FFFFFF; font-weight:700; cursor:pointer;">Cancel</button>
         <button type="button" onclick="saveFirebaseModalConfig()" style="padding:10px 22px; border-radius:10px; border:none; background:#D9585A; color:#FFFFFF; font-weight:800; cursor:pointer; box-shadow:0 4px 14px rgba(74, 44, 42,0.25);">Save &amp; Activate Google Auth</button>
       </div>
     </div>
