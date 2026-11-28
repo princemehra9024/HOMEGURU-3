@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>City-Wise Tutor Rankings | HomeGuru</title>
-  <link rel="stylesheet" href="dashboard.css?v=20261128">
+  <link rel="stylesheet" href="dashboard.css?v=20261129">
 </head>
 <body>
 
@@ -13,7 +13,8 @@
     <!-- 1. LEFT SIDEBAR -->
     <aside class="app-sidebar">
       <a href="index.html" class="sidebar-logo" aria-label="HomeGuru Dashboard">
-        <img src="logo.png" alt="HomeGuru" class="logo-img" style="width:100%;max-width:238px;height:auto;max-height:82px;object-fit:contain;object-position:left center;display:block;">
+        <img src="logo.png" alt="HomeGuru" class="logo-img">
+        <span class="sidebar-mini-mark">HG</span>
       </a>
 
       <nav class="sidebar-nav">
@@ -113,9 +114,18 @@
     <main class="app-main">
       <!-- Mobile Top Brand Header (Visible on <=820px) -->
       <div class="mobile-top-bar">
-        <a href="index.html" class="mobile-top-logo" aria-label="HomeGuru Home">
-          <img src="logo.png" alt="HomeGuru">
-        </a>
+        <div class="mobile-top-left">
+          <button type="button" class="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+          <a href="index.html" class="mobile-top-logo" aria-label="HomeGuru Home">
+            <img src="logo.png" alt="HomeGuru">
+          </a>
+        </div>
         <div class="mobile-top-actions">
           <a href="search.html" class="mobile-top-btn">Find Tutors</a>
           <a href="login.html" class="mobile-top-btn primary">Sign In</a>
@@ -227,7 +237,7 @@
 
   </div>
 
-  <script src="shared-data.js?v=20261128"></script>
+  <script src="shared-data.js?v=20261129"></script>
   <script>
     let activeCity = 'jaipur';
 

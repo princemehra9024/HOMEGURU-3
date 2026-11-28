@@ -257,6 +257,149 @@ function getTutorById(id) {
 // Global booking handler
 function bookTutorDemo(tutorId, date, time) {
   const tutor = getTutorById(tutorId);
-  alert(`Free Demo Reserved:\n\nTutor: ${tutor.name}\nSlot: ${date || 'Tomorrow'} at ${time || '5:00 PM'}\n\nA confirmation WhatsApp has been sent to your registered phone number.`);
+  showHomeGuruToast(`Free Demo Reserved with ${tutor.name} (${date || 'Tomorrow'} at ${time || '5:00 PM'}).`);
 }
+
+// Non-blocking SaaS Toast Helper
+function showHomeGuruToast(message, duration = 3600) {
+  let toast = document.getElementById('hgGlobalToast');
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.id = 'hgGlobalToast';
+    toast.className = 'hg-toast';
+    toast.setAttribute('role', 'status');
+    toast.setAttribute('aria-live', 'polite');
+    document.body.appendChild(toast);
+  }
+  toast.innerHTML = `
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8CE0DC" stroke-width="2.4" style="flex-shrink:0;">
+      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+    </svg>
+    <span>${String(message).replace(/</g, '&lt;').replace(/>/g, '&gt;')}</span>
+  `;
+  toast.classList.add('show');
+  clearTimeout(toast._hideTimer);
+  toast._hideTimer = setTimeout(() => toast.classList.remove('show'), duration);
+}
+window.showHomeGuruToast = showHomeGuruToast;
+
+// Unified Shell Controller: Desktop Collapsible Sidebar + Mobile Navigation Drawer
+(function initHomeGuruShell() {
+  const STORAGE_KEY = 'homeguru_sidebar_collapsed';
+
+  function setupShell() {
+    const sidebar = document.querySelector('.app-sidebar');
+    if (!sidebar) return;
+
+    // 1. Ensure sidebar header row with logo mini-mark, collapse toggle, and drawer close button
+    const logoLink = sidebar.querySelector('.sidebar-logo');
+    if (logoLink && !logoLink.querySelector('.sidebar-mini-mark')) {
+      const mini = document.createElement('span');
+      mini.className = 'sidebar-mini-mark';
+      mini.textContent = 'HG';
+      logoLink.appendChild(mini);
+    }
+
+    let headerRow = sidebar.querySelector('.sidebar-header-row');
+    if (!headerRow && logoLink) {
+      headerRow = document.createElement('div');
+      headerRow.className = 'sidebar-header-row';
+      logoLink.parentNode.insertBefore(headerRow, logoLink);
+      headerRow.appendChild(logoLink);
+    }
+
+    if (headerRow && !headerRow.querySelector('.sidebar-collapse-btn')) {
+      const collapseBtn = document.createElement('button');
+      collapseBtn.type = 'button';
+      collapseBtn.className = 'sidebar-collapse-btn';
+      collapseBtn.setAttribute('aria-label', 'Toggle sidebar');
+      collapseBtn.title = 'Collapse or expand sidebar';
+      collapseBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg>';
+      collapseBtn.addEventListener('click', () => {
+        const nextCollapsed = !sidebar.classList.contains('collapsed');
+        sidebar.classList.toggle('collapsed', nextCollapsed);
+        try {
+          localStorage.setItem(STORAGE_KEY, nextCollapsed ? '1' : '0');
+        } catch (e) {}
+      });
+      headerRow.appendChild(collapseBtn);
+    }
+
+    if (headerRow && !headerRow.querySelector('.sidebar-drawer-close')) {
+      const closeBtn = document.createElement('button');
+      closeBtn.type = 'button';
+      closeBtn.className = 'sidebar-drawer-close';
+      closeBtn.setAttribute('aria-label', 'Close navigation menu');
+      closeBtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>';
+      headerRow.appendChild(closeBtn);
+    }
+
+    // 2. Restore desktop collapsed state & add tooltips for collapsed mode
+    try {
+      if (window.innerWidth > 820 && localStorage.getItem(STORAGE_KEY) === '1') {
+        sidebar.classList.add('collapsed');
+      }
+    } catch (e) {}
+
+    sidebar.querySelectorAll('.nav-item').forEach((item) => {
+      const labelEl = item.querySelector('span');
+      if (labelEl && !item.getAttribute('title')) {
+        item.setAttribute('title', labelEl.textContent.trim());
+      }
+    });
+
+    // 3. Backdrop + Mobile Navigation Drawer handlers
+    let backdrop = document.querySelector('.sidebar-backdrop');
+    if (!backdrop) {
+      backdrop = document.createElement('div');
+      backdrop.className = 'sidebar-backdrop';
+      document.body.appendChild(backdrop);
+    }
+
+    const menuBtn = document.querySelector('.mobile-menu-btn');
+    const drawerCloseBtn = sidebar.querySelector('.sidebar-drawer-close');
+
+    function closeDrawer() {
+      sidebar.classList.remove('drawer-open');
+      backdrop.classList.remove('open');
+      if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    function openDrawer() {
+      sidebar.classList.add('drawer-open');
+      backdrop.classList.add('open');
+      if (menuBtn) menuBtn.setAttribute('aria-expanded', 'true');
+    }
+
+    if (menuBtn) {
+      menuBtn.addEventListener('click', () => {
+        if (sidebar.classList.contains('drawer-open')) closeDrawer();
+        else openDrawer();
+      });
+    }
+
+    if (drawerCloseBtn) drawerCloseBtn.addEventListener('click', closeDrawer);
+    backdrop.addEventListener('click', closeDrawer);
+
+    sidebar.querySelectorAll('.nav-item').forEach((link) => {
+      link.addEventListener('click', () => {
+        if (window.innerWidth <= 820) closeDrawer();
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && sidebar.classList.contains('drawer-open')) {
+        closeDrawer();
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', setupShell);
+  } else {
+    setupShell();
+  }
+})();
+
 
