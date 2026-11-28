@@ -11,34 +11,44 @@
 
 :root {
   /* HomeGuru New Color Palette Ã¢â‚¬â€ Coral & Brown */
-  --green-primary: #D9585A;    /* Coral Red (Primary) */
+  --green-primary: #D9585A;
+  /* Coral Red (Primary) */
   --green-dark: #BE3E42;
   --green-deep: #9B2C30;
-  --green-light: #BE3E42;      /* Deep Red */
+  --green-light: #BE3E42;
+  /* Deep Red */
   --green-soft: #E4605B;
   --green-tint: rgba(217, 88, 90, 0.06);
   --green-tint-hover: rgba(217, 88, 90, 0.11);
   --green-border: #F0D5D5;
 
-  --bg-app: #FFFBF8;          /* Off-White / Warm Background */
-  --bg-card: #FFFFFF;         /* Crisp White Cards */
-  --bg-banner: #FDF3F3;       /* Soft Blush Tint for Secondary Banners */
+  --bg-app: #FFFBF8;
+  /* Off-White / Warm Background */
+  --bg-card: #FFFFFF;
+  /* Crisp White Cards */
+  --bg-banner: #FDF3F3;
+  /* Soft Blush Tint for Secondary Banners */
   --bg-banner-border: #F0D5D5;
-  
+
   --dark-primary: #4A2C2A;
   --dark-card: #4A2C2A;
   --dark-card-lighter: #532F2B;
   --dark-hover: #3A1F1D;
-  
-  --text-dark: #4A2C2A;       /* Dark Brown Primary Text */
-  --text-body: #3A2420;       /* High-contrast readable dark brown */
-  --text-muted: #7A5A57;      /* Muted Brown Secondary Text */
+
+  --text-dark: #4A2C2A;
+  /* Dark Brown Primary Text */
+  --text-body: #3A2420;
+  /* High-contrast readable dark brown */
+  --text-muted: #7A5A57;
+  /* Muted Brown Secondary Text */
   --text-light: #FFFBF8;
-  
-  --primary-pill: #D9585A;    /* Coral Red Active Pill */
+
+  --primary-pill: #D9585A;
+  /* Coral Red Active Pill */
   --primary-pill-text: #FFFFFF;
-  
-  --gold: #D9585A;            /* Using Coral as accent (replaces gold) */
+
+  --gold: #D9585A;
+  /* Using Coral as accent (replaces gold) */
   --gold-hover: #BE3E42;
   --gold-light: #FDCFCA;
   --gold-soft: rgba(217, 88, 90, 0.10);
@@ -48,23 +58,26 @@
   --accent-blue: #2563EB;
   --accent-emerald: #2F6F73;
   --accent-rose: #BE3E42;
-  
-  --border-light: #F0D5D5;    /* Consistent Design System Border */
+
+  --border-light: #F0D5D5;
+  /* Consistent Design System Border */
   --border-card: #F0D5D5;
   --shadow-subtle: 0 1px 3px rgba(217, 88, 90, 0.05);
   --shadow-card: 0 2px 8px rgba(217, 88, 90, 0.06);
   --shadow-elevated: 0 10px 28px rgba(74, 44, 42, 0.08);
-  
+
   --radius-sm: 10px;
   --radius-md: 14px;
   --radius-lg: 18px;
   --radius-xl: 24px;
   --radius-full: 9999px;
-  
+
   --font-main: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -114,10 +127,11 @@ body {
 }
 
 .logo-img {
-  height: 72px;
-  width: auto;
-  max-width: 220px;
+  height: 64px;
+  width: 210px;
+  max-width: 210px;
   object-fit: contain;
+  object-position: left center;
   display: block;
 }
 
@@ -314,7 +328,7 @@ body {
 
 .search-pill-input:focus {
   border-color: var(--green-primary);
-  box-shadow: 0 4px 18px rgba(18, 60, 50, 0.12);
+  box-shadow: 0 4px 18px rgba(217, 88, 90, 0.12);
   width: 320px;
 }
 
@@ -441,41 +455,92 @@ body {
 
 /* Interactive SVG Animations & Visual Styles */
 @keyframes drawPath {
-  0% { stroke-dashoffset: 600; }
-  100% { stroke-dashoffset: 0; }
+  0% {
+    stroke-dashoffset: 600;
+  }
+
+  100% {
+    stroke-dashoffset: 0;
+  }
 }
 
 @keyframes spinDonut {
-  from { stroke-dashoffset: 238; }
+  from {
+    stroke-dashoffset: 238;
+  }
 }
 
 @keyframes fillRadialRing {
-  from { stroke-dashoffset: 106.8; }
+  from {
+    stroke-dashoffset: 106.8;
+  }
 }
 
 @keyframes floatBob {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-7px) rotate(1.5deg); }
+
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-7px) rotate(1.5deg);
+  }
 }
 
 @keyframes starTwinkle {
-  0%, 100% { transform: scale(1); opacity: 0.85; }
-  50% { transform: scale(1.25); opacity: 1; filter: drop-shadow(0 0 8px rgba(212, 164, 55, 0.8)); }
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+
+  50% {
+    transform: scale(1.25);
+    opacity: 1;
+    filter: drop-shadow(0 0 8px rgba(212, 164, 55, 0.8));
+  }
 }
 
 @keyframes waveHand {
-  0% { transform: rotate(0deg); }
-  20% { transform: rotate(14deg); }
-  40% { transform: rotate(-8deg); }
-  60% { transform: rotate(14deg); }
-  80% { transform: rotate(-4deg); }
-  100% { transform: rotate(0deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+
+  20% {
+    transform: rotate(14deg);
+  }
+
+  40% {
+    transform: rotate(-8deg);
+  }
+
+  60% {
+    transform: rotate(14deg);
+  }
+
+  80% {
+    transform: rotate(-4deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
 }
 
 @keyframes liveRadarPulse {
-  0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
-  70% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+  0% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+  }
+
+  70% {
+    box-shadow: 0 0 0 8px rgba(16, 185, 129, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+  }
 }
 
 .animated-wave-hand {
@@ -550,7 +615,7 @@ body {
   width: 175px;
   height: 145px;
   overflow: visible;
-  filter: drop-shadow(0 14px 28px rgba(18, 60, 50, 0.12));
+  filter: drop-shadow(0 14px 28px rgba(217, 88, 90, 0.12));
   transition: transform 300ms ease;
 }
 
@@ -618,6 +683,7 @@ body {
   background: rgba(18, 60, 50, 0.05);
   transform: translateX(4px);
 }
+
 .bento-hero-banner {
   background: linear-gradient(135deg, #EEF3F8 0%, #E3EBF5 100%);
   border-radius: var(--radius-xl);
@@ -815,14 +881,14 @@ body {
 }
 
 .dark-pass-card {
-  background: linear-gradient(135deg, #1A443A 0%, #0D2620 100%);
+  background: linear-gradient(135deg, #D9585A 0%, #9B2C30 100%);
   border-radius: var(--radius-md);
   padding: 24px 26px;
   color: #FFFFFF;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 10px 25px rgba(18, 60, 50, 0.2);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 25px rgba(217, 88, 90, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .dark-pass-card::after {
@@ -832,7 +898,7 @@ body {
   right: -40px;
   width: 140px;
   height: 140px;
-  background: radial-gradient(circle, rgba(212, 164, 55, 0.15) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.12) 0%, transparent 70%);
   border-radius: 50%;
   pointer-events: none;
 }
@@ -880,12 +946,12 @@ body {
 
 .pass-card-badge {
   font-size: 0.8rem;
-  color: #34D399;
+  color: #FFFBF8;
   font-weight: 800;
-  background: rgba(52, 211, 153, 0.18);
+  background: rgba(255, 251, 248, 0.2);
   padding: 4px 10px;
   border-radius: 6px;
-  border: 1px solid rgba(52, 211, 153, 0.3);
+  border: 1px solid rgba(255, 251, 248, 0.35);
 }
 
 /* Right Rail: Reports Spline Chart & Donut Card */
@@ -1187,13 +1253,16 @@ body {
   background: var(--green-primary);
   color: #FFFFFF;
 }
-  align-items: center;
-  justify-content: center;
-  font-size: 1.8rem;
-  font-weight: 900;
-  margin-bottom: 12px;
-  border: 1.5px solid var(--gold-border);
-  transition: transform 220ms ease, background 220ms ease, color 220ms ease;
+
+align-items: center;
+justify-content: center;
+font-size: 1.8rem;
+font-weight: 900;
+margin-bottom: 12px;
+border: 1.5px solid var(--gold-border);
+transition: transform 220ms ease,
+background 220ms ease,
+color 220ms ease;
 }
 
 .add-teacher-box:hover .plus-icon-circle {
@@ -1620,10 +1689,21 @@ body {
   line-height: 1.2;
 }
 
-.val-green { color: #D9585A; }
-.val-blue { color: #1D4ED8; }
-.val-purple { color: #7C3AED; }
-.val-gold { color: #B45309; }
+.val-green {
+  color: #D9585A;
+}
+
+.val-blue {
+  color: #1D4ED8;
+}
+
+.val-purple {
+  color: #7C3AED;
+}
+
+.val-gold {
+  color: #B45309;
+}
 
 .metric-factor-sub {
   font-size: 0.74rem;
@@ -1729,7 +1809,7 @@ body {
   justify-content: center;
   gap: 8px;
   transition: all 180ms ease;
-  border: 1.5px solid rgba(18, 60, 50, 0.16);
+  border: 1.5px solid rgba(217, 88, 90, 0.16);
   cursor: pointer;
 }
 
@@ -1749,19 +1829,82 @@ body {
   .app-sidebar {
     display: none;
   }
+
   .app-main {
-    padding: 20px 16px;
+    padding: 16px 14px 80px 14px;
   }
+
   .bento-lower-row {
     grid-template-columns: 1fr;
   }
+
   .search-page-layout {
     grid-template-columns: 1fr;
   }
+
   .student-hero-banner {
     flex-direction: column;
     align-items: flex-start;
     gap: 16px;
+  }
+
+  .app-header {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .header-search {
+    width: 100%;
+    order: 3;
+  }
+
+  .dark-pass-stack {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile Bottom Navigation Bar */
+@media (max-width: 820px) {
+  .mobile-nav-bar {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #FFFFFF;
+    border-top: 1px solid var(--border-light);
+    padding: 10px 0 14px 0;
+    z-index: 999;
+    justify-content: space-around;
+    box-shadow: 0 -4px 20px rgba(217, 88, 90, 0.1);
+  }
+
+  .mobile-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 0.65rem;
+    font-weight: 600;
+  }
+
+  .mobile-nav-item svg {
+    width: 22px;
+    height: 22px;
+    stroke-width: 2;
+  }
+
+  .mobile-nav-item.active {
+    color: var(--green-primary);
+  }
+}
+
+@media (min-width: 821px) {
+  .mobile-nav-bar {
+    display: none;
   }
 }
 
@@ -1803,8 +1946,8 @@ body {
   width: 380px;
   background: #FFFFFF;
   border-radius: var(--radius-lg);
-  box-shadow: 0 18px 48px rgba(18, 60, 50, 0.16);
-  border: 1px solid rgba(18, 60, 50, 0.12);
+  box-shadow: 0 18px 48px rgba(217, 88, 90, 0.16);
+  border: 1px solid rgba(217, 88, 90, 0.12);
   display: none;
   flex-direction: column;
   z-index: 1000;
@@ -1821,6 +1964,7 @@ body {
     opacity: 0;
     transform: translateY(-8px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -1899,10 +2043,25 @@ body {
   font-size: 1rem;
 }
 
-.notif-icon-circle.report { background: rgba(16, 185, 129, 0.15); color: #059669; }
-.notif-icon-circle.exam { background: rgba(37, 99, 235, 0.15); color: #2563EB; }
-.notif-icon-circle.syllabus { background: rgba(212, 164, 55, 0.2); color: #B45309; }
-.notif-icon-circle.announcement { background: rgba(139, 92, 246, 0.15); color: #7C3AED; }
+.notif-icon-circle.report {
+  background: rgba(16, 185, 129, 0.15);
+  color: #059669;
+}
+
+.notif-icon-circle.exam {
+  background: rgba(37, 99, 235, 0.15);
+  color: #2563EB;
+}
+
+.notif-icon-circle.syllabus {
+  background: rgba(212, 164, 55, 0.2);
+  color: #B45309;
+}
+
+.notif-icon-circle.announcement {
+  background: rgba(139, 92, 246, 0.15);
+  color: #7C3AED;
+}
 
 .notif-content-wrap {
   flex: 1;
@@ -2090,7 +2249,7 @@ body {
   font-weight: 600;
   color: var(--text-body);
   background: #FDFBF7;
-  border: 1.5px solid rgba(18, 60, 50, 0.16);
+  border: 1.5px solid rgba(217, 88, 90, 0.16);
   border-radius: var(--radius-sm);
   padding: 12px 14px;
   outline: none;
@@ -2184,7 +2343,7 @@ body {
   color: var(--green-primary);
   font-weight: 800;
   padding: 14px 18px;
-  border-bottom: 2px solid rgba(18, 60, 50, 0.12);
+  border-bottom: 2px solid rgba(217, 88, 90, 0.12);
   white-space: nowrap;
 }
 
@@ -2214,25 +2373,28 @@ body {
   border: 1px solid transparent;
 }
 
-.badge-role-teacher { 
-  background: rgba(37, 99, 235, 0.08); 
-  color: #1D4ED8; 
-  border-color: rgba(37, 99, 235, 0.2); 
+.badge-role-teacher {
+  background: rgba(37, 99, 235, 0.08);
+  color: #1D4ED8;
+  border-color: rgba(37, 99, 235, 0.2);
 }
-.badge-role-parent { 
-  background: rgba(212, 164, 55, 0.12); 
-  color: #92400E; 
-  border-color: rgba(212, 164, 55, 0.25); 
+
+.badge-role-parent {
+  background: rgba(212, 164, 55, 0.12);
+  color: #92400E;
+  border-color: rgba(212, 164, 55, 0.25);
 }
-.badge-role-student { 
-  background: rgba(16, 185, 129, 0.08); 
-  color: #047857; 
-  border-color: rgba(16, 185, 129, 0.2); 
+
+.badge-role-student {
+  background: rgba(16, 185, 129, 0.08);
+  color: #047857;
+  border-color: rgba(16, 185, 129, 0.2);
 }
-.badge-role-admin { 
-  background: rgba(18, 60, 50, 0.08); 
-  color: var(--green-primary); 
-  border-color: rgba(18, 60, 50, 0.18); 
+
+.badge-role-admin {
+  background: rgba(18, 60, 50, 0.08);
+  color: var(--green-primary);
+  border-color: rgba(18, 60, 50, 0.18);
 }
 
 .badge-grade-pill {
@@ -2246,9 +2408,20 @@ body {
   font-size: 0.88rem;
 }
 
-.badge-grade-aplus { background: #DCFCE7; color: #15803D; }
-.badge-grade-a { background: #E0E7FF; color: #4338CA; }
-.badge-grade-b { background: #FEF3C7; color: #B45309; }
+.badge-grade-aplus {
+  background: #DCFCE7;
+  color: #15803D;
+}
+
+.badge-grade-a {
+  background: #E0E7FF;
+  color: #4338CA;
+}
+
+.badge-grade-b {
+  background: #FEF3C7;
+  color: #B45309;
+}
 
 /* 8. Family Communication Cards */
 .family-report-card {
@@ -2322,7 +2495,7 @@ body {
   color: #FFFFFF;
   border-color: var(--green-primary);
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(18, 60, 50, 0.12);
+  box-shadow: 0 4px 12px rgba(217, 88, 90, 0.12);
 }
 
 /* 9. Role Switcher Pill in Top Bar */
@@ -2333,7 +2506,7 @@ body {
   background: #FFFFFF;
   padding: 5px 12px;
   border-radius: 9999px;
-  border: 1px solid rgba(18, 60, 50, 0.12);
+  border: 1px solid rgba(217, 88, 90, 0.12);
   box-shadow: 0 2px 8px rgba(18, 60, 50, 0.04);
 }
 
@@ -2382,5 +2555,4 @@ body {
   border-color: var(--green-primary);
   box-shadow: 0 2px 8px rgba(217, 88, 90, 0.16);
 }
-
 
