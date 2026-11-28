@@ -10,7 +10,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  /* HomeGuru New Color Palette Ã¢â‚¬â€ Coral & Brown */
+  /* HomeGuru New Color Palette ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Coral & Brown */
   --green-primary: #D9585A;
   /* Coral Red (Primary) */
   --green-dark: #BE3E42;
@@ -117,7 +117,7 @@ body {
   flex-shrink: 0;
 }
 
-/* HomeGuru Logo Ã¢â‚¬â€ Image */
+/* HomeGuru Logo ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Image */
 .sidebar-logo {
   display: flex;
   align-items: center;
@@ -127,9 +127,9 @@ body {
 }
 
 .logo-img {
-  height: 64px;
-  width: 210px;
-  max-width: 210px;
+  height: 80px;
+  width: 228px;
+  max-width: 228px;
   object-fit: contain;
   object-position: left center;
   display: block;
@@ -2555,4 +2555,5 @@ color 220ms ease;
   border-color: var(--green-primary);
   box-shadow: 0 2px 8px rgba(217, 88, 90, 0.16);
 }
+
 
