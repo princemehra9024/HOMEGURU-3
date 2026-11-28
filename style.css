@@ -1,53 +1,54 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    HomeGuru - Premium Minimalist Design System v2.0
    Brand Colors:
-   - Primary Dark: #123C32 (Deep Forest Green)
-   - Background A: #F7F3EA (Warm Ivory / Cream)
-   - Accent: #D4A437 (Premium Golden Amber)
+   - Primary: #D9585A (Coral Red)
+   - Dark Text: #4A2C2A (Dark Brown)
+   - Background: #FFFBF8 (Off-White / Warm)
+   - Accent Teal: #2F6F73
    Typography: DM Serif Display + Instrument Sans + Playfair Display
    ========================================================================== */
 
 :root {
-  /* Core Color Palette */
-  --green-primary: #123C32;
-  --green-dark: #0c2821;
-  --green-deep: #081d18;
-  --green-light: #1b5346;
-  --green-soft: #287362;
-  --green-tint: rgba(18, 60, 50, 0.05);
-  --green-tint-hover: rgba(18, 60, 50, 0.09);
-  --green-border: rgba(18, 60, 50, 0.14);
+  /* Core Color Palette â€” New Coral & Brown Theme */
+  --green-primary: #D9585A;
+  --green-dark: #BE3E42;
+  --green-deep: #9B2C30;
+  --green-light: #E4605B;
+  --green-soft: #F0A5A5;
+  --green-tint: rgba(217, 88, 90, 0.06);
+  --green-tint-hover: rgba(217, 88, 90, 0.11);
+  --green-border: rgba(217, 88, 90, 0.18);
 
-  --cream-bg: #F7F3EA;
-  --cream-surface: #FCFAF6;
+  --cream-bg: #FFFBF8;
+  --cream-surface: #FDF8F8;
   --cream-card: #FFFFFF;
-  --cream-subtle: #EFE9DC;
-  --cream-border: rgba(18, 60, 50, 0.12);
+  --cream-subtle: #FDCFCA;
+  --cream-border: rgba(217, 88, 90, 0.14);
 
-  --gold: #D4A437;
-  --gold-hover: #b88b28;
-  --gold-light: #F4E8CB;
-  --gold-soft: rgba(212, 164, 55, 0.15);
-  --gold-glow: rgba(212, 164, 55, 0.28);
-  --gold-border: rgba(212, 164, 55, 0.4);
+  --gold: #D9585A;
+  --gold-hover: #BE3E42;
+  --gold-light: #FDCFCA;
+  --gold-soft: rgba(217, 88, 90, 0.12);
+  --gold-glow: rgba(217, 88, 90, 0.26);
+  --gold-border: rgba(217, 88, 90, 0.35);
 
-  --text-primary: #171B18;
-  --text-secondary: #48544D;
-  --text-muted: #6C7A72;
-  --text-light: #F7F3EA;
-  --text-light-muted: rgba(247, 243, 234, 0.72);
+  --text-primary: #4A2C2A;
+  --text-secondary: #532F2B;
+  --text-muted: #7A5A57;
+  --text-light: #FFFBF8;
+  --text-light-muted: rgba(255, 251, 248, 0.72);
 
-  /* Typography — Premium Aesthetic Trio */
+  /* Typography â€” Premium Aesthetic Trio */
   --font-display: 'DM Serif Display', 'Playfair Display', Georgia, serif;
   --font-heading: 'Playfair Display', Georgia, serif;
   --font-body: 'Instrument Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 
   /* Elevation & Shadows */
-  --shadow-sm: 0 4px 14px rgba(18, 60, 50, 0.04);
-  --shadow-md: 0 10px 30px rgba(18, 60, 50, 0.08);
-  --shadow-lg: 0 20px 50px rgba(18, 60, 50, 0.12);
-  --shadow-gold: 0 10px 25px rgba(212, 164, 55, 0.22);
-  --shadow-dark: 0 25px 60px rgba(8, 29, 24, 0.35);
+  --shadow-sm: 0 4px 14px rgba(217, 88, 90, 0.04);
+  --shadow-md: 0 10px 30px rgba(217, 88, 90, 0.08);
+  --shadow-lg: 0 20px 50px rgba(217, 88, 90, 0.12);
+  --shadow-gold: 0 10px 25px rgba(217, 88, 90, 0.22);
+  --shadow-dark: 0 25px 60px rgba(74, 44, 42, 0.35);
 
   /* Border Radii */
   --radius-sm: 10px;
@@ -214,18 +215,18 @@ body {
   background: rgba(247, 243, 234, 0.75);
   backdrop-filter: blur(20px) saturate(1.4);
   -webkit-backdrop-filter: blur(20px) saturate(1.4);
-  border: 1px solid rgba(18, 60, 50, 0.08);
+  border: 1px solid rgba(217, 88, 90, 0.08);
   border-radius: var(--radius-full);
   padding: 12px 28px;
-  box-shadow: 0 2px 20px rgba(18, 60, 50, 0.04);
+  box-shadow: 0 2px 20px rgba(217, 88, 90, 0.04);
   transition: all var(--transition-normal);
 }
 
 .navbar.scrolled {
   background: rgba(247, 243, 234, 0.92);
-  box-shadow: 0 4px 30px rgba(18, 60, 50, 0.08);
+  box-shadow: 0 4px 30px rgba(217, 88, 90, 0.08);
   padding: 10px 24px;
-  border-color: rgba(18, 60, 50, 0.12);
+  border-color: rgba(217, 88, 90, 0.12);
 }
 
 .nav-container {
@@ -487,7 +488,7 @@ body {
 .btn-primary {
   background-color: var(--green-primary);
   color: var(--cream-bg);
-  box-shadow: 0 4px 14px rgba(18, 60, 50, 0.16);
+  box-shadow: 0 4px 14px rgba(217, 88, 90, 0.16);
 }
 
 .btn-primary:hover {
@@ -535,7 +536,7 @@ body {
   background-color: #e5b343;
   color: var(--green-dark);
   transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(212, 164, 55, 0.35);
+  box-shadow: 0 12px 30px rgba(217, 88, 90, 0.35);
 }
 
 /* Ghost light button for dark section */
@@ -579,7 +580,7 @@ body {
   align-items: center;
   gap: 8px;
   padding: 6px 14px;
-  background: rgba(18, 60, 50, 0.07);
+  background: rgba(217, 88, 90, 0.07);
   border: 1px solid var(--green-border);
   border-radius: var(--radius-full);
   font-size: 0.76rem;
@@ -697,7 +698,7 @@ body {
   border-radius: var(--radius-xl);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
-  border: 1px solid rgba(18, 60, 50, 0.1);
+  border: 1px solid rgba(217, 88, 90, 0.1);
 }
 
 .hero-main-img {
@@ -715,7 +716,7 @@ body {
 .hero-image-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(18, 60, 50, 0) 65%, rgba(18, 60, 50, 0.35) 100%);
+  background: linear-gradient(180deg, rgba(217, 88, 90, 0) 65%, rgba(217, 88, 90, 0.35) 100%);
   pointer-events: none;
 }
 
@@ -725,7 +726,7 @@ body {
   background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(18, 60, 50, 0.12);
+  border: 1px solid rgba(217, 88, 90, 0.12);
   border-radius: var(--radius-md);
   padding: 12px 18px;
   box-shadow: var(--shadow-md);
@@ -932,7 +933,7 @@ body {
 }
 
 .editorial-quote-card {
-  background: linear-gradient(135deg, rgba(18, 60, 50, 0.04) 0%, rgba(212, 164, 55, 0.05) 100%);
+  background: linear-gradient(135deg, rgba(217, 88, 90, 0.04) 0%, rgba(217, 88, 90, 0.05) 100%);
   border: 1px solid var(--cream-border);
   border-left: 4px solid var(--gold);
   border-radius: var(--radius-lg);
@@ -1308,7 +1309,7 @@ body {
 .tutor-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-md);
-  border-color: rgba(212, 164, 55, 0.45);
+  border-color: rgba(217, 88, 90, 0.45);
 }
 
 .tutor-card-top {
@@ -1426,7 +1427,7 @@ body {
 .tutor-subject-pill {
   font-size: 0.76rem;
   font-weight: 600;
-  background: rgba(18, 60, 50, 0.06);
+  background: rgba(217, 88, 90, 0.06);
   color: var(--green-primary);
   padding: 3px 9px;
   border-radius: var(--radius-full);
@@ -1560,8 +1561,8 @@ body {
 
 .podium-card.rank-1 {
   border-color: var(--gold);
-  box-shadow: 0 10px 35px rgba(212, 164, 55, 0.16);
-  background: linear-gradient(180deg, rgba(212, 164, 55, 0.05) 0%, var(--cream-card) 40%);
+  box-shadow: 0 10px 35px rgba(217, 88, 90, 0.16);
+  background: linear-gradient(180deg, rgba(217, 88, 90, 0.05) 0%, var(--cream-card) 40%);
 }
 
 .podium-rank-ribbon {
@@ -1695,7 +1696,7 @@ body {
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--green-light);
-  background: rgba(18, 60, 50, 0.08);
+  background: rgba(217, 88, 90, 0.08);
   padding: 6px 14px;
   border-radius: var(--radius-full);
 }
@@ -1757,7 +1758,7 @@ body {
   display: flex;
   align-items: flex-start;
   gap: 14px;
-  background: rgba(212, 164, 55, 0.08);
+  background: rgba(217, 88, 90, 0.08);
   border: 1px solid var(--gold-border);
   border-radius: var(--radius-md);
   padding: 16px 20px;
@@ -1789,7 +1790,7 @@ body {
 .wellbeing-bg-pattern {
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(circle at 10% 20%, rgba(212, 164, 55, 0.06) 0%, transparent 40%),
+  background-image: radial-gradient(circle at 10% 20%, rgba(217, 88, 90, 0.06) 0%, transparent 40%),
                     radial-gradient(circle at 90% 80%, rgba(27, 83, 70, 0.4) 0%, transparent 50%);
   pointer-events: none;
 }
@@ -1802,7 +1803,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.14em;
   color: var(--gold);
-  background: rgba(212, 164, 55, 0.12);
+  background: rgba(217, 88, 90, 0.12);
   border: 1px solid var(--gold-border);
   padding: 6px 14px;
   border-radius: var(--radius-full);
@@ -1874,7 +1875,7 @@ body {
 .wb-icon {
   width: 44px;
   height: 44px;
-  background: rgba(212, 164, 55, 0.12);
+  background: rgba(217, 88, 90, 0.12);
   color: var(--gold);
   border-radius: 50%;
   display: flex;
@@ -1947,7 +1948,7 @@ body {
 .mood-feedback-banner {
   margin-top: 10px;
   padding: 8px 10px;
-  background: rgba(212, 164, 55, 0.15);
+  background: rgba(217, 88, 90, 0.15);
   border-radius: var(--radius-sm);
   font-size: 0.8rem;
   color: var(--cream-bg);
@@ -2456,7 +2457,7 @@ body {
 }
 
 .tmodal-pill {
-  background: rgba(18, 60, 50, 0.07);
+  background: rgba(217, 88, 90, 0.07);
   color: var(--green-primary);
   font-size: 0.82rem;
   font-weight: 600;
@@ -2634,7 +2635,7 @@ body {
 /* Counselor modal specifics */
 .counselor-badge {
   display: inline-block;
-  background: rgba(212, 164, 55, 0.15);
+  background: rgba(217, 88, 90, 0.15);
   color: var(--gold-hover);
   font-size: 0.74rem;
   font-weight: 700;
@@ -2680,7 +2681,7 @@ body {
 }
 
 .schedule-slot.break {
-  background: rgba(212, 164, 55, 0.08);
+  background: rgba(217, 88, 90, 0.08);
   border-color: var(--gold-border);
 }
 
@@ -2838,8 +2839,8 @@ body {
 }
 
 @keyframes borderGlow {
-  0%, 100% { border-color: rgba(212, 164, 55, 0.2); }
-  50% { border-color: rgba(212, 164, 55, 0.6); }
+  0%, 100% { border-color: rgba(217, 88, 90, 0.2); }
+  50% { border-color: rgba(217, 88, 90, 0.6); }
 }
 
 /* Entrance animations for major sections */
@@ -2906,7 +2907,7 @@ body {
 .factor-card:hover,
 .testimonial-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 24px 48px rgba(18, 60, 50, 0.10), 0 8px 16px rgba(18, 60, 50, 0.06);
+  box-shadow: 0 24px 48px rgba(217, 88, 90, 0.10), 0 8px 16px rgba(217, 88, 90, 0.06);
 }
 
 .editorial-quote-card:hover {
@@ -2967,13 +2968,13 @@ body {
 
 /* Float card subtle glow on hover */
 .float-badge:hover {
-  box-shadow: 0 12px 32px rgba(18, 60, 50, 0.16);
+  box-shadow: 0 12px 32px rgba(217, 88, 90, 0.16);
   transform: translateY(-3px);
 }
 
 /* Scroll progress bar glow */
 .scroll-progress-bar {
-  box-shadow: 0 0 8px rgba(212, 164, 55, 0.4);
+  box-shadow: 0 0 8px rgba(217, 88, 90, 0.4);
 }
 
 /* Smooth image reveal on hero */
@@ -2981,7 +2982,7 @@ body {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 60%, rgba(18, 60, 50, 0.08) 100%);
+  background: linear-gradient(180deg, transparent 60%, rgba(217, 88, 90, 0.08) 100%);
   pointer-events: none;
   border-radius: inherit;
 }
@@ -3202,3 +3203,4 @@ body {
     text-align: left;
   }
 }
+

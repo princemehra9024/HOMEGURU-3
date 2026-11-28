@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -425,15 +425,7 @@
     <!-- 1. LEFT SIDEBAR -->
     <aside class="app-sidebar">
       <a href="index.html" class="sidebar-logo" aria-label="HomeGuru Dashboard">
-        <div class="logo-mark">
-          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
-            <path d="M18 3L4 14V31C4 32.1 4.9 33 6 33H30C31.1 33 32 32.1 32 31V14L18 3Z" stroke="#123C32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M18 10L6 17.5L18 25L30 17.5L18 10Z" fill="#D4A437" fill-opacity="0.3" stroke="#D4A437" stroke-width="2" stroke-linejoin="round"/>
-            <path d="M30 18.5V26.5" stroke="#D4A437" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="18" cy="17.5" r="2.5" fill="#D4A437"/>
-          </svg>
-        </div>
-        <span class="logo-brand-text">HomeGuru</span>
+        <img src="logo.png" alt="HomeGuru" class="logo-img" style="height:48px;width:auto;object-fit:contain;display:block;">
       </a>
 
       <nav class="sidebar-nav">
@@ -497,7 +489,7 @@
         </div>
         <h4 class="promo-title">Living With Family</h4>
         <p class="promo-sub">Zero isolation anxiety. Study at your own desk in your city.</p>
-        <a href="search.html" class="promo-btn">Hire Local Tutor →</a>
+        <a href="search.html" class="promo-btn">Hire Local Tutor â†’</a>
       </div>
     </aside>
 
@@ -508,7 +500,7 @@
       <header class="app-header">
         <div class="header-greeting">
           <a href="search.html" class="back-btn-pill">
-            <span>← Back to Tutors Search</span>
+            <span>â† Back to Tutors Search</span>
           </a>
           <h1 id="pageHeading" style="font-size:1.8rem; font-weight:800; color:var(--green-primary); letter-spacing:-0.03em;">
             Verified Educator Profile
@@ -534,7 +526,7 @@
               <line x1="12" y1="11" x2="12" y2="17"></line>
               <line x1="9" y1="14" x2="15" y2="14"></line>
             </svg>
-            <span>🪪 Setup Tutor ID</span>
+            <span>ðŸªª Setup Tutor ID</span>
           </a>
 
           <!-- Student Sign In / Switch Account -->
@@ -558,13 +550,13 @@
         <div class="tutor-hero-left">
           <div class="tutor-hero-avatar-wrap">
             <img id="tutorAvatar" src="" class="tutor-hero-avatar" alt="Tutor Portrait">
-            <div class="tutor-hero-verified-seal" title="100% ID & Degree Verified by HomeGuru">✓</div>
+            <div class="tutor-hero-verified-seal" title="100% ID & Degree Verified by HomeGuru">âœ“</div>
           </div>
           <div>
             <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px; flex-wrap:wrap;">
               <span id="tutorBadge" style="background:var(--gold-soft); color:var(--gold-hover); font-size:0.78rem; font-weight:800; padding:4px 12px; border-radius:9999px; border:1px solid var(--gold-border);"></span>
               <span style="background:rgba(16,185,129,0.1); color:#065F46; font-size:0.75rem; font-weight:800; padding:4px 10px; border-radius:6px; border:1px solid rgba(16,185,129,0.2);">
-                🧠 Mental Wellbeing Certified
+                ðŸ§  Mental Wellbeing Certified
               </span>
             </div>
             <h2 id="tutorName" class="tutor-hero-title"></h2>
@@ -579,10 +571,10 @@
             <span class="tutor-hero-rate-sub">per 1-hour personalized home lesson</span>
           </div>
           <button onclick="bookTutorDemo(currentTutor.id)" class="tutor-cta-btn-primary">
-            <span>Book Free 1-on-1 Demo →</span>
+            <span>Book Free 1-on-1 Demo â†’</span>
           </button>
           <button onclick="openWhatsAppChat()" class="tutor-cta-btn-secondary">
-            <span>💬 Chat on WhatsApp</span>
+            <span>ðŸ’¬ Chat on WhatsApp</span>
           </button>
         </div>
       </section>
@@ -590,7 +582,7 @@
       <!-- 4-STAT BENTO BAR -->
       <section class="tutor-quick-stats-grid">
         <div class="stat-bento-card">
-          <div class="stat-bento-icon" style="background:rgba(18,60,50,0.08); color:var(--green-primary);">🎓</div>
+          <div class="stat-bento-icon" style="background:rgba(18,60,50,0.08); color:var(--green-primary);">ðŸŽ“</div>
           <div>
             <div id="statExp" class="stat-bento-val"></div>
             <div class="stat-bento-lbl">Teaching Experience</div>
@@ -598,7 +590,7 @@
         </div>
 
         <div class="stat-bento-card">
-          <div class="stat-bento-icon" style="background:rgba(212,164,55,0.15); color:var(--gold-hover);">⭐</div>
+          <div class="stat-bento-icon" style="background:rgba(212,164,55,0.15); color:var(--gold-hover);">â­</div>
           <div>
             <div id="statScore" class="stat-bento-val"></div>
             <div class="stat-bento-lbl">City Rank Score (Jaipur)</div>
@@ -606,7 +598,7 @@
         </div>
 
         <div class="stat-bento-card">
-          <div class="stat-bento-icon" style="background:rgba(37,99,235,0.1); color:#2563EB;">👨‍👩‍👧</div>
+          <div class="stat-bento-icon" style="background:rgba(37,99,235,0.1); color:#2563EB;">ðŸ‘¨â€ðŸ‘©â€ðŸ‘§</div>
           <div>
             <div id="statStudents" class="stat-bento-val"></div>
             <div class="stat-bento-lbl">Local Families Mentored</div>
@@ -614,7 +606,7 @@
         </div>
 
         <div class="stat-bento-card">
-          <div class="stat-bento-icon" style="background:rgba(16,185,129,0.12); color:#059669;">🛡️</div>
+          <div class="stat-bento-icon" style="background:rgba(16,185,129,0.12); color:#059669;">ðŸ›¡ï¸</div>
           <div>
             <div class="stat-bento-val">100%</div>
             <div class="stat-bento-lbl">Police Verified ID</div>
@@ -642,7 +634,7 @@
             <div class="score-factor-row">
               <div class="score-factor-header">
                 <span class="score-factor-name">
-                  <span style="color:#2563EB;">●</span> Student Rating (35% Weight)
+                  <span style="color:#2563EB;">â—</span> Student Rating (35% Weight)
                 </span>
                 <span id="fScoreStudent" class="score-factor-val"></span>
               </div>
@@ -656,7 +648,7 @@
             <div class="score-factor-row">
               <div class="score-factor-header">
                 <span class="score-factor-name">
-                  <span style="color:var(--green-primary);">●</span> Parent Trust &amp; Safety Rating (25% Weight)
+                  <span style="color:var(--green-primary);">â—</span> Parent Trust &amp; Safety Rating (25% Weight)
                 </span>
                 <span id="fScoreParent" class="score-factor-val"></span>
               </div>
@@ -670,7 +662,7 @@
             <div class="score-factor-row">
               <div class="score-factor-header">
                 <span class="score-factor-name">
-                  <span style="color:#7C3AED;">●</span> Regularity &amp; Class Reliability (20% Weight)
+                  <span style="color:#7C3AED;">â—</span> Regularity &amp; Class Reliability (20% Weight)
                 </span>
                 <span id="fScoreAttendance" class="score-factor-val"></span>
               </div>
@@ -684,7 +676,7 @@
             <div class="score-factor-row">
               <div class="score-factor-header">
                 <span class="score-factor-name">
-                  <span style="color:var(--gold-hover);">●</span> Student Result Growth (20% Weight)
+                  <span style="color:var(--gold-hover);">â—</span> Student Result Growth (20% Weight)
                 </span>
                 <span id="fScoreImprovement" class="score-factor-val"></span>
               </div>
@@ -702,7 +694,7 @@
             
             <div style="background:rgba(16,185,129,0.08); border-radius:14px; padding:18px; border:1px solid rgba(16,185,129,0.2);">
               <div style="display:flex; align-items:center; gap:8px; margin-bottom:6px;">
-                <span style="font-size:1.2rem;">🛡️</span>
+                <span style="font-size:1.2rem;">ðŸ›¡ï¸</span>
                 <strong style="color:#065F46; font-size:0.95rem;">Wellbeing Trained Educator</strong>
               </div>
               <p style="font-size:0.85rem; color:#065F46; line-height:1.55; margin:0;">
@@ -721,7 +713,7 @@
               <img id="videoThumb" src="" style="width:100%; height:260px; object-fit:cover; display:block;" alt="Lesson Preview">
               <div style="position:absolute; inset:0; background:rgba(0,0,0,0.35); display:flex; align-items:center; justify-content:center; gap:12px;">
                 <div style="width:64px; height:64px; border-radius:50%; background:var(--gold); display:flex; align-items:center; justify-content:center; color:#FFF; font-size:1.8rem; padding-left:4px; box-shadow:0 8px 24px rgba(0,0,0,0.3);">
-                  ▶
+                  â–¶
                 </div>
               </div>
               <div style="position:absolute; bottom:14px; left:16px; color:#FFFFFF; font-size:0.85rem; font-weight:700; text-shadow:0 2px 4px rgba(0,0,0,0.6);">
@@ -740,7 +732,7 @@
             <h3 class="details-card-title">Verified Degrees &amp; Police Verification</h3>
             <div id="degreesList"></div>
             <p style="font-size:0.75rem; color:var(--text-muted); margin-top:12px;">
-              ✓ Government Aadhaar and Criminal Background Verification checks completed on file.
+              âœ“ Government Aadhaar and Criminal Background Verification checks completed on file.
             </p>
           </div>
 
@@ -749,7 +741,7 @@
             <h3 class="details-card-title">Available Weekly Home Slots</h3>
             <div id="slotsList"></div>
             <button onclick="bookTutorDemo(currentTutor.id)" style="width:100%; margin-top:12px; padding:11px; background:var(--green-primary); color:#FFF; border-radius:10px; font-weight:800; font-size:0.85rem; border:none; cursor:pointer;">
-              Reserve an Open Slot →
+              Reserve an Open Slot â†’
             </button>
           </div>
 
@@ -790,11 +782,11 @@
 
       // Hero Elements
       document.getElementById('tutorAvatar').src = currentTutor.avatar;
-      document.getElementById('tutorBadge').innerText = '👑 ' + currentTutor.badgeTitle;
+      document.getElementById('tutorBadge').innerText = 'ðŸ‘‘ ' + currentTutor.badgeTitle;
       document.getElementById('tutorName').innerText = currentTutor.name;
-      document.getElementById('tutorMeta').innerText = currentTutor.experienceYears + ' Yrs Experience • ' + currentTutor.subjects.join(' • ') + ' • ' + currentTutor.classes.join(', ');
+      document.getElementById('tutorMeta').innerText = currentTutor.experienceYears + ' Yrs Experience â€¢ ' + currentTutor.subjects.join(' â€¢ ') + ' â€¢ ' + currentTutor.classes.join(', ');
       document.getElementById('tutorTagline').innerText = '"' + currentTutor.tagline + '"';
-      document.getElementById('tutorRate').innerText = '₹' + currentTutor.hourlyRate;
+      document.getElementById('tutorRate').innerText = 'â‚¹' + currentTutor.hourlyRate;
 
       // Quick Stats
       document.getElementById('statExp').innerText = currentTutor.experienceYears + '+ Yrs';
@@ -803,8 +795,8 @@
 
       // 4-Factor Breakdown
       document.getElementById('rankBadgePill').innerText = '#' + currentTutor.cityRank + ' in ' + currentTutor.cityName;
-      document.getElementById('fScoreStudent').innerText = '⭐ ' + currentTutor.ratingBreakdown.studentScore + ' / 5.0';
-      document.getElementById('fScoreParent').innerText = '⭐ ' + currentTutor.ratingBreakdown.parentScore + ' / 5.0';
+      document.getElementById('fScoreStudent').innerText = 'â­ ' + currentTutor.ratingBreakdown.studentScore + ' / 5.0';
+      document.getElementById('fScoreParent').innerText = 'â­ ' + currentTutor.ratingBreakdown.parentScore + ' / 5.0';
       document.getElementById('fScoreAttendance').innerText = currentTutor.ratingBreakdown.attendance + '% Regular';
       document.getElementById('fScoreImprovement').innerText = '+' + currentTutor.ratingBreakdown.improvement + '% Grade Lift';
 
@@ -826,7 +818,7 @@
       // Degrees
       document.getElementById('degreesList').innerHTML = currentTutor.degrees.map(d => `
         <div class="degree-item">
-          <span class="degree-check">✓</span>
+          <span class="degree-check">âœ“</span>
           <span class="degree-text">${d}</span>
         </div>
       `).join('');
@@ -834,7 +826,7 @@
       // Timing Slots
       document.getElementById('slotsList').innerHTML = currentTutor.timingSlots.map((slot, idx) => `
         <div class="slot-chip ${idx === 1 ? 'open' : ''}">
-          <span>🕒</span>
+          <span>ðŸ•’</span>
           <span>${slot}</span>
           ${idx === 1 ? '<span style="margin-left:auto; font-size:0.7rem; background:#10B981; color:#FFF; padding:2px 8px; border-radius:9999px;">1 Slot Available</span>' : '<span style="margin-left:auto; font-size:0.7rem; color:var(--text-muted);">Active</span>'}
         </div>
@@ -843,7 +835,7 @@
       // Areas
       document.getElementById('areasList').innerHTML = currentTutor.areas.map(a => `
         <span style="background:#FAF7F2; border:1px solid rgba(18,60,50,0.1); color:var(--green-primary); font-size:0.8rem; font-weight:700; padding:6px 14px; border-radius:9999px;">
-          📍 ${a}
+          ðŸ“ ${a}
         </span>
       `).join('');
 
@@ -852,7 +844,7 @@
         <div class="testimonial-card">
           <div class="testimonial-top">
             <span class="testimonial-author">${t.author}</span>
-            <span class="testimonial-stars">${'★'.repeat(t.rating)}</span>
+            <span class="testimonial-stars">${'â˜…'.repeat(t.rating)}</span>
           </div>
           <p class="testimonial-text">"${t.text}"</p>
         </div>
@@ -867,4 +859,5 @@
   </script>
 </body>
 </html>
+
 

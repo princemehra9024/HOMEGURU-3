@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -13,15 +13,7 @@
     <!-- 1. LEFT SIDEBAR -->
     <aside class="app-sidebar">
       <a href="index.html" class="sidebar-logo" aria-label="HomeGuru Dashboard">
-        <div class="logo-mark">
-          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
-            <path d="M18 3L4 14V31C4 32.1 4.9 33 6 33H30C31.1 33 32 32.1 32 31V14L18 3Z" stroke="#123C32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M18 10L6 17.5L18 25L30 17.5L18 10Z" fill="#D4A437" fill-opacity="0.3" stroke="#D4A437" stroke-width="2" stroke-linejoin="round"/>
-            <path d="M30 18.5V26.5" stroke="#D4A437" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="18" cy="17.5" r="2.5" fill="#D4A437"/>
-          </svg>
-        </div>
-        <span class="logo-brand-text">HomeGuru</span>
+        <img src="logo.png" alt="HomeGuru" class="logo-img" style="height:48px;width:auto;object-fit:contain;display:block;">
       </a>
 
       <nav class="sidebar-nav">
@@ -115,7 +107,7 @@
         </div>
         <h4 class="promo-title">Wellbeing Support</h4>
         <p class="promo-sub">Free 1-on-1 counselor calls for exam and study stress.</p>
-        <a href="wellbeing.html" class="promo-btn">Open Shield →</a>
+        <a href="wellbeing.html" class="promo-btn">Open Shield â†’</a>
       </div>
     </aside>
 
@@ -203,8 +195,8 @@
           <div class="filter-group">
             <h4 class="filter-title">Max Hourly Fee</h4>
             <div style="display:flex; justify-content:space-between; font-size:0.92rem; font-weight:800; margin-bottom:8px;">
-              <span style="color:#64748B;">₹400</span>
-              <span id="budgetValue" style="color:#B45309; font-weight:900; font-size:1.05rem;">₹1,000/hr</span>
+              <span style="color:#64748B;">â‚¹400</span>
+              <span id="budgetValue" style="color:#B45309; font-weight:900; font-size:1.05rem;">â‚¹1,000/hr</span>
             </div>
             <input 
               type="range" 
@@ -214,7 +206,7 @@
               step="50" 
               value="1000" 
               style="width:100%; height:8px; accent-color:var(--green-primary); cursor:pointer;"
-              oninput="document.getElementById('budgetValue').innerText = '₹' + this.value + '/hr'; renderFilteredTutors();"
+              oninput="document.getElementById('budgetValue').innerText = 'â‚¹' + this.value + '/hr'; renderFilteredTutors();"
             >
           </div>
 
@@ -254,7 +246,7 @@
               Showing <span id="resultsCount" style="color:var(--green-primary); font-weight:900; font-size:1.25rem;">6</span> verified educators
             </div>
             <a href="rankings.html" style="font-size:0.92rem; color:#B45309; font-weight:800; text-decoration:none;">
-              View City Leaderboard Table →
+              View City Leaderboard Table â†’
             </a>
           </div>
 
@@ -320,7 +312,7 @@
           <div class="tutor-card-header-bar">
             <span class="city-rank-pill">${tutor.badgeTitle}</span>
             <div class="tutor-rate-badge">
-              <span class="rate-currency">₹</span>
+              <span class="rate-currency">â‚¹</span>
               <span class="rate-number">${tutor.hourlyRate}</span>
               <span class="rate-period">/ hr</span>
             </div>
@@ -334,7 +326,7 @@
             </div>
             <div style="flex:1;">
               <h3 class="tutor-card-name">${tutor.name}</h3>
-              <p class="tutor-card-subject"><strong>${tutor.experienceYears} Years Exp</strong> • ${tutor.degrees[0] || 'Senior Educator'}</p>
+              <p class="tutor-card-subject"><strong>${tutor.experienceYears} Years Exp</strong> â€¢ ${tutor.degrees[0] || 'Senior Educator'}</p>
               
               <!-- Subject & Wellbeing Tags -->
               <div class="tutor-tag-row">
@@ -387,7 +379,7 @@
 
           <!-- Philosophy Quote -->
           <div class="tutor-quote-box">
-            <span class="quote-mark">“</span>
+            <span class="quote-mark">â€œ</span>
             <span class="quote-text">${tutor.tagline}</span>
           </div>
 
@@ -403,10 +395,10 @@
           <!-- Actions -->
           <div class="tutor-card-actions">
             <button onclick="bookTutorDemo('${tutor.id}')" class="btn-book-demo">
-              Book Free Demo →
+              Book Free Demo â†’
             </button>
             <a href="tutor-profile.html?id=${tutor.id}" class="btn-view-profile">
-              View Profile →
+              View Profile â†’
             </a>
           </div>
         </div>
@@ -417,7 +409,7 @@
       document.getElementById('citySelect').value = 'all';
       document.getElementById('subjectSelect').value = 'all';
       document.getElementById('budgetRange').value = 1000;
-      document.getElementById('budgetValue').innerText = '₹1,000/hr';
+      document.getElementById('budgetValue').innerText = 'â‚¹1,000/hr';
       document.getElementById('verifiedOnlyCheck').checked = false;
       document.getElementById('wellbeingCheck').checked = false;
       document.getElementById('searchInput').value = '';
@@ -434,7 +426,7 @@
       document.getElementById('modalTutorImg').src = tutor.avatar;
       document.getElementById('modalTutorBadge').innerText = tutor.badgeTitle;
       document.getElementById('modalTutorName').innerText = tutor.name;
-      document.getElementById('modalTutorMeta').innerText = tutor.experienceYears + ' Yrs Exp • ' + tutor.subjects.join(', ') + ' • ₹' + tutor.hourlyRate + '/hr';
+      document.getElementById('modalTutorMeta').innerText = tutor.experienceYears + ' Yrs Exp â€¢ ' + tutor.subjects.join(', ') + ' â€¢ â‚¹' + tutor.hourlyRate + '/hr';
       document.getElementById('modalStudentScore').innerText = tutor.ratingBreakdown.studentScore;
       document.getElementById('modalParentScore').innerText = tutor.ratingBreakdown.parentScore;
       document.getElementById('modalAttendance').innerText = tutor.ratingBreakdown.attendance + '%';
@@ -520,7 +512,7 @@
 
       <div style="display:flex; gap:14px;">
         <button onclick="bookTutorDemo(currentSelectedTutorId || 'tutor-1'); closeTutorModal();" style="flex:1; padding:13px; background:var(--green-primary); color:#FFF; font-weight:800; font-size:0.9rem; border-radius:12px; border:none; cursor:pointer;">
-          Book Free 1-on-1 Demo →
+          Book Free 1-on-1 Demo â†’
         </button>
         <button onclick="closeTutorModal()" style="padding:13px 22px; background:#F0F3F8; color:var(--text-dark); font-weight:700; font-size:0.9rem; border-radius:12px; border:none; cursor:pointer;">
           Close
@@ -531,3 +523,4 @@
   </div>
 </body>
 </html>
+

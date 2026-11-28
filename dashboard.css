@@ -1,8 +1,8 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    HomeGuru - Ultra-Clean Modern Minimalist Dashboard (Reference Layout & Fonts)
    Combining:
-   - Iconic HomeGuru Brand: House + Graduation Cap Mark & Warm Luxury Palette
-   - Brand Colors: Deep Forest Green (#123C32), Warm Ivory Cream (#FAF7F2), Golden Amber (#D4A437)
+   - Iconic HomeGuru Brand: House + Book + Hand Mark & Warm Coral Palette
+   - Brand Colors: Coral Red (#D9585A), Dark Brown (#4A2C2A), Off-White (#FFFBF8)
    - Layout & Spaces: Modern Bento Grid Dashboard, Crisp Left Sidebar, Rounded Cards
    - Fonts: 'Plus Jakarta Sans', 'Inter' (Clean Geometric Sans-Serif)
    ========================================================================== */
@@ -10,50 +10,50 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  /* HomeGuru Authentic Color Palette (Design System Standardized) */
-  --green-primary: #103F34;    /* Primary Dark Green */
-  --green-dark: #0B2B23;
-  --green-deep: #071915;
-  --green-light: #174E40;      /* Secondary Green */
-  --green-soft: #1E6150;
-  --green-tint: rgba(16, 63, 52, 0.05);
-  --green-tint-hover: rgba(16, 63, 52, 0.09);
-  --green-border: #E8EAE7;
+  /* HomeGuru New Color Palette â€” Coral & Brown */
+  --green-primary: #D9585A;    /* Coral Red (Primary) */
+  --green-dark: #BE3E42;
+  --green-deep: #9B2C30;
+  --green-light: #BE3E42;      /* Deep Red */
+  --green-soft: #E4605B;
+  --green-tint: rgba(217, 88, 90, 0.06);
+  --green-tint-hover: rgba(217, 88, 90, 0.11);
+  --green-border: #F0D5D5;
 
-  --bg-app: #F8F6F1;          /* Warm Ivory / Cream Background */
+  --bg-app: #FFFBF8;          /* Off-White / Warm Background */
   --bg-card: #FFFFFF;         /* Crisp White Cards */
-  --bg-banner: #F3EFE8;       /* Soft Warm Cream Tint for Secondary Banners */
-  --bg-banner-border: #E8EAE7;
+  --bg-banner: #FDF3F3;       /* Soft Blush Tint for Secondary Banners */
+  --bg-banner-border: #F0D5D5;
   
-  --dark-primary: #103F34;
-  --dark-card: #103F34;
-  --dark-card-lighter: #174E40;
-  --dark-hover: #0B2B23;
+  --dark-primary: #4A2C2A;
+  --dark-card: #4A2C2A;
+  --dark-card-lighter: #532F2B;
+  --dark-hover: #3A1F1D;
   
-  --text-dark: #173C35;       /* Primary Text */
-  --text-body: #1E293B;       /* High-contrast crisp readable charcoal */
-  --text-muted: #64748B;      /* Secondary Text */
-  --text-light: #F8F6F1;
+  --text-dark: #4A2C2A;       /* Dark Brown Primary Text */
+  --text-body: #3A2420;       /* High-contrast readable dark brown */
+  --text-muted: #7A5A57;      /* Muted Brown Secondary Text */
+  --text-light: #FFFBF8;
   
-  --primary-pill: #103F34;    /* Deep Forest Green Active Pill */
+  --primary-pill: #D9585A;    /* Coral Red Active Pill */
   --primary-pill-text: #FFFFFF;
   
-  --gold: #D9A72E;            /* Accent Gold */
-  --gold-hover: #BF9124;
-  --gold-light: #F8EED6;
-  --gold-soft: rgba(217, 167, 46, 0.12);
-  --gold-border: rgba(217, 167, 46, 0.3);
+  --gold: #D9585A;            /* Using Coral as accent (replaces gold) */
+  --gold-hover: #BE3E42;
+  --gold-light: #FDCFCA;
+  --gold-soft: rgba(217, 88, 90, 0.10);
+  --gold-border: rgba(217, 88, 90, 0.28);
 
-  --accent-gold: #D9A72E;
+  --accent-gold: #D9585A;
   --accent-blue: #2563EB;
-  --accent-emerald: #10B981;
-  --accent-rose: #EF4444;
+  --accent-emerald: #2F6F73;
+  --accent-rose: #BE3E42;
   
-  --border-light: #E8EAE7;    /* Consistent Design System Border */
-  --border-card: #E8EAE7;
-  --shadow-subtle: 0 1px 3px rgba(16, 63, 52, 0.04);
-  --shadow-card: 0 2px 8px rgba(16, 63, 52, 0.04);
-  --shadow-elevated: 0 10px 28px rgba(16, 63, 52, 0.07);
+  --border-light: #F0D5D5;    /* Consistent Design System Border */
+  --border-card: #F0D5D5;
+  --shadow-subtle: 0 1px 3px rgba(217, 88, 90, 0.05);
+  --shadow-card: 0 2px 8px rgba(217, 88, 90, 0.06);
+  --shadow-elevated: 0 10px 28px rgba(74, 44, 42, 0.08);
   
   --radius-sm: 10px;
   --radius-md: 14px;
@@ -104,38 +104,28 @@ body {
   flex-shrink: 0;
 }
 
-/* Original HomeGuru Logo: House + Graduation Cap stylized mark */
+/* HomeGuru Logo â€” Image */
 .sidebar-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-bottom: 24px;
-  padding-left: 6px;
+  margin-bottom: 20px;
+  padding-left: 2px;
   text-decoration: none;
-  color: var(--green-primary);
 }
 
-.logo-mark {
-  width: 36px;
-  height: 36px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.logo-mark svg,
-.logo-svg {
-  width: 100%;
-  height: 100%;
+.logo-img {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
   display: block;
 }
 
+.logo-mark {
+  display: none;
+}
+
 .logo-brand-text {
-  font-size: 1.35rem;
-  font-weight: 800;
-  letter-spacing: -0.035em;
-  color: var(--green-primary);
+  display: none;
 }
 
 /* Sidebar Nav Menu */
@@ -168,7 +158,7 @@ body {
 
 .nav-item:hover {
   color: var(--green-primary);
-  background-color: rgba(16, 63, 52, 0.05);
+  background-color: rgba(217, 88, 90, 0.05);
 }
 
 .nav-item:hover svg {
@@ -179,7 +169,7 @@ body {
 .nav-item.active {
   background-color: var(--primary-pill);
   color: #FFFFFF;
-  box-shadow: 0 4px 14px rgba(16, 63, 52, 0.18);
+  box-shadow: 0 4px 14px rgba(217, 88, 90, 0.18);
 }
 
 .nav-item.active svg {
@@ -398,7 +388,7 @@ body {
   color: #FFFFFF;
   border-color: var(--green-primary);
   transform: translateY(-1px);
-  box-shadow: 0 3px 10px rgba(16, 63, 52, 0.12);
+  box-shadow: 0 3px 10px rgba(217, 88, 90, 0.12);
 }
 
 /* Setup Tutor ID Top-Right Corner Button */
@@ -1032,7 +1022,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  box-shadow: 0 4px 18px rgba(16, 63, 52, 0.08);
+  box-shadow: 0 4px 18px rgba(217, 88, 90, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
@@ -1144,13 +1134,13 @@ body {
   transition: all 180ms ease;
   border: none;
   cursor: pointer;
-  box-shadow: 0 2px 8px rgba(16, 63, 52, 0.15);
+  box-shadow: 0 2px 8px rgba(217, 88, 90, 0.15);
 }
 
 .btn-visit-teacher:hover {
   background-color: var(--green-light);
   transform: translateY(-1px);
-  box-shadow: 0 4px 14px rgba(16, 63, 52, 0.22);
+  box-shadow: 0 4px 14px rgba(217, 88, 90, 0.22);
 }
 
 /* Unhired Subject + Box (Dashed invitation box with clean modern accent) */
@@ -1183,7 +1173,7 @@ body {
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: rgba(16, 63, 52, 0.06);
+  background: rgba(217, 88, 90, 0.06);
   color: var(--green-primary);
   display: flex;
   align-items: center;
@@ -2382,12 +2372,13 @@ body {
 .mood-scale-pill:hover {
   border-color: var(--green-primary);
   color: var(--green-primary);
-  background: rgba(16, 63, 52, 0.04);
+  background: rgba(217, 88, 90, 0.04);
 }
 
 .mood-scale-pill.active {
   background: var(--green-primary);
   color: #FFFFFF;
   border-color: var(--green-primary);
-  box-shadow: 0 2px 8px rgba(16, 63, 52, 0.16);
+  box-shadow: 0 2px 8px rgba(217, 88, 90, 0.16);
 }
+

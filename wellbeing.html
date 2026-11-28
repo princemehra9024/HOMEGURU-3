@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -13,15 +13,7 @@
     <!-- 1. LEFT SIDEBAR -->
     <aside class="app-sidebar">
       <a href="index.html" class="sidebar-logo" aria-label="HomeGuru Dashboard">
-        <div class="logo-mark">
-          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
-            <path d="M18 3L4 14V31C4 32.1 4.9 33 6 33H30C31.1 33 32 32.1 32 31V14L18 3Z" stroke="#123C32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M18 10L6 17.5L18 25L30 17.5L18 10Z" fill="#D4A437" fill-opacity="0.3" stroke="#D4A437" stroke-width="2" stroke-linejoin="round"/>
-            <path d="M30 18.5V26.5" stroke="#D4A437" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="18" cy="17.5" r="2.5" fill="#D4A437"/>
-          </svg>
-        </div>
-        <span class="logo-brand-text">HomeGuru</span>
+        <img src="logo.png" alt="HomeGuru" class="logo-img" style="height:48px;width:auto;object-fit:contain;display:block;">
       </a>
 
       <nav class="sidebar-nav">
@@ -114,8 +106,8 @@
           </svg>
         </div>
         <h4 class="promo-title">24x7 Helpline</h4>
-        <p class="promo-sub">Govt Tele-MANAS: 14416 • Free confidential mental support.</p>
-        <a href="tel:14416" class="promo-btn">Call Helpline 14416 →</a>
+        <p class="promo-sub">Govt Tele-MANAS: 14416 â€¢ Free confidential mental support.</p>
+        <a href="tel:14416" class="promo-btn">Call Helpline 14416 â†’</a>
       </div>
     </aside>
 
@@ -208,11 +200,11 @@
                 oninput="updateMoodState(this.value)"
               >
               <div class="mood-scale-pills" id="moodPillRow" style="margin-top:10px;">
-                <button type="button" class="mood-scale-pill" onclick="setMoodVal(1)">1 • Exhausted</button>
-                <button type="button" class="mood-scale-pill" onclick="setMoodVal(2)">2 • Anxious</button>
-                <button type="button" class="mood-scale-pill" onclick="setMoodVal(3)">3 • Managing</button>
-                <button type="button" class="mood-scale-pill active" onclick="setMoodVal(4)">4 • Balanced</button>
-                <button type="button" class="mood-scale-pill" onclick="setMoodVal(5)">5 • Confident</button>
+                <button type="button" class="mood-scale-pill" onclick="setMoodVal(1)">1 â€¢ Exhausted</button>
+                <button type="button" class="mood-scale-pill" onclick="setMoodVal(2)">2 â€¢ Anxious</button>
+                <button type="button" class="mood-scale-pill" onclick="setMoodVal(3)">3 â€¢ Managing</button>
+                <button type="button" class="mood-scale-pill active" onclick="setMoodVal(4)">4 â€¢ Balanced</button>
+                <button type="button" class="mood-scale-pill" onclick="setMoodVal(5)">5 â€¢ Confident</button>
               </div>
             </div>
 
@@ -239,7 +231,7 @@
             </div>
 
             <button onclick="submitMoodCheck()" style="width:100%; padding:14px; border-radius:12px; background:var(--green-primary); color:#FFF; font-weight:800; font-size:0.88rem; border:none; cursor:pointer;">
-              Submit Weekly Wellbeing Check →
+              Submit Weekly Wellbeing Check â†’
             </button>
 
             <!-- Dynamic Alert Output Container -->
@@ -270,7 +262,7 @@
 
             <div style="display:flex; gap:10px;">
               <button id="toggleTimerBtn" onclick="toggleTimer()" style="flex:1; padding:12px; border-radius:10px; background:var(--green-primary); color:#FFF; font-weight:700; font-size:0.85rem; border:none; cursor:pointer;">
-                ▶ Start 25m Focus
+                â–¶ Start 25m Focus
               </button>
               <button onclick="resetTimer()" style="padding:12px 20px; border-radius:10px; background:#F0F3F8; color:var(--text-dark); font-weight:700; font-size:0.85rem; border:none; cursor:pointer;">
                 Reset
@@ -287,7 +279,7 @@
           <div class="dashboard-card">
             <div class="card-header-row">
               <h3 class="card-header-title">Counselor Connect</h3>
-              <span style="font-size:0.75rem; color:#10B981; font-weight:700;">● 100% Free 1st Call</span>
+              <span style="font-size:0.75rem; color:#10B981; font-weight:700;">â— 100% Free 1st Call</span>
             </div>
 
             <div style="display:flex; gap:14px; align-items:center; margin-bottom:14px;">
@@ -304,7 +296,7 @@
             </p>
 
             <button onclick="bookCounselorSession()" style="width:100%; padding:12px; border-radius:10px; background:var(--green-primary); color:#FFF; font-weight:800; font-size:0.85rem; border:none; cursor:pointer; box-shadow:0 4px 14px rgba(18,60,50,0.25);">
-              Book Free 45-Min Call →
+              Book Free 45-Min Call â†’
             </button>
           </div>
 
@@ -438,3 +430,4 @@
   </script>
 </body>
 </html>
+

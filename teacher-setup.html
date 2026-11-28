@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -703,15 +703,7 @@
     <!-- 1. LEFT SIDEBAR (Student & Platform Clean Navigation) -->
     <aside class="app-sidebar">
       <a href="index.html" class="sidebar-logo" aria-label="HomeGuru Dashboard">
-        <div class="logo-mark">
-          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
-            <path d="M18 3L4 14V31C4 32.1 4.9 33 6 33H30C31.1 33 32 32.1 32 31V14L18 3Z" stroke="#123C32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M18 10L6 17.5L18 25L30 17.5L18 10Z" fill="#D4A437" fill-opacity="0.3" stroke="#D4A437" stroke-width="2" stroke-linejoin="round"/>
-            <path d="M30 18.5V26.5" stroke="#D4A437" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="18" cy="17.5" r="2.5" fill="#D4A437"/>
-          </svg>
-        </div>
-        <span class="logo-brand-text">HomeGuru</span>
+        <img src="logo.png" alt="HomeGuru" class="logo-img" style="height:48px;width:auto;object-fit:contain;display:block;">
       </a>
 
       <nav class="sidebar-nav">
@@ -773,7 +765,7 @@
         </div>
         <h4 class="promo-title">100% Background Check</h4>
         <p class="promo-sub">Degrees, ID card and marksheet scans verified within 24h.</p>
-        <a href="teacher-setup.html" class="promo-btn">Upload Proof →</a>
+        <a href="teacher-setup.html" class="promo-btn">Upload Proof â†’</a>
       </div>
     </aside>
 
@@ -805,11 +797,11 @@
               <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
               <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
             </svg>
-            <span>👨‍🏫 Teacher Portal &amp; Students</span>
+            <span>ðŸ‘¨â€ðŸ« Teacher Portal &amp; Students</span>
           </a>
 
           <button type="button" class="chip-btn active" style="padding:10px 18px; font-size:0.86rem;" onclick="demoFillEducator()" title="Autofill Dr. Rajeshwar Sharma's verified credentials">
-            <span>⚡ Demo Fill (Dr. Rajeshwar Sharma)</span>
+            <span>âš¡ Demo Fill (Dr. Rajeshwar Sharma)</span>
           </button>
         </div>
       </header>
@@ -858,7 +850,7 @@
               <div class="card-header">
                 <div class="card-title-group">
                   <h2>Educator Portrait &amp; Personal Info</h2>
-                  <p>Step 1 of 7 • Upload your friendly profile photo and contact details.</p>
+                  <p>Step 1 of 7 â€¢ Upload your friendly profile photo and contact details.</p>
                 </div>
                 <span class="card-step-badge">Step 1 / 7</span>
               </div>
@@ -868,7 +860,7 @@
                 <img id="photoPreviewImg" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" class="photo-circle-preview" alt="Portrait Preview">
                 <div style="flex:1;">
                   <div class="upload-dropzone" id="dropzonePhoto" onclick="document.getElementById('inputPhotoFile').click()">
-                    <div class="dropzone-icon">📷</div>
+                    <div class="dropzone-icon">ðŸ“·</div>
                     <div class="dropzone-title">Upload Professional Profile Photo</div>
                     <div class="dropzone-sub">High-resolution headshot seen by students &amp; parents</div>
                     <input type="file" id="inputPhotoFile" class="hidden-file-input" accept="image/*" onchange="handlePhotoUpload(event)">
@@ -901,9 +893,9 @@
 
               <!-- Navigation -->
               <div class="card-nav-actions">
-                <button type="button" class="btn-prev-card" disabled>← Previous Card</button>
+                <button type="button" class="btn-prev-card" disabled>â† Previous Card</button>
                 <button type="button" class="btn-next-card" onclick="nextStep(2)">
-                  <span>Continue to Subjects Offered →</span>
+                  <span>Continue to Subjects Offered â†’</span>
                 </button>
               </div>
             </div>
@@ -913,7 +905,7 @@
               <div class="card-header">
                 <div class="card-title-group">
                   <h2>Which Subjects Do You Offer Teaching?</h2>
-                  <p>Step 2 of 7 • Select all subjects you teach and specify target curriculum levels.</p>
+                  <p>Step 2 of 7 â€¢ Select all subjects you teach and specify target curriculum levels.</p>
                 </div>
                 <span class="card-step-badge">Step 2 / 7</span>
               </div>
@@ -923,42 +915,42 @@
               <div class="subject-cards-grid">
                 <!-- Physics -->
                 <div class="subject-card-box selected" onclick="toggleSubjectCard(this, 'Physics')">
-                  <div class="subject-card-icon">⚛️</div>
+                  <div class="subject-card-icon">âš›ï¸</div>
                   <div class="subject-card-title">Physics</div>
                   <div class="subject-card-sub">Mechanics, Waves, Optics, Electromagnetism &amp; Modern Physics</div>
                 </div>
 
                 <!-- Mathematics -->
                 <div class="subject-card-box" onclick="toggleSubjectCard(this, 'Mathematics')">
-                  <div class="subject-card-icon">📐</div>
+                  <div class="subject-card-icon">ðŸ“</div>
                   <div class="subject-card-title">Mathematics</div>
                   <div class="subject-card-sub">Calculus, Vectors &amp; 3D, Algebra, Trigonometry &amp; Coordinate Geometry</div>
                 </div>
 
                 <!-- Chemistry -->
                 <div class="subject-card-box" onclick="toggleSubjectCard(this, 'Chemistry')">
-                  <div class="subject-card-icon">🧪</div>
+                  <div class="subject-card-icon">ðŸ§ª</div>
                   <div class="subject-card-title">Chemistry</div>
                   <div class="subject-card-sub">Organic Mechanisms, Physical Chemistry &amp; Inorganic Systems</div>
                 </div>
 
                 <!-- Biology -->
                 <div class="subject-card-box" onclick="toggleSubjectCard(this, 'Biology')">
-                  <div class="subject-card-icon">🧬</div>
+                  <div class="subject-card-icon">ðŸ§¬</div>
                   <div class="subject-card-title">Biology (NEET)</div>
                   <div class="subject-card-sub">Human Physiology, Genetics, Botany &amp; NCERT Mastery</div>
                 </div>
 
                 <!-- Science Foundation -->
                 <div class="subject-card-box" onclick="toggleSubjectCard(this, 'Science Foundation')">
-                  <div class="subject-card-icon">🔬</div>
+                  <div class="subject-card-icon">ðŸ”¬</div>
                   <div class="subject-card-title">Foundation (Class 9-10)</div>
                   <div class="subject-card-sub">Complete Science &amp; Maths Board Preparations</div>
                 </div>
 
                 <!-- Coding & Informatics -->
                 <div class="subject-card-box" onclick="toggleSubjectCard(this, 'Computer Science')">
-                  <div class="subject-card-icon">💻</div>
+                  <div class="subject-card-icon">ðŸ’»</div>
                   <div class="subject-card-title">Computer Science</div>
                   <div class="subject-card-sub">Python, C++, CBSE Informatics Practices &amp; Logic</div>
                 </div>
@@ -983,9 +975,9 @@
 
               <!-- Navigation -->
               <div class="card-nav-actions">
-                <button type="button" class="btn-prev-card" onclick="prevStep(1)">← Back to Step 1</button>
+                <button type="button" class="btn-prev-card" onclick="prevStep(1)">â† Back to Step 1</button>
                 <button type="button" class="btn-next-card" onclick="nextStep(3)">
-                  <span>Continue to City &amp; Localities →</span>
+                  <span>Continue to City &amp; Localities â†’</span>
                 </button>
               </div>
             </div>
@@ -995,7 +987,7 @@
               <div class="card-header">
                 <div class="card-title-group">
                   <h2>Service City, Localities &amp; Tutoring Modes</h2>
-                  <p>Step 3 of 7 • Specify which city and neighborhoods you offer home tutoring visits.</p>
+                  <p>Step 3 of 7 â€¢ Specify which city and neighborhoods you offer home tutoring visits.</p>
                 </div>
                 <span class="card-step-badge">Step 3 / 7</span>
               </div>
@@ -1004,11 +996,11 @@
               <div class="form-group">
                 <label class="form-label">Primary Teaching City <span class="req">*</span></label>
                 <select id="teacherCity" class="setup-select" onchange="onCityChanged()">
-                  <option value="Jaipur" selected>📍 Jaipur (Pink City)</option>
-                  <option value="Delhi NCR">📍 Delhi NCR (Delhi, Noida, Gurugram)</option>
-                  <option value="Kota">📍 Kota (Local Homes &amp; Hostels)</option>
-                  <option value="Pune">📍 Pune (Maharashtra)</option>
-                  <option value="Bengaluru">📍 Bengaluru (Karnataka)</option>
+                  <option value="Jaipur" selected>ðŸ“ Jaipur (Pink City)</option>
+                  <option value="Delhi NCR">ðŸ“ Delhi NCR (Delhi, Noida, Gurugram)</option>
+                  <option value="Kota">ðŸ“ Kota (Local Homes &amp; Hostels)</option>
+                  <option value="Pune">ðŸ“ Pune (Maharashtra)</option>
+                  <option value="Bengaluru">ðŸ“ Bengaluru (Karnataka)</option>
                 </select>
               </div>
 
@@ -1019,9 +1011,9 @@
                 <input type="text" id="teacherAreas" class="setup-input" value="Malviya Nagar, Mansarovar, Tonk Road" required oninput="updateLivePreview()">
 
                 <div class="chips-group" id="localityChipsContainer">
-                  <button type="button" class="chip-btn active" onclick="toggleLocalityChip(this, 'Malviya Nagar')">✓ Malviya Nagar</button>
-                  <button type="button" class="chip-btn active" onclick="toggleLocalityChip(this, 'Mansarovar')">✓ Mansarovar</button>
-                  <button type="button" class="chip-btn active" onclick="toggleLocalityChip(this, 'Tonk Road')">✓ Tonk Road</button>
+                  <button type="button" class="chip-btn active" onclick="toggleLocalityChip(this, 'Malviya Nagar')">âœ“ Malviya Nagar</button>
+                  <button type="button" class="chip-btn active" onclick="toggleLocalityChip(this, 'Mansarovar')">âœ“ Mansarovar</button>
+                  <button type="button" class="chip-btn active" onclick="toggleLocalityChip(this, 'Tonk Road')">âœ“ Tonk Road</button>
                   <button type="button" class="chip-btn" onclick="toggleLocalityChip(this, 'Vaishali Nagar')">+ Vaishali Nagar</button>
                   <button type="button" class="chip-btn" onclick="toggleLocalityChip(this, 'Raja Park')">+ Raja Park</button>
                   <button type="button" class="chip-btn" onclick="toggleLocalityChip(this, 'C-Scheme')">+ C-Scheme</button>
@@ -1046,11 +1038,11 @@
                   <div style="display:flex; flex-direction:column; gap:8px; margin-top:8px;">
                     <label style="display:flex; align-items:center; gap:10px; font-size:0.95rem; font-weight:600; cursor:pointer;">
                       <input type="checkbox" id="modeHome" checked style="width:18px; height:18px; accent-color:#123C32;">
-                      <span>🏡 In-Person at Student's Home Desk</span>
+                      <span>ðŸ¡ In-Person at Student's Home Desk</span>
                     </label>
                     <label style="display:flex; align-items:center; gap:10px; font-size:0.95rem; font-weight:600; cursor:pointer;">
                       <input type="checkbox" id="modeOnline" checked style="width:18px; height:18px; accent-color:#123C32;">
-                      <span>💻 1-on-1 Interactive Live Online</span>
+                      <span>ðŸ’» 1-on-1 Interactive Live Online</span>
                     </label>
                   </div>
                 </div>
@@ -1058,9 +1050,9 @@
 
               <!-- Navigation -->
               <div class="card-nav-actions">
-                <button type="button" class="btn-prev-card" onclick="prevStep(2)">← Back to Subjects</button>
+                <button type="button" class="btn-prev-card" onclick="prevStep(2)">â† Back to Subjects</button>
                 <button type="button" class="btn-next-card" onclick="nextStep(4)">
-                  <span>Continue to Charges &amp; Fees →</span>
+                  <span>Continue to Charges &amp; Fees â†’</span>
                 </button>
               </div>
             </div>
@@ -1070,23 +1062,23 @@
               <div class="card-header">
                 <div class="card-title-group">
                   <h2>Hourly Fees &amp; Tuition Charges</h2>
-                  <p>Step 4 of 7 • Set transparent lesson pricing and optional monthly packages.</p>
+                  <p>Step 4 of 7 â€¢ Set transparent lesson pricing and optional monthly packages.</p>
                 </div>
                 <span class="card-step-badge">Step 4 / 7</span>
               </div>
 
               <div class="form-group">
-                <label class="form-label">Hourly Lesson Rate (₹ / hr) <span class="req">*</span></label>
+                <label class="form-label">Hourly Lesson Rate (â‚¹ / hr) <span class="req">*</span></label>
                 <div style="display:flex; gap:16px; align-items:center;">
                   <div style="position:relative; width:220px;">
-                    <span style="position:absolute; left:16px; top:50%; transform:translateY(-50%); font-weight:800; font-size:1.15rem; color:#123C32;">₹</span>
+                    <span style="position:absolute; left:16px; top:50%; transform:translateY(-50%); font-weight:800; font-size:1.15rem; color:#123C32;">â‚¹</span>
                     <input type="number" id="teacherHourlyFee" class="setup-input" style="padding-left:36px; font-weight:800;" placeholder="750" value="750" required oninput="updateLivePreview()">
                   </div>
                   <div class="chips-group" style="margin-top:0;">
-                    <button type="button" class="chip-btn" onclick="setFee(500)">₹500/hr</button>
-                    <button type="button" class="chip-btn active" onclick="setFee(750)">₹750/hr</button>
-                    <button type="button" class="chip-btn" onclick="setFee(1000)">₹1,000/hr</button>
-                    <button type="button" class="chip-btn" onclick="setFee(1200)">₹1,200/hr</button>
+                    <button type="button" class="chip-btn" onclick="setFee(500)">â‚¹500/hr</button>
+                    <button type="button" class="chip-btn active" onclick="setFee(750)">â‚¹750/hr</button>
+                    <button type="button" class="chip-btn" onclick="setFee(1000)">â‚¹1,000/hr</button>
+                    <button type="button" class="chip-btn" onclick="setFee(1200)">â‚¹1,200/hr</button>
                   </div>
                 </div>
               </div>
@@ -1095,7 +1087,7 @@
                 <div class="form-group">
                   <label class="form-label">Monthly Package Fee (12 Sessions / Month)</label>
                   <div style="position:relative;">
-                    <span style="position:absolute; left:16px; top:50%; transform:translateY(-50%); font-weight:800; font-size:1.15rem; color:#123C32;">₹</span>
+                    <span style="position:absolute; left:16px; top:50%; transform:translateY(-50%); font-weight:800; font-size:1.15rem; color:#123C32;">â‚¹</span>
                     <input type="number" id="teacherMonthlyFee" class="setup-input" style="padding-left:36px; font-weight:800;" placeholder="8000" value="8000">
                   </div>
                 </div>
@@ -1103,7 +1095,7 @@
                 <div class="form-group">
                   <label class="form-label">Free In-Person 30-Min Demo Included? <span class="req">*</span></label>
                   <select id="teacherFreeDemo" class="setup-select">
-                    <option value="Yes" selected>✓ Yes, 1 Free 30-Min Demo Class Included</option>
+                    <option value="Yes" selected>âœ“ Yes, 1 Free 30-Min Demo Class Included</option>
                     <option value="No">No, Paid Demo Classes Only</option>
                   </select>
                 </div>
@@ -1116,9 +1108,9 @@
 
               <!-- Navigation -->
               <div class="card-nav-actions">
-                <button type="button" class="btn-prev-card" onclick="prevStep(3)">← Back to City</button>
+                <button type="button" class="btn-prev-card" onclick="prevStep(3)">â† Back to City</button>
                 <button type="button" class="btn-next-card" onclick="nextStep(5)">
-                  <span>Continue to ID Verification →</span>
+                  <span>Continue to ID Verification â†’</span>
                 </button>
               </div>
             </div>
@@ -1128,7 +1120,7 @@
               <div class="card-header">
                 <div class="card-title-group">
                   <h2>National ID Card Verification</h2>
-                  <p>Step 5 of 7 • Scan and upload your government-issued ID card for background clearance.</p>
+                  <p>Step 5 of 7 â€¢ Scan and upload your government-issued ID card for background clearance.</p>
                 </div>
                 <span class="card-step-badge">Step 5 / 7</span>
               </div>
@@ -1149,7 +1141,7 @@
               </div>
 
               <div class="upload-dropzone has-file" id="dropzoneIdCard" onclick="document.getElementById('inputIdCard').click()">
-                <div class="dropzone-icon">🪪</div>
+                <div class="dropzone-icon">ðŸªª</div>
                 <div class="dropzone-title">Scan &amp; Upload Govt National ID Card (Front &amp; Back)</div>
                 <div class="dropzone-sub">Drop scanned JPG, PNG or PDF document here</div>
                 <input type="file" id="inputIdCard" class="hidden-file-input" accept="image/*,.pdf" onchange="handleDocUpload('idCard', event)">
@@ -1160,23 +1152,23 @@
                   <img id="thumbIdCard" src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=150&q=80" class="doc-thumb" alt="ID Card Scan">
                   <div class="doc-info">
                     <h4 id="titleIdCard">Aadhaar_National_ID_Scan.jpg</h4>
-                    <p id="sizeIdCard">1.8 MB • Uploaded &amp; Scanned</p>
-                    <span class="doc-badge-verified">✓ 100% ID Verified by HomeGuru</span>
+                    <p id="sizeIdCard">1.8 MB â€¢ Uploaded &amp; Scanned</p>
+                    <span class="doc-badge-verified">âœ“ 100% ID Verified by HomeGuru</span>
                   </div>
                 </div>
                 <div style="display:flex; align-items:center; gap:8px;">
                   <button type="button" class="chip-btn" style="padding:6px 12px; font-size:0.8rem;" onclick="document.getElementById('inputIdCard').click()">
-                    🔄 Replace File
+                    ðŸ”„ Replace File
                   </button>
-                  <button type="button" class="doc-remove-btn" onclick="removeDoc('idCard')" title="Remove Document">✕</button>
+                  <button type="button" class="doc-remove-btn" onclick="removeDoc('idCard')" title="Remove Document">âœ•</button>
                 </div>
               </div>
 
               <!-- Navigation -->
               <div class="card-nav-actions">
-                <button type="button" class="btn-prev-card" onclick="prevStep(4)">← Back to Fees</button>
+                <button type="button" class="btn-prev-card" onclick="prevStep(4)">â† Back to Fees</button>
                 <button type="button" class="btn-next-card" onclick="nextStep(6)">
-                  <span>Continue to Marksheets &amp; Degrees →</span>
+                  <span>Continue to Marksheets &amp; Degrees â†’</span>
                 </button>
               </div>
             </div>
@@ -1186,7 +1178,7 @@
               <div class="card-header">
                 <div class="card-title-group">
                   <h2>10th, 12th Marksheets, Degrees &amp; Teaching Certificates</h2>
-                  <p>Step 6 of 7 • Upload your academic foundation marksheets, university degree certificates, and teaching credentials.</p>
+                  <p>Step 6 of 7 â€¢ Upload your academic foundation marksheets, university degree certificates, and teaching credentials.</p>
                 </div>
                 <span class="card-step-badge">Step 6 / 7</span>
               </div>
@@ -1195,7 +1187,7 @@
               <div style="background:#FAF7F2; padding:22px; border-radius:20px; margin-bottom:24px; border:1.5px solid #E2E8F0;">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
                   <h4 style="font-size:1.15rem; font-weight:800; color:#123C32; display:flex; align-items:center; gap:8px;">
-                    <span>📄</span>
+                    <span>ðŸ“„</span>
                     <span>1. Class 10th Board Marksheet</span>
                   </h4>
                   <span style="font-size:0.75rem; font-weight:800; color:#059669; background:rgba(16,185,129,0.12); padding:3px 10px; border-radius:6px;">
@@ -1220,7 +1212,7 @@
 
                 <!-- 10th Marksheet Upload Dropzone -->
                 <div class="upload-dropzone has-file" id="dropzone10th" onclick="document.getElementById('input10thFile').click()">
-                  <div class="dropzone-icon">📄</div>
+                  <div class="dropzone-icon">ðŸ“„</div>
                   <div class="dropzone-title">Upload Class 10th Marksheet Scan</div>
                   <div class="dropzone-sub">Drop scanned PDF, JPG or PNG here, or click to browse (Max 10MB)</div>
                   <input type="file" id="input10thFile" class="hidden-file-input" accept="image/*,.pdf" onchange="handleDocUpload('10th', event)">
@@ -1232,15 +1224,15 @@
                     <img id="thumb10th" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=150&q=80" class="doc-thumb" alt="10th Marksheet">
                     <div class="doc-info">
                       <h4 id="title10th">Class10_Board_Marksheet_Certified.pdf</h4>
-                      <p id="size10th">2.4 MB • High-Res Official Scan</p>
-                      <span class="doc-badge-verified">✓ Board Seal Authenticated by HomeGuru</span>
+                      <p id="size10th">2.4 MB â€¢ High-Res Official Scan</p>
+                      <span class="doc-badge-verified">âœ“ Board Seal Authenticated by HomeGuru</span>
                     </div>
                   </div>
                   <div style="display:flex; align-items:center; gap:8px;">
                     <button type="button" class="chip-btn" style="padding:6px 12px; font-size:0.8rem;" onclick="document.getElementById('input10thFile').click()">
-                      🔄 Replace File
+                      ðŸ”„ Replace File
                     </button>
-                    <button type="button" class="doc-remove-btn" onclick="removeDoc('10th')" title="Remove Document">✕</button>
+                    <button type="button" class="doc-remove-btn" onclick="removeDoc('10th')" title="Remove Document">âœ•</button>
                   </div>
                 </div>
               </div>
@@ -1249,7 +1241,7 @@
               <div style="background:#FAF7F2; padding:22px; border-radius:20px; margin-bottom:24px; border:1.5px solid #E2E8F0;">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
                   <h4 style="font-size:1.15rem; font-weight:800; color:#123C32; display:flex; align-items:center; gap:8px;">
-                    <span>📜</span>
+                    <span>ðŸ“œ</span>
                     <span>2. Class 12th Senior Secondary Marksheet</span>
                   </h4>
                   <span style="font-size:0.75rem; font-weight:800; color:#059669; background:rgba(16,185,129,0.12); padding:3px 10px; border-radius:6px;">
@@ -1274,7 +1266,7 @@
 
                 <!-- 12th Marksheet Upload Dropzone -->
                 <div class="upload-dropzone has-file" id="dropzone12th" onclick="document.getElementById('input12thFile').click()">
-                  <div class="dropzone-icon">📜</div>
+                  <div class="dropzone-icon">ðŸ“œ</div>
                   <div class="dropzone-title">Upload Class 12th Senior Secondary Marksheet Scan</div>
                   <div class="dropzone-sub">Drop scanned PDF, JPG or PNG here, or click to browse (Max 10MB)</div>
                   <input type="file" id="input12thFile" class="hidden-file-input" accept="image/*,.pdf" onchange="handleDocUpload('12th', event)">
@@ -1286,15 +1278,15 @@
                     <img id="thumb12th" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=150&q=80" class="doc-thumb" alt="12th Marksheet">
                     <div class="doc-info">
                       <h4 id="title12th">Class12_Senior_Marksheet_Certified.pdf</h4>
-                      <p id="size12th">3.1 MB • Authenticated Digital Scan</p>
-                      <span class="doc-badge-verified">✓ PCM 96.8% Verified by HomeGuru</span>
+                      <p id="size12th">3.1 MB â€¢ Authenticated Digital Scan</p>
+                      <span class="doc-badge-verified">âœ“ PCM 96.8% Verified by HomeGuru</span>
                     </div>
                   </div>
                   <div style="display:flex; align-items:center; gap:8px;">
                     <button type="button" class="chip-btn" style="padding:6px 12px; font-size:0.8rem;" onclick="document.getElementById('input12thFile').click()">
-                      🔄 Replace File
+                      ðŸ”„ Replace File
                     </button>
-                    <button type="button" class="doc-remove-btn" onclick="removeDoc('12th')" title="Remove Document">✕</button>
+                    <button type="button" class="doc-remove-btn" onclick="removeDoc('12th')" title="Remove Document">âœ•</button>
                   </div>
                 </div>
               </div>
@@ -1303,7 +1295,7 @@
               <div style="background:#FAF7F2; padding:22px; border-radius:20px; margin-bottom:24px; border:1.5px solid #E2E8F0;">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
                   <h4 style="font-size:1.15rem; font-weight:800; color:#123C32; display:flex; align-items:center; gap:8px;">
-                    <span>🎓</span>
+                    <span>ðŸŽ“</span>
                     <span>3. Highest University Degree / Convocation Certificate</span>
                   </h4>
                   <span style="font-size:0.75rem; font-weight:800; color:#059669; background:rgba(16,185,129,0.12); padding:3px 10px; border-radius:6px;">
@@ -1324,7 +1316,7 @@
 
                 <!-- Degree Upload Dropzone -->
                 <div class="upload-dropzone has-file" id="dropzoneDegree" onclick="document.getElementById('inputDegreeFile').click()">
-                  <div class="dropzone-icon">🎓</div>
+                  <div class="dropzone-icon">ðŸŽ“</div>
                   <div class="dropzone-title">Upload University Degree / Convocation Certificate Scan</div>
                   <div class="dropzone-sub">Drop scanned Convocation Degree, Provisional Certificate or Transcript (Max 10MB)</div>
                   <input type="file" id="inputDegreeFile" class="hidden-file-input" accept="image/*,.pdf" onchange="handleDocUpload('degree', event)">
@@ -1336,15 +1328,15 @@
                     <img id="thumbDegree" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=150&q=80" class="doc-thumb" alt="Degree Certificate">
                     <div class="doc-info">
                       <h4 id="titleDegree">Doctor_of_Philosophy_Physics_Degree.pdf</h4>
-                      <p id="sizeDegree">4.2 MB • Convocation Certified</p>
-                      <span class="doc-badge-verified">✓ 100% Academic Authenticity Clear</span>
+                      <p id="sizeDegree">4.2 MB â€¢ Convocation Certified</p>
+                      <span class="doc-badge-verified">âœ“ 100% Academic Authenticity Clear</span>
                     </div>
                   </div>
                   <div style="display:flex; align-items:center; gap:8px;">
                     <button type="button" class="chip-btn" style="padding:6px 12px; font-size:0.8rem;" onclick="document.getElementById('inputDegreeFile').click()">
-                      🔄 Replace File
+                      ðŸ”„ Replace File
                     </button>
-                    <button type="button" class="doc-remove-btn" onclick="removeDoc('degree')" title="Remove Document">✕</button>
+                    <button type="button" class="doc-remove-btn" onclick="removeDoc('degree')" title="Remove Document">âœ•</button>
                   </div>
                 </div>
               </div>
@@ -1353,7 +1345,7 @@
               <div style="background:#FAF7F2; padding:22px; border-radius:20px; margin-bottom:16px; border:1.5px solid #E2E8F0;">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
                   <h4 style="font-size:1.15rem; font-weight:800; color:#123C32; display:flex; align-items:center; gap:8px;">
-                    <span>🏅</span>
+                    <span>ðŸ…</span>
                     <span>4. Additional Teaching Certifications &amp; Awards (Optional)</span>
                   </h4>
                   <span style="font-size:0.75rem; font-weight:800; color:#996B0A; background:var(--gold-soft); padding:3px 10px; border-radius:6px;">
@@ -1374,7 +1366,7 @@
 
                 <!-- Certificate Upload Dropzone -->
                 <div class="upload-dropzone has-file" id="dropzoneCert" onclick="document.getElementById('inputCertFile').click()">
-                  <div class="dropzone-icon">🏅</div>
+                  <div class="dropzone-icon">ðŸ…</div>
                   <div class="dropzone-title">Upload Teaching Certificate / Award Scan</div>
                   <div class="dropzone-sub">Drop scanned Certificate, B.Ed, CTET, NET-JRF or Merit Award (PDF, JPG, PNG)</div>
                   <input type="file" id="inputCertFile" class="hidden-file-input" accept="image/*,.pdf" onchange="handleDocUpload('cert', event)">
@@ -1386,24 +1378,24 @@
                     <img id="thumbCert" src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=150&q=80" class="doc-thumb" alt="Teaching Certificate">
                     <div class="doc-info">
                       <h4 id="titleCert">Gold_Medalist_Physics_Certificate.pdf</h4>
-                      <p id="sizeCert">1.9 MB • State University Gold Medalist</p>
-                      <span class="doc-badge-verified">✓ Special Merit Credential Verified</span>
+                      <p id="sizeCert">1.9 MB â€¢ State University Gold Medalist</p>
+                      <span class="doc-badge-verified">âœ“ Special Merit Credential Verified</span>
                     </div>
                   </div>
                   <div style="display:flex; align-items:center; gap:8px;">
                     <button type="button" class="chip-btn" style="padding:6px 12px; font-size:0.8rem;" onclick="document.getElementById('inputCertFile').click()">
-                      🔄 Replace File
+                      ðŸ”„ Replace File
                     </button>
-                    <button type="button" class="doc-remove-btn" onclick="removeDoc('cert')" title="Remove Document">✕</button>
+                    <button type="button" class="doc-remove-btn" onclick="removeDoc('cert')" title="Remove Document">âœ•</button>
                   </div>
                 </div>
               </div>
 
               <!-- Navigation -->
               <div class="card-nav-actions">
-                <button type="button" class="btn-prev-card" onclick="prevStep(5)">← Back to ID Verification</button>
+                <button type="button" class="btn-prev-card" onclick="prevStep(5)">â† Back to ID Verification</button>
                 <button type="button" class="btn-next-card" onclick="nextStep(7)">
-                  <span>Continue to Final Pledge →</span>
+                  <span>Continue to Final Pledge â†’</span>
                 </button>
               </div>
             </div>
@@ -1413,7 +1405,7 @@
               <div class="card-header">
                 <div class="card-title-group">
                   <h2>Wellbeing Charter Agreement &amp; Profile Launch</h2>
-                  <p>Step 7 of 7 • Final step • Review your educator card and pledge anti-burnout mentoring.</p>
+                  <p>Step 7 of 7 â€¢ Final step â€¢ Review your educator card and pledge anti-burnout mentoring.</p>
                 </div>
                 <span class="card-step-badge">Step 7 / 7</span>
               </div>
@@ -1435,9 +1427,9 @@
 
               <!-- Navigation & Final Submit -->
               <div class="card-nav-actions">
-                <button type="button" class="btn-prev-card" onclick="prevStep(6)">← Back to Documents</button>
+                <button type="button" class="btn-prev-card" onclick="prevStep(6)">â† Back to Documents</button>
                 <button type="submit" class="btn-next-card btn-submit-final">
-                  <span>🎉 Submit Verification &amp; Open Teacher Portal →</span>
+                  <span>ðŸŽ‰ Submit Verification &amp; Open Teacher Portal â†’</span>
                 </button>
               </div>
             </div>
@@ -1460,31 +1452,31 @@
 
               <ul class="verification-checklist">
                 <li class="check-item done" id="checkItemPhoto">
-                  <div class="check-icon">✓</div>
+                  <div class="check-icon">âœ“</div>
                   <span>1. Photo &amp; Personal Info</span>
                 </li>
                 <li class="check-item done" id="checkItemSubjects">
-                  <div class="check-icon">✓</div>
+                  <div class="check-icon">âœ“</div>
                   <span>2. Subjects Offered (Physics)</span>
                 </li>
                 <li class="check-item done" id="checkItemCity">
-                  <div class="check-icon">✓</div>
+                  <div class="check-icon">âœ“</div>
                   <span>3. Service City &amp; Localities</span>
                 </li>
                 <li class="check-item done" id="checkItemCharges">
-                  <div class="check-icon">✓</div>
-                  <span>4. Hourly Fee (₹750/hr)</span>
+                  <div class="check-icon">âœ“</div>
+                  <span>4. Hourly Fee (â‚¹750/hr)</span>
                 </li>
                 <li class="check-item done" id="checkItemIdCard">
-                  <div class="check-icon">✓</div>
+                  <div class="check-icon">âœ“</div>
                   <span>5. Govt National ID Card Scan</span>
                 </li>
                 <li class="check-item done" id="checkItem10th">
-                  <div class="check-icon">✓</div>
+                  <div class="check-icon">âœ“</div>
                   <span>6. 10th &amp; 12th Marksheets</span>
                 </li>
                 <li class="check-item done" id="checkItemPledge">
-                  <div class="check-icon">✓</div>
+                  <div class="check-icon">âœ“</div>
                   <span>7. Anti-Burnout Charter Signed</span>
                 </li>
               </ul>
@@ -1492,20 +1484,20 @@
 
             <!-- Live Card Preview -->
             <div class="tutor-mini-preview-card">
-              <span class="preview-pill-tag">✨ Live Student-Facing Card</span>
+              <span class="preview-pill-tag">âœ¨ Live Student-Facing Card</span>
               
               <div class="tutor-preview-flex">
                 <img id="livePreviewAvatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" class="preview-avatar" alt="Avatar">
                 <div>
                   <h4 class="preview-name" id="livePreviewName">Dr. Rajeshwar Sharma</h4>
-                  <p class="preview-subject" id="livePreviewSubject">Physics • JEE &amp; NEET</p>
+                  <p class="preview-subject" id="livePreviewSubject">Physics â€¢ JEE &amp; NEET</p>
                   <p style="font-size:0.8rem; color:#10B981; font-weight:800; margin-top:3px;" id="livePreviewRank">#1 Physics Guru in Jaipur</p>
                 </div>
               </div>
 
               <div class="preview-fee-badge">
-                <span id="livePreviewExp">12 Yrs Exp • Malviya Nagar</span>
-                <span style="color:var(--green-primary); font-size:1.1rem; font-weight:900;" id="livePreviewFee">₹750/hr</span>
+                <span id="livePreviewExp">12 Yrs Exp â€¢ Malviya Nagar</span>
+                <span style="color:var(--green-primary); font-size:1.1rem; font-weight:900;" id="livePreviewFee">â‚¹750/hr</span>
               </div>
 
               <p style="font-size:0.82rem; color:var(--text-body); font-style:italic; margin-top:14px; line-height:1.5;" id="livePreviewQuote">
@@ -1515,7 +1507,7 @@
 
             <!-- Trust Guarantee Note -->
             <div style="background:#FAF7F2; border-radius:20px; padding:22px; border:1px solid rgba(18,60,50,0.08); font-size:0.88rem; color:#556B63; line-height:1.55;">
-              <strong style="color:var(--green-primary); display:block; margin-bottom:6px; font-size:0.95rem;">🛡️ HomeGuru Verification Guarantee</strong>
+              <strong style="color:var(--green-primary); display:block; margin-bottom:6px; font-size:0.95rem;">ðŸ›¡ï¸ HomeGuru Verification Guarantee</strong>
               Once submitted, your educator profile is issued Teacher ID <strong>HG-TEACH-8492</strong> and allows you to check enrolled student cards directly.
             </div>
 
@@ -1601,7 +1593,7 @@
       let currentAreas = areasInput.value ? areasInput.value.split(',').map(s => s.trim()).filter(Boolean) : [];
 
       if (btn.classList.contains('active')) {
-        btn.innerText = '✓ ' + locality;
+        btn.innerText = 'âœ“ ' + locality;
         if (!currentAreas.includes(locality)) {
           currentAreas.push(locality);
         }
@@ -1618,7 +1610,7 @@
     function setFee(amount) {
       document.getElementById('teacherHourlyFee').value = amount;
       document.querySelectorAll('#cardStep4 .chips-group button').forEach(b => {
-        if (b.innerText.includes('₹' + amount)) {
+        if (b.innerText.includes('â‚¹' + amount)) {
           b.classList.add('active');
         } else if (b.innerText.includes('/hr')) {
           b.classList.remove('active');
@@ -1636,8 +1628,8 @@
       const quote = document.getElementById('teacherPhilosophy').value || 'Empathetic home mentor.';
 
       document.getElementById('livePreviewName').innerText = name;
-      document.getElementById('livePreviewExp').innerText = exp + ' • ' + (areas.split(',')[0] || 'Jaipur');
-      document.getElementById('livePreviewFee').innerText = '₹' + fee + '/hr';
+      document.getElementById('livePreviewExp').innerText = exp + ' â€¢ ' + (areas.split(',')[0] || 'Jaipur');
+      document.getElementById('livePreviewFee').innerText = 'â‚¹' + fee + '/hr';
       document.getElementById('livePreviewQuote').innerText = '"' + quote.substring(0, 150) + (quote.length > 150 ? '...' : '') + '"';
     }
 
@@ -1677,7 +1669,7 @@
           if (size) {
             const kb = Math.round(file.size / 1024);
             const mb = (file.size / (1024 * 1024)).toFixed(1);
-            size.innerText = (mb >= 1 ? mb + ' MB' : kb + ' KB') + ' • Uploaded & Ready for Verification';
+            size.innerText = (mb >= 1 ? mb + ' MB' : kb + ' KB') + ' â€¢ Uploaded & Ready for Verification';
           }
           if (previewCard) previewCard.style.display = 'flex';
           if (dropzone) dropzone.classList.add('has-file');
@@ -1732,7 +1724,7 @@
       if (demoBtn) {
         demoBtn.style.background = '#10B981';
         demoBtn.style.color = '#FFFFFF';
-        demoBtn.innerHTML = '<span>✓ Dr. Rajeshwar Sharma Verified!</span>';
+        demoBtn.innerHTML = '<span>âœ“ Dr. Rajeshwar Sharma Verified!</span>';
       }
     }
 
@@ -1767,7 +1759,7 @@
       }
 
       setTimeout(() => {
-        alert('🎉 Congratulations! Your Educator Profile has been verified under ID: HG-TEACH-8492 and saved to Firebase Firestore. Opening your Teacher Dashboard to inspect enrolled student cards.');
+        alert('ðŸŽ‰ Congratulations! Your Educator Profile has been verified under ID: HG-TEACH-8492 and saved to Firebase Firestore. Opening your Teacher Dashboard to inspect enrolled student cards.');
         window.location.href = 'teacher-profile.html';
       }, 500);
     }
