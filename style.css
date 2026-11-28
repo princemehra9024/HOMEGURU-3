@@ -9,7 +9,7 @@
    ========================================================================== */
 
 :root {
-  /* Core Color Palette â€” New Coral & Brown Theme */
+  /* Core Color Palette Ã¢â‚¬â€ New Coral & Brown Theme */
   --green-primary: #D9585A;
   --green-dark: #BE3E42;
   --green-deep: #9B2C30;
@@ -38,7 +38,7 @@
   --text-light: #FFFBF8;
   --text-light-muted: rgba(255, 251, 248, 0.72);
 
-  /* Typography â€” Premium Aesthetic Trio */
+  /* Typography Ã¢â‚¬â€ Premium Aesthetic Trio */
   --font-display: 'DM Serif Display', 'Playfair Display', Georgia, serif;
   --font-heading: 'Playfair Display', Georgia, serif;
   --font-body: 'Instrument Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -1776,7 +1776,7 @@ body {
 }
 
 /* ==========================================================================
-   11. STUDENT WELLBEING SECTION (BACKGROUND B: #123C32)
+   11. STUDENT WELLBEING SECTION (BACKGROUND B: #D9585A)
    ========================================================================== */
 
 .wellbeing-section {
@@ -2183,7 +2183,7 @@ body {
 }
 
 /* ==========================================================================
-   20. FOOTER (BACKGROUND B: #123C32)
+   20. FOOTER (BACKGROUND B: #D9585A)
    ========================================================================== */
 
 .footer {
@@ -3203,4 +3203,5 @@ body {
     text-align: left;
   }
 }
+
 

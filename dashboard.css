@@ -10,7 +10,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  /* HomeGuru New Color Palette â€” Coral & Brown */
+  /* HomeGuru New Color Palette Ã¢â‚¬â€ Coral & Brown */
   --green-primary: #D9585A;    /* Coral Red (Primary) */
   --green-dark: #BE3E42;
   --green-deep: #9B2C30;
@@ -104,7 +104,7 @@ body {
   flex-shrink: 0;
 }
 
-/* HomeGuru Logo â€” Image */
+/* HomeGuru Logo Ã¢â‚¬â€ Image */
 .sidebar-logo {
   display: flex;
   align-items: center;
@@ -114,8 +114,9 @@ body {
 }
 
 .logo-img {
-  height: 52px;
+  height: 72px;
   width: auto;
+  max-width: 220px;
   object-fit: contain;
   display: block;
 }
@@ -486,7 +487,7 @@ body {
 .radar-live-dot {
   width: 8px;
   height: 8px;
-  background-color: #10B981;
+  background-color: #2F6F73;
   border-radius: 50%;
   display: inline-block;
   animation: liveRadarPulse 1.8s infinite;
@@ -1482,7 +1483,7 @@ body {
   right: -3px;
   width: 26px;
   height: 26px;
-  background: #10B981;
+  background: #2F6F73;
   color: #FFFFFF;
   border-radius: 50%;
   display: flex;
@@ -1619,7 +1620,7 @@ body {
   line-height: 1.2;
 }
 
-.val-green { color: #123C32; }
+.val-green { color: #D9585A; }
 .val-blue { color: #1D4ED8; }
 .val-purple { color: #7C3AED; }
 .val-gold { color: #B45309; }
@@ -1767,7 +1768,7 @@ body {
 
 /* ==========================================================================
    FAMILY COMMUNICATION & TEACHER PORTAL DESIGN EXTENSIONS
-   Brand Palette: Deep Forest Green (#123C32), Warm Cream (#FAF7F2), Golden Amber (#D4A437)
+   Brand Palette: Deep Forest Green (#D9585A), Warm Cream (#FAF7F2), Golden Amber (#D4A437)
    ========================================================================== */
 
 /* 1. Header Notification Dropdown */
@@ -2381,4 +2382,5 @@ body {
   border-color: var(--green-primary);
   box-shadow: 0 2px 8px rgba(217, 88, 90, 0.16);
 }
+
 

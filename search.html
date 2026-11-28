@@ -13,7 +13,7 @@
     <!-- 1. LEFT SIDEBAR -->
     <aside class="app-sidebar">
       <a href="index.html" class="sidebar-logo" aria-label="HomeGuru Dashboard">
-        <img src="logo.png" alt="HomeGuru" class="logo-img" style="height:48px;width:auto;object-fit:contain;display:block;">
+        <img src="logo.png" alt="HomeGuru" class="logo-img" style="height:72px;width:auto;max-width:220px;object-fit:contain;display:block;">
       </a>
 
       <nav class="sidebar-nav">
@@ -215,7 +215,7 @@
             <label class="filter-checkbox-label">
               <input type="checkbox" id="verifiedOnlyCheck" onchange="renderFilteredTutors()">
               <span style="display:flex; align-items:center; gap:6px;">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#2F6F73" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
                 100% ID &amp; Degree Verified
               </span>
             </label>
@@ -230,7 +230,7 @@
 
           <button 
             onclick="resetFilters()" 
-            style="width:100%; padding:12px; border-radius:12px; border:1.5px solid rgba(18,60,50,0.14); background:#FAF7F2; font-size:0.92rem; font-weight:800; color:#123C32; cursor:pointer; transition:all 180ms ease;"
+            style="width:100%; padding:12px; border-radius:12px; border:1.5px solid rgba(18,60,50,0.14); background:#FAF7F2; font-size:0.92rem; font-weight:800; color:#D9585A; cursor:pointer; transition:all 180ms ease;"
             onmouseover="this.style.background='#EDE6D8'"
             onmouseout="this.style.background='#FAF7F2'"
           >
@@ -434,7 +434,7 @@
       document.getElementById('modalTutorAbout').innerText = tutor.about;
       document.getElementById('modalDegrees').innerHTML = tutor.degrees.map(d => `
         <div style="display:flex; align-items:center; gap:8px; font-size:0.82rem; color:#121816; margin-bottom:6px;">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2F6F73" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
           <span>${d}</span>
         </div>
       `).join('');
@@ -523,4 +523,6 @@
   </div>
 </body>
 </html>
+
+
 

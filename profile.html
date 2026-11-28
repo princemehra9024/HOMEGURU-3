@@ -13,7 +13,7 @@
     <!-- 1. LEFT SIDEBAR -->
     <aside class="app-sidebar">
       <a href="index.html" class="sidebar-logo" aria-label="HomeGuru Dashboard">
-        <img src="logo.png" alt="HomeGuru" class="logo-img" style="height:48px;width:auto;object-fit:contain;display:block;">
+        <img src="logo.png" alt="HomeGuru" class="logo-img" style="height:72px;width:auto;max-width:220px;object-fit:contain;display:block;">
       </a>
 
       <nav class="sidebar-nav">
@@ -305,7 +305,7 @@
         <div class="dashboard-card">
           <div class="card-header-row">
             <h3 class="card-header-title">Recent Completed Home Lessons</h3>
-            <span style="font-size:0.75rem; font-weight:700; color:#10B981;">100% Attendance</span>
+            <span style="font-size:0.75rem; font-weight:700; color:#2F6F73;">100% Attendance</span>
           </div>
 
           <div class="activity-list">
@@ -319,7 +319,7 @@
                   <p class="activity-meta">Dr. Rajeshwar Sharma â€¢ 1 hr 30 min â€¢ Home Visit</p>
                 </div>
               </div>
-              <span style="font-size:0.78rem; font-weight:800; color:#10B981;">Completed</span>
+              <span style="font-size:0.78rem; font-weight:800; color:#2F6F73;">Completed</span>
             </div>
 
             <div class="activity-item">
@@ -332,7 +332,7 @@
                   <p class="activity-meta">Dr. Rajeshwar Sharma â€¢ 1 hr â€¢ Home Visit</p>
                 </div>
               </div>
-              <span style="font-size:0.78rem; font-weight:800; color:#10B981;">Completed</span>
+              <span style="font-size:0.78rem; font-weight:800; color:#2F6F73;">Completed</span>
             </div>
           </div>
         </div>
@@ -443,7 +443,7 @@
       document.getElementById('modalTutorAbout').innerText = tutor.about;
       document.getElementById('modalDegrees').innerHTML = tutor.degrees.map(d => `
         <div style="display:flex; align-items:center; gap:8px; font-size:0.8rem; color:#121816;">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#2F6F73" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
           <span>${d}</span>
         </div>
       `).join('');
@@ -458,4 +458,6 @@
   </script>
 </body>
 </html>
+
+
 
