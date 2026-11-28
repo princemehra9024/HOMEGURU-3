@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Teacher Portal | HomeGuru Verified Educator Dashboard</title>
-  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="dashboard.css?v=20261128">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -23,7 +23,7 @@
     <!-- LEFT SIDEBAR -->
     <aside class="app-sidebar">
       <a href="index.html" class="sidebar-logo" aria-label="HomeGuru Dashboard">
-        <img src="logo.png" alt="HomeGuru" class="logo-img" style="height:80px;width:228px;max-width:228px;object-fit:contain;display:block;">
+        <img src="logo.png" alt="HomeGuru" class="logo-img" style="width:100%;max-width:238px;height:auto;max-height:82px;object-fit:contain;object-position:left center;display:block;">
       </a>
 
       <!-- Menu Navigation -->
@@ -115,6 +115,16 @@
 
     <!-- MAIN WORKSPACE -->
     <main class="app-main">
+      <!-- Mobile Top Brand Header (Visible on <=820px) -->
+      <div class="mobile-top-bar">
+        <a href="index.html" class="mobile-top-logo" aria-label="HomeGuru Home">
+          <img src="logo.png" alt="HomeGuru">
+        </a>
+        <div class="mobile-top-actions">
+          <a href="search.html" class="mobile-top-btn">Find Tutors</a>
+          <a href="login.html" class="mobile-top-btn primary">Sign In</a>
+        </div>
+      </div>
       
       <!-- Top Header -->
       <header class="app-header">
@@ -192,7 +202,7 @@
       <!-- 1. Overview Stat Cards -->
       <section class="portal-stats-grid">
         <div class="portal-stat-card">
-          <div class="portal-stat-icon-wrap" style="background:rgba(16,185,129,0.08); color:#059669;">
+          <div class="portal-stat-icon-wrap" style="background:rgba(47, 111, 115,0.08); color:#2F6F73;">
             <svg class="teacher-stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
               <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
               <polyline points="14 2 14 8 20 8"></polyline>
@@ -221,7 +231,7 @@
         </div>
 
         <div class="portal-stat-card">
-          <div class="portal-stat-icon-wrap" style="background:rgba(212,164,55,0.12); color:#B45309;">
+          <div class="portal-stat-icon-wrap" style="background:rgba(217, 88, 90,0.12); color:#BE3E42;">
             <svg class="teacher-stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
               <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
               <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
@@ -737,8 +747,8 @@
   <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-storage-compat.js"></script>
-  <script src="firebase-config.js"></script>
-  <script src="shared-data.js"></script>
+  <script src="firebase-config.js?v=20261128"></script>
+  <script src="shared-data.js?v=20261128"></script>
 
   <script>
     function switchPortalTab(tabId, btn) {
@@ -969,7 +979,7 @@
           <td><span class="badge-role-pill badge-role-teacher">${r.className} &bull; ${r.subject}</span></td>
           <td style="max-width:280px; font-weight:600;">${r.title}</td>
           <td style="color:var(--text-muted); font-size:0.86rem;">${new Date(r.uploadedAt).toLocaleDateString('en-IN', { day:'numeric', month:'short', year:'numeric' })}</td>
-          <td><span style="color:#059669; font-weight:700;">${r.attendancePct || 98}%</span></td>
+          <td><span style="color:#2F6F73; font-weight:700;">${r.attendancePct || 98}%</span></td>
           <td><span style="color:var(--gold-hover); font-weight:700;">${r.conceptScore || 90}%</span></td>
           <td style="text-align:right;">
             <a href="${r.fileUrl || '#'}" download="${r.fileName || 'Report.pdf'}" class="btn-download-pill" style="font-size:0.8rem; padding:6px 12px;" onclick="if(this.getAttribute('href')==='#'){alert('Previewing stored report document: ' + '${r.fileName}'); return false;}">
@@ -994,14 +1004,14 @@
       }
 
       wrap.innerHTML = exams.map(ex => `
-        <div style="background:#FDFBF7; border:1px solid rgba(18,60,50,0.08); border-radius:var(--radius-md); padding:18px; margin-bottom:14px;">
+        <div style="background:#FFFBF8; border:1px solid rgba(74, 44, 42,0.08); border-radius:var(--radius-md); padding:18px; margin-bottom:14px;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:8px;">
             <h4 style="font-size:1.05rem; font-weight:800; color:var(--green-primary);">${ex.examName}</h4>
             <span class="badge-role-pill badge-role-student">Max Marks: ${ex.maxMarks} &bull; ${ex.examDate}</span>
           </div>
           <div style="display:flex; gap:12px; flex-wrap:wrap;">
             ${(ex.results || []).map(res => `
-              <div style="background:#FFFFFF; border:1px solid rgba(18,60,50,0.08); border-radius:var(--radius-sm); padding:10px 14px; display:flex; align-items:center; gap:10px;">
+              <div style="background:#FFFFFF; border:1px solid rgba(74, 44, 42,0.08); border-radius:var(--radius-sm); padding:10px 14px; display:flex; align-items:center; gap:10px;">
                 <span class="badge-grade-pill badge-grade-aplus">${res.grade}</span>
                 <div>
                   <div style="font-weight:700; font-size:0.9rem; color:var(--text-dark);">${res.studentName}</div>
@@ -1054,7 +1064,7 @@
       }
 
       wrap.innerHTML = list.map(a => `
-        <div style="background:#FFFFFF; border:1px solid rgba(18,60,50,0.08); border-radius:var(--radius-md); padding:18px; margin-bottom:14px; box-shadow:var(--shadow-subtle);">
+        <div style="background:#FFFFFF; border:1px solid rgba(74, 44, 42,0.08); border-radius:var(--radius-md); padding:18px; margin-bottom:14px; box-shadow:var(--shadow-subtle);">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:8px;">
             <div style="display:flex; align-items:center; gap:8px;">
               <span class="badge-role-pill badge-role-teacher">${a.type.toUpperCase()}</span>
@@ -1132,6 +1142,30 @@
       loadNotifications();
     });
   </script>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav-bar" aria-label="Mobile Navigation">
+    <a href="index.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+      <span>Home</span>
+    </a>
+    <a href="search.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      <span>Tutors</span>
+    </a>
+    <a href="rankings.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+      <span>Rankings</span>
+    </a>
+    <a href="wellbeing.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+      <span>Wellbeing</span>
+    </a>
+    <a href="profile.html" class="mobile-nav-item active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      <span>Profile</span>
+    </a>
+  </nav>
 </body>
 </html>
 

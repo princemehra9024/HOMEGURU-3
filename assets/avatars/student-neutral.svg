@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="HG">
+  <rect width="120" height="120" rx="28" fill="#F4E8E6"/>
+  <circle cx="60" cy="60" r="48" fill="none" stroke="#D9C8C4" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="60" y="72" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="40" font-weight="700" fill="#4A2C2A" letter-spacing="-1">HG</text>
+</svg>

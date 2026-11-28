@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hourlyRate: 500,
       studentsTaught: 380,
       cityRank: 3,
-      avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&h=400&q=80",
+      avatar: "assets/avatars/tutor-1.svg",
       bio: "Former Kendriya Vidyalaya faculty with 8+ years specializing in building mathematical intuition from scratch. Believes in patient problem-solving rather than rote formula memorization.",
       teachingPhilosophy: "Every student has mathematical capability. My job is to peel away fear of calculus and build conceptual clarity through real-world visual models right at their study table.",
       demoVideo: {
@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hourlyRate: 750,
       studentsTaught: 520,
       cityRank: 1,
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&h=400&q=80",
+      avatar: "assets/avatars/tutor-2.svg",
       bio: "12 years teaching competitive physics in Kota. Left mass-batch coaching centers because students thrive when mentored 1-on-1 in a calm, pressure-free domestic space.",
       teachingPhilosophy: "Physics is visual, tactile, and logical. When a student learns in their living room with family around them, exam fear drops by 70%.",
       demoVideo: {
@@ -102,7 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hourlyRate: 650,
       studentsTaught: 410,
       cityRank: 1,
-      avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&h=400&q=80",
+      avatar: "assets/avatars/tutor-3.svg",
       bio: "Specializes in demystifying Organic Chemistry reaction mechanisms through logic and mnemonic mapping. Zero rote memorization.",
       teachingPhilosophy: "Organic chemistry isn't about memorizing 300 reactions; it is understanding electron movement. Once students grasp that, confidence skyrockets.",
       demoVideo: {
@@ -134,7 +134,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hourlyRate: 550,
       studentsTaught: 240,
       cityRank: 2,
-      avatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&h=400&q=80",
+      avatar: "assets/avatars/tutor-4.svg",
       bio: "Biology mentor dedicated to 360/360 in NEET Biology. Uses high-yield diagrammatic flashcards and line-by-line NCERT dissection.",
       teachingPhilosophy: "Every diagram in NCERT holds 4 potential questions. We analyze diagrams actively until retrieval is instantaneous.",
       demoVideo: {
@@ -166,7 +166,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hourlyRate: 600,
       studentsTaught: 290,
       cityRank: 1,
-      avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&h=400&q=80",
+      avatar: "assets/avatars/tutor-5.svg",
       bio: "Cultivates analytical reading, nuanced essay structure, and expressive English fluency for ICSE, CBSE, and International Baccalaureate students.",
       teachingPhilosophy: "Language is the gateway to critical thought. When a student learns to write cleanly, their performance in all STEM and Humanities subjects elevates.",
       demoVideo: {
@@ -198,7 +198,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hourlyRate: 500,
       studentsTaught: 310,
       cityRank: 1,
-      avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&h=400&q=80",
+      avatar: "assets/avatars/tutor-6.svg",
       bio: "Practicing CA with a burning passion for teaching commerce foundations. Connects textbook double-entry bookkeeping to real corporate balance sheets.",
       teachingPhilosophy: "Accounts is the language of enterprise. Stop memorizing rules blindly—learn why cash flows dictate company survival.",
       demoVideo: {
@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hourlyRate: 450,
       studentsTaught: 190,
       cityRank: 2,
-      avatar: "https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?auto=format&fit=crop&w=400&h=400&q=80",
+      avatar: "assets/avatars/tutor-7.svg",
       bio: "Specialist in early teenage foundation building. Nurtures curiosity and builds solid mathematical foundations so students don't burn out later in high school.",
       teachingPhilosophy: "Children lose interest in science when it becomes abstract formulas. We do quick home experiments to make science touchable.",
       demoVideo: {
@@ -262,7 +262,7 @@ document.addEventListener('DOMContentLoaded', () => {
       hourlyRate: 700,
       studentsTaught: 175,
       cityRank: 1,
-      avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&h=400&q=80",
+      avatar: "assets/avatars/tutor-8.svg",
       bio: "Software architect and dedicated tutor for high school students looking to master Python, SQL, and problem solving for board exams and Olympiads.",
       teachingPhilosophy: "Programming is an art of creative logic. When students build small games and utilities, code syntax becomes muscle memory.",
       demoVideo: {
@@ -526,7 +526,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <span class="verified-badge-mini" title="Background & Credentials Verified">✓</span>
             </div>
             <p class="tutor-headline">${tutor.title}</p>
-            <span class="tutor-city-badge">📍 ${tutor.city} &bull; ${tutor.area}</span>
+            <span class="tutor-city-badge">${tutor.city} &bull; ${tutor.area}</span>
           </div>
         </div>
 
@@ -663,7 +663,7 @@ document.addEventListener('DOMContentLoaded', () => {
     budgetSelect.value = 'all';
     quickFilterChips.forEach(c => c.classList.remove('active'));
     renderTutors(TUTORS_DATA);
-    showToast('Filters Cleared', 'Displaying all verified tutors in the registry.', '🔄');
+    showToast('Filters Cleared', 'Displaying all verified tutors in the registry.', 'OK');
   }
 
   if (resetFiltersBtn) resetFiltersBtn.addEventListener('click', resetAllFilters);
@@ -695,15 +695,7 @@ document.addEventListener('DOMContentLoaded', () => {
       .sort((a, b) => b.rating - a.rating)
       .slice(0, 3);
 
-    // If city has fewer than 3, borrow top tutors for presentation integrity
     const displayList = [...cityTutors];
-    if (displayList.length < 3) {
-      TUTORS_DATA.forEach(t => {
-        if (!displayList.some(item => item.id === t.id) && displayList.length < 3) {
-          displayList.push(t);
-        }
-      });
-    }
 
     displayList.forEach((tutor, index) => {
       const rankNum = index + 1;
@@ -716,7 +708,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <span class="podium-rank-ribbon">#${rankNum}</span>
         <img src="${tutor.avatar}" alt="${tutor.name}" class="podium-avatar">
         <h4 class="podium-name">${tutor.name}</h4>
-        <p class="podium-subject">${tutor.primarySubject} &bull; ${selectedCity}</p>
+        <p class="podium-subject">${tutor.primarySubject} &bull; ${tutor.city}</p>
 
         <div class="podium-meter-box">
           <div class="podium-meter-label">
@@ -782,7 +774,7 @@ document.addEventListener('DOMContentLoaded', () => {
       </div>
     `).join('');
 
-    const availabilitySlots = tutor.availability.map(slot => `<li>📅 ${slot}</li>`).join('');
+    const availabilitySlots = tutor.availability.map(slot => `<li>${slot}</li>`).join('');
 
     tutorModalBody.innerHTML = `
       <div class="tutor-modal-header">
@@ -793,7 +785,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <span class="verified-badge-mini" title="Verified Background">✓</span>
           </div>
           <div class="tmodal-subject">${tutor.title} &bull; ${tutor.degree}</div>
-          <div class="tmodal-area">📍 Serving ${tutor.city} (${tutor.area} &amp; within 7 km)</div>
+          <div class="tmodal-area">Serving ${tutor.city} (${tutor.area} &amp; within 7 km)</div>
         </div>
       </div>
 
@@ -855,7 +847,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const playVideoBtn = tutorModalBody.querySelector('#playVideoBtn');
     if (playVideoBtn) {
       playVideoBtn.addEventListener('click', () => {
-        showToast('Playing Concept Demo', `Streaming sample classroom snippet for ${tutor.name}`, '▶');
+        showToast('Playing Concept Demo', `Streaming sample classroom snippet for ${tutor.name}`, 'Play');
       });
     }
 

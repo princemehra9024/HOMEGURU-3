@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Educator Profile &amp; Student Management | HomeGuru</title>
-  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="dashboard.css?v=20261128">
   <style>
     /* ==========================================================================
        HomeGuru Dedicated Teacher Profile & Student Management Dashboard
@@ -14,9 +14,9 @@
       background: linear-gradient(145deg, #D9585A 0%, #9B2C30 100%);
       border-radius: var(--radius-lg);
       padding: 38px 42px;
-      color: #FAF7F2;
-      border: 1px solid rgba(212, 164, 55, 0.3);
-      box-shadow: 0 16px 40px rgba(18, 60, 50, 0.2);
+      color: #FFFBF8;
+      border: 1px solid rgba(217, 88, 90, 0.3);
+      box-shadow: 0 16px 40px rgba(74, 44, 42, 0.2);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -63,7 +63,7 @@
     .teacher-name-title {
       font-size: 1.95rem;
       font-weight: 800;
-      color: #FAF7F2;
+      color: #FFFBF8;
       letter-spacing: -0.03em;
       line-height: 1.2;
     }
@@ -73,9 +73,9 @@
       align-items: center;
       gap: 6px;
       padding: 4px 12px;
-      background: rgba(212, 164, 55, 0.2);
-      border: 1px solid rgba(212, 164, 55, 0.4);
-      color: #F8D98C;
+      background: rgba(217, 88, 90, 0.2);
+      border: 1px solid rgba(217, 88, 90, 0.4);
+      color: #FDCFCA;
       font-size: 0.8rem;
       font-weight: 800;
       border-radius: 8px;
@@ -104,7 +104,7 @@
       font-size: 0.82rem;
       font-weight: 700;
       border: 1px solid rgba(255, 255, 255, 0.15);
-      color: #FAF7F2;
+      color: #FFFBF8;
     }
 
     .teacher-hero-right {
@@ -128,19 +128,20 @@
     }
 
     .btn-hero-primary {
-      background: var(--gold);
-      color: #9B2C30;
-      box-shadow: 0 4px 16px rgba(212, 164, 55, 0.3);
+      background: #FFFBF8;
+      color: #BE3E42;
+      box-shadow: 0 4px 16px rgba(74, 44, 42, 0.22);
     }
 
     .btn-hero-primary:hover {
-      background: #E2B245;
+      background: #FDCFCA;
+      color: #4A2C2A;
       transform: translateY(-2px);
     }
 
     .btn-hero-secondary {
       background: rgba(255, 255, 255, 0.12);
-      color: #FAF7F2;
+      color: #FFFBF8;
       border: 1px solid rgba(255, 255, 255, 0.2);
     }
 
@@ -239,14 +240,14 @@
     }
 
     .student-mgmt-card:hover {
-      border-color: rgba(18, 60, 50, 0.25);
+      border-color: rgba(74, 44, 42, 0.25);
       transform: translateY(-3px);
-      box-shadow: 0 12px 32px rgba(18, 60, 50, 0.08);
+      box-shadow: 0 12px 32px rgba(74, 44, 42, 0.08);
     }
 
     .student-mgmt-card.featured-student {
       border: 2px solid var(--gold);
-      background: linear-gradient(180deg, #FFFFFF 0%, #FAF7F2 100%);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF8 100%);
     }
 
     .student-card-top {
@@ -276,8 +277,8 @@
     .student-id-sub {
       font-size: 0.74rem;
       font-weight: 800;
-      color: #059669;
-      background: rgba(16, 185, 129, 0.12);
+      color: #2F6F73;
+      background: rgba(47, 111, 115, 0.12);
       padding: 2px 8px;
       border-radius: 6px;
       display: inline-block;
@@ -293,10 +294,10 @@
 
     /* Next Session Box inside Student Card */
     .session-info-box {
-      background: #FAF7F2;
+      background: #FFFBF8;
       border-radius: 14px;
       padding: 14px 16px;
-      border: 1px solid rgba(18, 60, 50, 0.06);
+      border: 1px solid rgba(74, 44, 42, 0.06);
       margin-bottom: 16px;
     }
 
@@ -320,7 +321,7 @@
       background: #FFFFFF;
       padding: 2px 8px;
       border-radius: 9999px;
-      border: 1px solid rgba(16, 185, 129, 0.3);
+      border: 1px solid rgba(47, 111, 115, 0.3);
     }
 
     .session-topic-text {
@@ -346,7 +347,7 @@
     }
 
     .mood-score-green {
-      color: #059669;
+      color: #2F6F73;
       font-weight: 800;
     }
 
@@ -374,13 +375,13 @@
       gap: 8px;
       cursor: pointer;
       transition: all 180ms ease;
-      box-shadow: 0 4px 14px rgba(18, 60, 50, 0.18);
+      box-shadow: 0 4px 14px rgba(74, 44, 42, 0.18);
     }
 
     .btn-check-student-profile:hover {
       background: var(--green-light);
       transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(18, 60, 50, 0.28);
+      box-shadow: 0 8px 20px rgba(74, 44, 42, 0.28);
     }
 
     .btn-log-notes {
@@ -398,7 +399,7 @@
     }
 
     .btn-log-notes:hover {
-      background: #FAF7F2;
+      background: #FFFBF8;
       border-color: var(--green-primary);
     }
 
@@ -406,7 +407,7 @@
     .add-student-card-box {
       border: 2px dashed #CBD5E1;
       border-radius: 24px;
-      background: #FAF7F2;
+      background: #FFFBF8;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -421,7 +422,7 @@
 
     .add-student-card-box:hover {
       border-color: var(--green-primary);
-      background: rgba(18, 60, 50, 0.04);
+      background: rgba(74, 44, 42, 0.04);
       transform: translateY(-3px);
     }
 
@@ -436,8 +437,8 @@
       justify-content: center;
       font-size: 1.8rem;
       font-weight: 800;
-      box-shadow: 0 6px 16px rgba(18, 60, 50, 0.08);
-      border: 1px solid rgba(18, 60, 50, 0.1);
+      box-shadow: 0 6px 16px rgba(74, 44, 42, 0.08);
+      border: 1px solid rgba(74, 44, 42, 0.1);
     }
 
     @media (max-width: 1024px) {
@@ -474,7 +475,7 @@
     <!-- 1. LEFT SIDEBAR -->
     <aside class="app-sidebar">
       <a href="index.html" class="sidebar-logo" aria-label="HomeGuru Dashboard">
-        <img src="logo.png" alt="HomeGuru" class="logo-img" style="height:80px;width:228px;max-width:228px;object-fit:contain;display:block;">
+        <img src="logo.png" alt="HomeGuru" class="logo-img" style="width:100%;max-width:238px;height:auto;max-height:82px;object-fit:contain;object-position:left center;display:block;">
       </a>
 
       <nav class="sidebar-nav">
@@ -537,12 +538,22 @@
         </div>
         <h4 class="promo-title">100% Background Check</h4>
         <p class="promo-sub">Degrees, ID card and marksheet scans verified within 24h.</p>
-        <a href="teacher-setup.html" class="promo-btn">Edit Verification â†’</a>
+        <a href="teacher-setup.html" class="promo-btn">Edit Verification →</a>
       </div>
     </aside>
 
     <!-- 2. MAIN WORKSPACE -->
     <main class="app-main">
+      <!-- Mobile Top Brand Header (Visible on <=820px) -->
+      <div class="mobile-top-bar">
+        <a href="index.html" class="mobile-top-logo" aria-label="HomeGuru Home">
+          <img src="logo.png" alt="HomeGuru">
+        </a>
+        <div class="mobile-top-actions">
+          <a href="search.html" class="mobile-top-btn">Find Tutors</a>
+          <a href="login.html" class="mobile-top-btn primary">Sign In</a>
+        </div>
+      </div>
       
       <!-- Top Header -->
       <header class="app-header">
@@ -559,7 +570,7 @@
               <line x1="12" y1="11" x2="12" y2="17"></line>
               <line x1="9" y1="14" x2="15" y2="14"></line>
             </svg>
-            <span>ðŸªª Setup Tutor ID</span>
+            <span>Setup Tutor ID</span>
           </a>
 
           <!-- Student Profile Avatar Link -->
@@ -574,20 +585,20 @@
         <div class="teacher-hero-left">
           <div class="teacher-large-avatar-wrap">
             <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" class="teacher-large-avatar" alt="Dr. Rajeshwar Sharma">
-            <div class="teacher-verified-badge-icon" title="100% ID, Degree & Background Verified">âœ“</div>
+            <div class="teacher-verified-badge-icon" title="100% ID, Degree & Background Verified">✓</div>
           </div>
           <div>
             <div style="display:flex; align-items:center; flex-wrap:wrap; gap:8px;">
               <h2 class="teacher-name-title">Dr. Rajeshwar Sharma</h2>
-              <span class="teacher-id-pill">ðŸªª ID: HG-TEACH-8492</span>
+              <span class="teacher-id-pill">ID: HG-TEACH-8492</span>
             </div>
             <p class="teacher-meta-sub">
-              Physics Mentor (JEE Main, Advanced &amp; NEET) â€¢ ðŸ“ Malviya Nagar, Jaipur
+              Physics Mentor (JEE Main, Advanced &amp; NEET) • Malviya Nagar, Jaipur
             </p>
             <div class="teacher-quick-stats-row">
-              <span class="teacher-stat-pill">â˜… #1 Physics Guru in Jaipur</span>
+              <span class="teacher-stat-pill">★ #1 Physics Guru in Jaipur</span>
               <span class="teacher-stat-pill">Ph.D. in Applied Physics</span>
-              <span class="teacher-stat-pill">Rate: â‚¹750/hour</span>
+              <span class="teacher-stat-pill">Rate: ₹750/hour</span>
               <span class="teacher-stat-pill">12 Yrs Home Tutoring Exp</span>
             </div>
           </div>
@@ -595,10 +606,10 @@
 
         <div class="teacher-hero-right">
           <a href="teacher-setup.html" class="btn-hero-action btn-hero-primary">
-            <span>âœï¸ Edit Setup &amp; Documents</span>
+            <span>Edit Setup &amp; Documents</span>
           </a>
           <a href="tutor-profile.html?id=tutor-1" class="btn-hero-action btn-hero-secondary">
-            <span>ðŸ‘ï¸ View Public Profile â†’</span>
+            <span>View Public Profile →</span>
           </a>
         </div>
       </section>
@@ -606,7 +617,7 @@
       <!-- 4-METRIC BENTO BAR -->
       <section class="teacher-metrics-grid">
         <div class="metric-bento-card">
-          <div class="metric-icon-box">ðŸ‘¨â€ðŸŽ“</div>
+          <div class="metric-icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle></svg></div>
           <div class="metric-info">
             <h3>4 Active</h3>
             <p>Enrolled Home Students</p>
@@ -614,7 +625,7 @@
         </div>
 
         <div class="metric-bento-card">
-          <div class="metric-icon-box">ðŸ“š</div>
+          <div class="metric-icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></div>
           <div class="metric-info">
             <h3>48 Lessons</h3>
             <p>Completed This Term</p>
@@ -622,7 +633,7 @@
         </div>
 
         <div class="metric-bento-card">
-          <div class="metric-icon-box">â±ï¸</div>
+          <div class="metric-icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div>
           <div class="metric-info">
             <h3>99%</h3>
             <p>Lesson Regularity Score</p>
@@ -630,7 +641,7 @@
         </div>
 
         <div class="metric-bento-card">
-          <div class="metric-icon-box">ðŸ›¡ï¸</div>
+          <div class="metric-icon-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
           <div class="metric-info">
             <h3>92 / 100</h3>
             <p>Student Calm &amp; Focus Index</p>
@@ -642,7 +653,7 @@
       <div class="section-headline-row">
         <div>
           <h2>My Enrolled Students &amp; Home Learning Slots</h2>
-          <p>Check each studentâ€™s academic profile, review upcoming lesson topics, and inspect wellbeing ratings.</p>
+          <p>Check each student’s academic profile, review upcoming lesson topics, and inspect wellbeing ratings.</p>
         </div>
         <span style="font-size:0.85rem; font-weight:800; color:var(--green-primary); background:#FFFFFF; padding:6px 14px; border-radius:9999px; border:1px solid #E2E8F0;">
           Showing 3 Enrolled Students in Jaipur
@@ -660,14 +671,14 @@
               <div>
                 <h3 class="student-card-name">Aryan Sharma</h3>
                 <span class="student-id-sub">Student ID: HG-STU-1082</span>
-                <p class="student-meta-line">Class 12 (CBSE + JEE Main) â€¢ Malviya Nagar</p>
+                <p class="student-meta-line">Class 12 (CBSE + JEE Main) • Malviya Nagar</p>
               </div>
             </div>
 
             <!-- Upcoming Session -->
             <div class="session-info-box">
               <div class="session-time-row">
-                <span class="session-time-label">ðŸ“… Tomorrow at 5:30 PM</span>
+                <span class="session-time-label">Tomorrow at 5:30 PM</span>
                 <span class="session-status-active">Home Visit</span>
               </div>
               <p class="session-topic-text">
@@ -681,17 +692,17 @@
             <!-- Progress & Wellbeing -->
             <div class="wellbeing-mood-indicator">
               <span>Student Mental State:</span>
-              <span class="mood-score-green">92/100 (Calm &amp; Focused ðŸ˜Œ)</span>
+              <span class="mood-score-green">92/100 (Calm &amp; Focused )</span>
             </div>
           </div>
 
           <!-- Action on Student Card: Checks Student Profile -->
           <div class="student-card-actions">
             <a href="profile.html" class="btn-check-student-profile" title="Inspect Aryan Sharma's Student Profile Sanctuary">
-              <span>Inspect Student Profile â†’</span>
+              <span>Inspect Student Profile →</span>
             </a>
             <button type="button" class="btn-log-notes" onclick="alert('Session Notes logged for Aryan Sharma. Topic: Wave Optics.')">
-              ðŸ“ Log Lesson Notes &amp; Scores
+              Log Lesson Notes &amp; Scores
             </button>
           </div>
         </article>
@@ -704,14 +715,14 @@
               <div>
                 <h3 class="student-card-name">Priya Joshi</h3>
                 <span class="student-id-sub">Student ID: HG-STU-2041</span>
-                <p class="student-meta-line">NEET-UG Dropper â€¢ Tonk Road, Jaipur</p>
+                <p class="student-meta-line">NEET-UG Dropper • Tonk Road, Jaipur</p>
               </div>
             </div>
 
             <!-- Upcoming Session -->
             <div class="session-info-box">
               <div class="session-time-row">
-                <span class="session-time-label">ðŸ“… Friday at 4:00 PM</span>
+                <span class="session-time-label">Friday at 4:00 PM</span>
                 <span class="session-status-active">Home Visit</span>
               </div>
               <p class="session-topic-text">
@@ -732,10 +743,10 @@
           <!-- Actions -->
           <div class="student-card-actions">
             <a href="profile.html" class="btn-check-student-profile">
-              <span>Inspect Student Profile â†’</span>
+              <span>Inspect Student Profile →</span>
             </a>
             <button type="button" class="btn-log-notes" onclick="alert('Lesson notes logged for Priya Joshi.')">
-              ðŸ“ Log Lesson Notes &amp; Scores
+              Log Lesson Notes &amp; Scores
             </button>
           </div>
         </article>
@@ -748,14 +759,14 @@
               <div>
                 <h3 class="student-card-name">Rohan Agarwal</h3>
                 <span class="student-id-sub">Student ID: HG-STU-3190</span>
-                <p class="student-meta-line">Class 11 Science â€¢ Mansarovar, Jaipur</p>
+                <p class="student-meta-line">Class 11 Science • Mansarovar, Jaipur</p>
               </div>
             </div>
 
             <!-- Upcoming Session -->
             <div class="session-info-box">
               <div class="session-time-row">
-                <span class="session-time-label">ðŸ“… Saturday at 11:00 AM</span>
+                <span class="session-time-label">Saturday at 11:00 AM</span>
                 <span class="session-status-active">Home Visit</span>
               </div>
               <p class="session-topic-text">
@@ -776,10 +787,10 @@
           <!-- Actions -->
           <div class="student-card-actions">
             <a href="profile.html" class="btn-check-student-profile">
-              <span>Inspect Student Profile â†’</span>
+              <span>Inspect Student Profile →</span>
             </a>
             <button type="button" class="btn-log-notes" onclick="alert('Lesson notes logged for Rohan Agarwal.')">
-              ðŸ“ Log Lesson Notes &amp; Scores
+              Log Lesson Notes &amp; Scores
             </button>
           </div>
         </article>
@@ -790,7 +801,31 @@
 
   </div>
 
-  <script src="shared-data.js"></script>
+  <script src="shared-data.js?v=20261128"></script>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav-bar" aria-label="Mobile Navigation">
+    <a href="index.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+      <span>Home</span>
+    </a>
+    <a href="search.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      <span>Tutors</span>
+    </a>
+    <a href="rankings.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+      <span>Rankings</span>
+    </a>
+    <a href="wellbeing.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+      <span>Wellbeing</span>
+    </a>
+    <a href="profile.html" class="mobile-nav-item active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      <span>Profile</span>
+    </a>
+  </nav>
 </body>
 </html>
 

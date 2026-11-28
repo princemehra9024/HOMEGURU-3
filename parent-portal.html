@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Family Communication Portal | HomeGuru</title>
-  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="dashboard.css?v=20261128">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
     <!-- LEFT SIDEBAR -->
     <aside class="app-sidebar">
       <a href="index.html" class="sidebar-logo" aria-label="HomeGuru Dashboard">
-        <img src="logo.png" alt="HomeGuru" class="logo-img" style="height:80px;width:228px;max-width:228px;object-fit:contain;display:block;">
+        <img src="logo.png" alt="HomeGuru" class="logo-img" style="width:100%;max-width:238px;height:auto;max-height:82px;object-fit:contain;object-position:left center;display:block;">
       </a>
 
       <!-- Navigation -->
@@ -108,6 +108,16 @@
 
     <!-- MAIN WORKSPACE -->
     <main class="app-main">
+      <!-- Mobile Top Brand Header (Visible on <=820px) -->
+      <div class="mobile-top-bar">
+        <a href="index.html" class="mobile-top-logo" aria-label="HomeGuru Home">
+          <img src="logo.png" alt="HomeGuru">
+        </a>
+        <div class="mobile-top-actions">
+          <a href="search.html" class="mobile-top-btn">Find Tutors</a>
+          <a href="login.html" class="mobile-top-btn primary">Sign In</a>
+        </div>
+      </div>
       
       <!-- Top Header -->
       <header class="app-header">
@@ -171,13 +181,13 @@
       </header>
 
       <!-- 1. Child Overview & Summary Card -->
-      <section class="portal-panel-card" style="background: linear-gradient(135deg, #FAF7F2 0%, #FFFFFF 100%); border-left: 5px solid var(--green-primary); margin-bottom: 24px;">
+      <section class="portal-panel-card" style="background: linear-gradient(135deg, #FFFBF8 0%, #FFFFFF 100%); border-left: 5px solid var(--green-primary); margin-bottom: 24px;">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px;">
           <div style="display:flex; align-items:center; gap:20px;">
             <img 
               src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=140&q=80" 
               alt="Child Avatar" 
-              style="width:68px; height:68px; border-radius:18px; object-fit:cover; border:2.5px solid var(--gold); box-shadow:0 4px 14px rgba(18,60,50,0.12);"
+              style="width:68px; height:68px; border-radius:18px; object-fit:cover; border:2.5px solid var(--gold); box-shadow:0 4px 14px rgba(74, 44, 42,0.12);"
             >
             <div>
               <div style="display:flex; align-items:center; gap:10px;">
@@ -194,15 +204,15 @@
 
           <!-- Quick Metrics Bar -->
           <div style="display:flex; gap:14px; flex-wrap:wrap;">
-            <div style="background:#FFFFFF; border:1px solid rgba(18,60,50,0.1); border-radius:var(--radius-sm); padding:12px 18px; text-align:center; min-width:105px;">
+            <div style="background:#FFFFFF; border:1px solid rgba(74, 44, 42,0.1); border-radius:var(--radius-sm); padding:12px 18px; text-align:center; min-width:105px;">
               <div style="font-size:0.75rem; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.04em;">Attendance</div>
-              <div style="font-size:1.4rem; font-weight:800; color:#059669; margin-top:2px;">98%</div>
+              <div style="font-size:1.4rem; font-weight:800; color:#2F6F73; margin-top:2px;">98%</div>
             </div>
-            <div style="background:#FFFFFF; border:1px solid rgba(18,60,50,0.1); border-radius:var(--radius-sm); padding:12px 18px; text-align:center; min-width:105px;">
+            <div style="background:#FFFFFF; border:1px solid rgba(74, 44, 42,0.1); border-radius:var(--radius-sm); padding:12px 18px; text-align:center; min-width:105px;">
               <div style="font-size:0.75rem; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.04em;">Latest Exam</div>
               <div style="font-size:1.4rem; font-weight:800; color:var(--green-primary); margin-top:2px;">94/100</div>
             </div>
-            <div style="background:#FFFFFF; border:1px solid rgba(18,60,50,0.1); border-radius:var(--radius-sm); padding:12px 18px; text-align:center; min-width:105px;">
+            <div style="background:#FFFFFF; border:1px solid rgba(74, 44, 42,0.1); border-radius:var(--radius-sm); padding:12px 18px; text-align:center; min-width:105px;">
               <div style="font-size:0.75rem; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.04em;">Calm Index</div>
               <div style="font-size:1.4rem; font-weight:800; color:var(--gold-hover); margin-top:2px;">92%</div>
             </div>
@@ -343,8 +353,8 @@
   <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-storage-compat.js"></script>
-  <script src="firebase-config.js"></script>
-  <script src="shared-data.js"></script>
+  <script src="firebase-config.js?v=20261128"></script>
+  <script src="shared-data.js?v=20261128"></script>
 
   <script>
     function switchPortalTab(tabId, btn) {
@@ -404,7 +414,7 @@
             <p style="color:var(--text-body); font-size:0.9rem;">${r.description || 'Verified concept assessment conducted during home tutorial session.'}</p>
             <div class="family-report-meta">
               <span>Teacher: <strong>${r.teacherName}</strong></span>
-              <span>Attendance: <strong style="color:#059669;">${r.attendancePct || 98}%</strong></span>
+              <span>Attendance: <strong style="color:#2F6F73;">${r.attendancePct || 98}%</strong></span>
               <span>Retention: <strong style="color:var(--gold-hover);">${r.conceptScore || 92}%</strong></span>
               <span>Document: ${r.fileName || 'Report.pdf'}</span>
             </div>
@@ -442,18 +452,18 @@
                   </div>
                 </div>
                 ${aryanRes ? `
-                  <div style="display:flex; align-items:center; gap:12px; background:#FDFBF7; border:1px solid rgba(18,60,50,0.1); border-radius:var(--radius-sm); padding:8px 16px;">
+                  <div style="display:flex; align-items:center; gap:12px; background:#FFFBF8; border:1px solid rgba(74, 44, 42,0.1); border-radius:var(--radius-sm); padding:8px 16px;">
                     <span class="badge-grade-pill badge-grade-aplus">${aryanRes.grade}</span>
                     <div style="text-align:right;">
                       <div style="font-size:1.25rem; font-weight:800; color:var(--green-primary); line-height:1;">${aryanRes.marksObtained} / ${ex.maxMarks}</div>
-                      <div style="font-size:0.75rem; font-weight:700; color:#059669; margin-top:2px;">Score: ${aryanRes.percentage}% &bull; Rank #${aryanRes.rank}</div>
+                      <div style="font-size:0.75rem; font-weight:700; color:#2F6F73; margin-top:2px;">Score: ${aryanRes.percentage}% &bull; Rank #${aryanRes.rank}</div>
                     </div>
                   </div>
                 ` : ''}
               </div>
 
               ${aryanRes && aryanRes.remarks ? `
-                <div style="background:#FAF7F2; border-left:3.5px solid var(--gold); border-radius:0 var(--radius-sm) var(--radius-sm) 0; padding:10px 14px; margin-top:8px;">
+                <div style="background:#FFFBF8; border-left:3.5px solid var(--gold); border-radius:0 var(--radius-sm) var(--radius-sm) 0; padding:10px 14px; margin-top:8px;">
                   <strong style="font-size:0.82rem; color:var(--green-primary); text-transform:uppercase; letter-spacing:0.02em;">Educator Remarks:</strong>
                   <p style="font-size:0.88rem; color:var(--text-body); margin-top:2px; font-weight:500;">"${aryanRes.remarks}"</p>
                 </div>
@@ -504,7 +514,7 @@
       }
 
       wrap.innerHTML = list.map(a => `
-        <div style="background:#FFFFFF; border:1px solid rgba(18,60,50,0.08); border-radius:var(--radius-md); padding:18px; margin-bottom:14px; box-shadow:var(--shadow-subtle);">
+        <div style="background:#FFFFFF; border:1px solid rgba(74, 44, 42,0.08); border-radius:var(--radius-md); padding:18px; margin-bottom:14px; box-shadow:var(--shadow-subtle);">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:8px;">
             <div style="display:flex; align-items:center; gap:8px;">
               <span class="badge-role-pill badge-role-teacher">${a.type.toUpperCase()}</span>
@@ -564,6 +574,30 @@
       loadNotifications();
     });
   </script>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav-bar" aria-label="Mobile Navigation">
+    <a href="index.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+      <span>Home</span>
+    </a>
+    <a href="search.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      <span>Tutors</span>
+    </a>
+    <a href="rankings.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+      <span>Rankings</span>
+    </a>
+    <a href="wellbeing.html" class="mobile-nav-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+      <span>Wellbeing</span>
+    </a>
+    <a href="profile.html" class="mobile-nav-item active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      <span>Profile</span>
+    </a>
+  </nav>
 </body>
 </html>
 

@@ -1,11 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>HomeGuru Dashboard | Verified Local Home Tutors</title>
-  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="dashboard.css?v=20261128">
 </head>
 
 <body>
@@ -17,8 +17,7 @@
 
       <!-- Original HomeGuru House + Graduation Cap Logo -->
       <a href="index.html" class="sidebar-logo" aria-label="HomeGuru Dashboard">
-        <img src="logo.png" alt="HomeGuru" class="logo-img"
-          style="height:80px;width:228px;max-width:228px;object-fit:contain;display:block;">
+        <img src="logo.png" alt="HomeGuru" class="logo-img" style="width:100%;max-width:238px;height:auto;max-height:82px;object-fit:contain;object-position:left center;display:block;">
       </a>
 
       <!-- Menu Navigation -->
@@ -129,13 +128,23 @@
         </div>
         <h4 class="promo-title">Living With Family</h4>
         <p class="promo-sub">Zero isolation anxiety. Study at your own desk in your city.</p>
-        <a href="search.html" class="promo-btn">Hire Local Tutor Ã¢â€ â€™</a>
+        <a href="search.html" class="promo-btn">Hire Local Tutor →</a>
       </div>
 
     </aside>
 
     <!-- 2. MAIN BENTO WORKSPACE -->
     <main class="app-main">
+      <!-- Mobile Top Brand Header (Visible on <=820px) -->
+      <div class="mobile-top-bar">
+        <a href="index.html" class="mobile-top-logo" aria-label="HomeGuru Home">
+          <img src="logo.png" alt="HomeGuru">
+        </a>
+        <div class="mobile-top-actions">
+          <a href="search.html" class="mobile-top-btn">Find Tutors</a>
+          <a href="login.html" class="mobile-top-btn primary">Sign In</a>
+        </div>
+      </div>
 
       <!-- Top Header Row -->
       <header class="app-header">
@@ -232,12 +241,12 @@
               </span>
               <h2 class="hero-banner-title">Top home tutors in your own city.</h2>
               <p class="hero-banner-sub">
-                Students donÃ¢â‚¬â„¢t have to leave home for Kota. Compare city rankings, watch demo lectures, and study
+                Students don’t have to leave home for Kota. Compare city rankings, watch demo lectures, and study
                 peacefully with family.
               </p>
               <a href="search.html" class="hero-banner-cta">
                 <span>Explore City Tutors</span>
-                <span>Ã¢â€ â€™</span>
+                <span>→</span>
               </a>
             </div>
 
@@ -251,25 +260,25 @@
                   </linearGradient>
                   <linearGradient id="heroScreenGrad" x1="0" y1="0" x2="1" y2="1">
                     <stop offset="0%" stop-color="#D9585A" />
-                    <stop offset="100%" stop-color="#1A5446" />
+                    <stop offset="100%" stop-color="#4A2C2A" />
                   </linearGradient>
                   <linearGradient id="heroGoldGrad" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#FCD34D" />
-                    <stop offset="100%" stop-color="#D4A437" />
+                    <stop offset="0%" stop-color="#F0A5A5" />
+                    <stop offset="100%" stop-color="#C77D3A" />
                   </linearGradient>
                 </defs>
 
                 <!-- Ambient Glow Circle -->
-                <circle cx="90" cy="80" r="54" fill="rgba(212,164,55,0.12)" />
+                <circle cx="90" cy="80" r="54" fill="rgba(217, 88, 90,0.12)" />
                 <circle cx="90" cy="80" r="44" fill="#FFFFFF" fill-opacity="0.9" />
 
                 <!-- Floating Stars (Twinkle Animation) -->
                 <g class="floating-star-svg" style="transform-origin: 35px 35px;">
-                  <polygon points="35,26 37,32 43,33 38,37 40,43 35,39 30,43 32,37 27,33 33,32" fill="#D4A437" />
+                  <polygon points="35,26 37,32 43,33 38,37 40,43 35,39 30,43 32,37 27,33 33,32" fill="#C77D3A" />
                 </g>
                 <g class="floating-star-svg" style="animation-delay: 1.2s; transform-origin: 148px 45px;">
                   <polygon points="148,38 150,43 155,44 151,47 152,52 148,49 144,52 145,47 141,44 146,43"
-                    fill="#D4A437" />
+                    fill="#C77D3A" />
                 </g>
 
                 <!-- Study Laptop Terminal Base -->
@@ -277,9 +286,9 @@
                   stroke-width="1.8" />
                 <rect x="58" y="88" width="64" height="34" rx="4" fill="url(#heroScreenGrad)" />
                 <!-- Formula and code lines -->
-                <rect x="64" y="94" width="28" height="3" rx="1.5" fill="#34D399" />
+                <rect x="64" y="94" width="28" height="3" rx="1.5" fill="#F0A5A5" />
                 <rect x="64" y="100" width="46" height="2.5" rx="1.2" fill="#93C5FD" />
-                <rect x="64" y="106" width="36" height="2.5" rx="1.2" fill="#FCD34D" />
+                <rect x="64" y="106" width="36" height="2.5" rx="1.2" fill="#F0A5A5" />
                 <rect x="64" y="112" width="22" height="2" rx="1" fill="#FFFFFF" opacity="0.6" />
 
                 <!-- Laptop Base / Keyboard -->
@@ -288,12 +297,12 @@
 
                 <!-- Floating Graduation Cap (Bobs with CSS animation) -->
                 <g class="floating-cap-svg" style="transform-origin: 90px 48px;">
-                  <polygon points="90,28 134,44 90,60 46,44" fill="url(#heroGoldGrad)" stroke="#B88B28"
+                  <polygon points="90,28 134,44 90,60 46,44" fill="url(#heroGoldGrad)" stroke="#A86428"
                     stroke-width="1.8" />
                   <path d="M64 52V64C64 71 90 75 90 75C90 75 116 71 116 64V52" fill="#D9585A" stroke="#9B2C30"
                     stroke-width="1.5" />
                   <path d="M134 44V68" stroke="#D9585A" stroke-width="2.2" stroke-linecap="round" />
-                  <circle cx="134" cy="70" r="3" fill="#D4A437" />
+                  <circle cx="134" cy="70" r="3" fill="#C77D3A" />
                   <circle cx="90" cy="44" r="3.5" fill="#D9585A" />
                 </g>
 
@@ -314,7 +323,7 @@
             <div class="dashboard-card">
               <div class="card-header-row">
                 <h3 class="card-header-title">Top Tutors In Jaipur</h3>
-                <a href="rankings.html" class="card-header-link">City Rankings Ã¢â€ â€™</a>
+                <a href="rankings.html" class="card-header-link">City Rankings →</a>
               </div>
 
               <div class="activity-list">
@@ -327,7 +336,7 @@
                     <div>
                       <h4 class="activity-name"><a href="tutor-profile.html?id=tutor-1"
                           style="text-decoration:none; color:inherit;">Dr. Rajeshwar Sharma</a></h4>
-                      <p class="activity-meta">Rank 1 Physics Ã¢â‚¬Â¢ Malviya Nagar</p>
+                      <p class="activity-meta">Rank 1 Physics • Malviya Nagar</p>
                     </div>
                   </div>
                   <!-- Animated SVG Radial Ring -->
@@ -347,7 +356,7 @@
                     <div>
                       <h4 class="activity-name"><a href="tutor-profile.html?id=tutor-4"
                           style="text-decoration:none; color:inherit;">Pooja Rathore, M.Sc</a></h4>
-                      <p class="activity-meta">Rank 2 Biology Ã¢â‚¬Â¢ Raja Park</p>
+                      <p class="activity-meta">Rank 2 Biology • Raja Park</p>
                     </div>
                   </div>
                   <svg class="radial-ring-svg" viewBox="0 0 44 44" title="95.4% City Ranking Score">
@@ -367,7 +376,7 @@
                     <div>
                       <h4 class="activity-name"><a href="tutor-profile.html?id=tutor-2"
                           style="text-decoration:none; color:inherit;">Er. Ananya Sengupta</a></h4>
-                      <p class="activity-meta">Rank 1 Maths Ã¢â‚¬Â¢ Delhi NCR</p>
+                      <p class="activity-meta">Rank 1 Maths • Delhi NCR</p>
                     </div>
                   </div>
                   <svg class="radial-ring-svg" viewBox="0 0 44 44" title="97.4% City Ranking Score">
@@ -387,7 +396,7 @@
                     <div>
                       <h4 class="activity-name"><a href="tutor-profile.html?id=tutor-3"
                           style="text-decoration:none; color:inherit;">Prof. Vikas Deshmukh</a></h4>
-                      <p class="activity-meta">Rank 1 Chemistry Ã¢â‚¬Â¢ Pune</p>
+                      <p class="activity-meta">Rank 1 Chemistry • Pune</p>
                     </div>
                   </div>
                   <svg class="radial-ring-svg" viewBox="0 0 44 44" title="96.1% City Ranking Score">
@@ -407,49 +416,49 @@
                 <div class="pass-card-top">
                   <div>
                     <span class="pass-card-label">Home Study Pass</span>
-                    <div class="pass-card-balance">Ã¢â€šÂ¹ 8,670.00</div>
+                    <div class="pass-card-balance">₹ 8,670.00</div>
                   </div>
-                  <span class="pass-card-badge">Ã¢â€”Â Active Balance</span>
+                  <span class="pass-card-badge">● Active Balance</span>
                 </div>
-                <div class="pass-card-number">5894 Ã¢â‚¬Â¢Ã¢â‚¬Â¢Ã¢â‚¬Â¢Ã¢â‚¬Â¢ Ã¢â‚¬Â¢Ã¢â‚¬Â¢Ã¢â‚¬Â¢Ã¢â‚¬Â¢ 5624</div>
+                <div class="pass-card-number">5894 •••• •••• 5624</div>
                 <div class="pass-card-bottom">
-                  <span style="font-size:0.92rem; color:#FDE68A; font-weight:700;">Student: Aryan Sharma</span>
+                  <span style="font-size:0.92rem; color:#FDCFCA; font-weight:700;">Student: Aryan Sharma</span>
                   <a href="profile.html"
                     style="font-size:0.92rem; color:#FFF; font-weight:800; text-decoration:none;">My Subjects
-                    Ã¢â€ â€™</a>
+                    →</a>
                 </div>
               </div>
 
               <!-- Pass Card 2: Hired Teacher & Next Lesson with Live Radar Pulse & Countdown -->
-              <div class="dark-pass-card" style="background: linear-gradient(135deg, #D9585A 0%, #9B2C30 100%);">
+              <div class="dark-pass-card" style="background: linear-gradient(135deg, #4A2C2A 0%, #532F2B 100%);">
                 <div class="pass-card-top">
                   <div>
                     <span class="pass-card-label">Next Home Session</span>
                     <div class="pass-card-balance" style="font-size:1.35rem; margin-top:4px;">Tomorrow, 5:30 PM</div>
                   </div>
                   <span class="pass-card-badge"
-                    style="background: rgba(212,164,55,0.25); color:var(--gold); border:1px solid rgba(212,164,55,0.4); font-size:0.85rem;">Dr.
+                    style="background: rgba(217, 88, 90, 0.35); color:#FFFBF8; border:1px solid rgba(253, 207, 202, 0.45); font-size:0.85rem;">Dr.
                     Rajeshwar</span>
                 </div>
 
                 <div style="display:flex; align-items:center; gap:8px; margin:10px 0 12px 0;">
                   <span class="radar-live-dot"></span>
                   <span id="liveCountdownText"
-                    style="font-size:0.88rem; font-weight:800; color:#34D399; font-family:monospace;">
+                    style="font-size:0.88rem; font-weight:800; color:#FDCFCA; font-family:monospace;">
                     Starts in 16h 38m 22s
                   </span>
                 </div>
 
                 <p
                   style="font-size:0.92rem; color:rgba(250,247,242,0.92); font-weight:600; margin-bottom:14px; line-height:1.45;">
-                  Physics Ã¢â‚¬Â¢ Wave Optics Numerical Concept Session
+                  Physics • Wave Optics Numerical Concept Session
                 </p>
 
                 <div class="pass-card-bottom">
                   <a href="tutor-profile.html?id=tutor-1"
-                    style="color:var(--gold); font-size:0.88rem; text-decoration:none; font-weight:800;">Visit Teacher
-                    Profile Ã¢â€ â€™</a>
-                  <span style="font-size:0.88rem; color:#6EE7B7; font-weight:700;">100% Attendance</span>
+                    style="color:#FDCFCA; font-size:0.88rem; text-decoration:none; font-weight:800;">Visit Teacher
+                    Profile →</a>
+                  <span style="font-size:0.88rem; color:#FDCFCA; font-weight:700;">100% Attendance</span>
                 </div>
               </div>
             </div>
@@ -479,7 +488,7 @@
                 <defs>
                   <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
                     <stop offset="0%" stop-color="var(--green-primary)"></stop>
-                    <stop offset="100%" stop-color="#FAF7F2" stop-opacity="0"></stop>
+                    <stop offset="100%" stop-color="#FFFBF8" stop-opacity="0"></stop>
                   </linearGradient>
                 </defs>
                 <path id="curveArea" d="M0 80 Q 40 10, 80 50 T 160 30 T 240 85 T 300 20 L 300 120 L 0 120 Z"
@@ -516,13 +525,13 @@
             <div class="card-header-row">
               <h3 class="card-header-title">Wellbeing Index</h3>
               <button onclick="openCheckinModal()" class="card-header-link"
-                style="background:none; border:none; cursor:pointer;">+ Check-in Ã¢â€ â€™</button>
+                style="background:none; border:none; cursor:pointer;">+ Check-in →</button>
             </div>
 
             <!-- Donut SVG Ring with Live Hover Tooltips -->
             <div class="donut-graphic-wrap">
               <svg class="donut-circle-svg" viewBox="0 0 100 100">
-                <circle cx="50" cy="50" r="38" stroke="#EAE5D9" stroke-width="9" fill="none"></circle>
+                <circle cx="50" cy="50" r="38" stroke="#F0D5D5" stroke-width="9" fill="none"></circle>
                 <!-- Green Progress Segment -->
                 <circle id="donutGaugeGreen" class="donut-circle-animated" cx="50" cy="50" r="38"
                   stroke="var(--green-primary)" stroke-width="9" stroke-dasharray="238" stroke-dashoffset="36"
@@ -584,7 +593,7 @@
     <div
       style="background:#FFFFFF; border-radius:18px; max-width:440px; width:100%; padding:28px; box-shadow:0 16px 40px rgba(0,0,0,0.18); text-align:center; position:relative; border:1px solid var(--border-light);">
       <button onclick="closeCheckinModal()"
-        style="position:absolute; top:16px; right:16px; width:32px; height:32px; border-radius:50%; background:#F8F6F1; border:1px solid var(--border-light); font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; color:var(--text-muted);"
+        style="position:absolute; top:16px; right:16px; width:32px; height:32px; border-radius:50%; background:#FFFBF8; border:1px solid var(--border-light); font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center; color:var(--text-muted);"
         aria-label="Close">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <line x1="18" y1="6" x2="6" y2="18"></line>
@@ -593,7 +602,7 @@
       </button>
 
       <div
-        style="width:48px; height:48px; border-radius:14px; background:rgba(16,63,52,0.08); margin:0 auto 12px auto; display:flex; align-items:center; justify-content:center; color:var(--green-primary);">
+        style="width:48px; height:48px; border-radius:14px; background:rgba(74, 44, 42,0.08); margin:0 auto 12px auto; display:flex; align-items:center; justify-content:center; color:var(--green-primary);">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
         </svg>
@@ -608,7 +617,7 @@
       <div style="display:grid; grid-template-columns:repeat(2, 1fr); gap:12px; margin-bottom:20px;">
         <button onclick="recordMood(96, 'Energetic & Ready')"
           style="padding:14px; border-radius:12px; border:1.5px solid var(--border-light); background:#FFFFFF; cursor:pointer; text-align:center; transition:all 180ms ease;">
-          <div style="display:flex; justify-content:center; margin-bottom:6px; color:#D9A72E;">
+          <div style="display:flex; justify-content:center; margin-bottom:6px; color:#C77D3A;">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
             </svg>
@@ -666,7 +675,7 @@
     </div>
   </div>
 
-  <script src="shared-data.js"></script>
+  <script src="shared-data.js?v=20261128"></script>
   <script>
     // Live Ticking Countdown for Tomorrow's Session
     function updateCountdown() {
@@ -855,51 +864,33 @@
   <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-storage-compat.js"></script>
-  <script src="firebase-config.js"></script>
-  <script src="shared-data.js"></script>
+  <script src="firebase-config.js?v=20261128"></script>
+  <script src="shared-data.js?v=20261128"></script>
+
 
   <!-- Mobile Bottom Navigation -->
-  <nav class="mobile-nav-bar">
+  <nav class="mobile-nav-bar" aria-label="Mobile Navigation">
     <a href="index.html" class="mobile-nav-item active">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-        <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
-        <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
-        <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
-        <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
-      </svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
       <span>Home</span>
     </a>
     <a href="search.html" class="mobile-nav-item">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-      </svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
       <span>Tutors</span>
     </a>
     <a href="rankings.html" class="mobile-nav-item">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
-        <polyline points="17 6 23 6 23 12"></polyline>
-      </svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
       <span>Rankings</span>
     </a>
     <a href="wellbeing.html" class="mobile-nav-item">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-        <path
-          d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z">
-        </path>
-      </svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
       <span>Wellbeing</span>
     </a>
     <a href="profile.html" class="mobile-nav-item">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
-        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
-        <circle cx="12" cy="7" r="4"></circle>
-      </svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
       <span>Profile</span>
     </a>
   </nav>
-
 </body>
 
 </html>

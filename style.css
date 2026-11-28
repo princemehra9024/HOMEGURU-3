@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    HomeGuru - Premium Minimalist Design System v2.0
    Brand Colors:
    - Primary: #D9585A (Coral Red)
@@ -9,7 +9,7 @@
    ========================================================================== */
 
 :root {
-  /* Core Color Palette Ã¢â‚¬â€ New Coral & Brown Theme */
+  /* Core Color Palette - New Coral & Brown Theme */
   --green-primary: #D9585A;
   --green-dark: #BE3E42;
   --green-deep: #9B2C30;
@@ -38,7 +38,7 @@
   --text-light: #FFFBF8;
   --text-light-muted: rgba(255, 251, 248, 0.72);
 
-  /* Typography Ã¢â‚¬â€ Premium Aesthetic Trio */
+  /* Typography - Premium Aesthetic Trio */
   --font-display: 'DM Serif Display', 'Playfair Display', Georgia, serif;
   --font-heading: 'Playfair Display', Georgia, serif;
   --font-body: 'Instrument Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
